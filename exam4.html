@@ -15,7 +15,7 @@
 <p>(C) I and III only</p>
 <p>(D) II and III only</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>關於統計學習：I. 彈性增加，訓練 MSE 下降。II. 彈性增加，測試偏差下降。III. 彈性增加，測試變異數下降。哪些正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>彈性愈大，模型愈能貼合訓練資料：訓練 MSE 下降（I 對），對真實 \(f\) 的近似也更好、偏差下降（II 對）；代價是對資料的小變動更敏感，變異數<strong>上升</strong>（III 錯）。這就是偏差–變異數取捨（<a href="ch01.html">第 1 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch01.html">第 1 章 統計學習的基本問題</a></p></div></div></article><article class="exam-q" id="q2" data-key="C" data-ch="14"><div class="ex-head"><span class="ex-tag">第 2 題</span><span class="q-state"></span></div><div class="prompt"><p>In a generalized linear model, the response distribution is Poisson. You are given</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>關於統計學習：I. 彈性增加，訓練 MSE 下降。II. 彈性增加，測試偏差下降。III. 彈性增加，測試變異數下降。哪些正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>彈性愈大，模型愈能貼合訓練資料：訓練 MSE 下降（I 對），對真實 \(f\) 的近似也更好、偏差下降（II 對）；代價是對資料的小變動更敏感，變異數<strong>上升</strong>（III 錯）。這就是偏差–變異數取捨（<a href="ch01.html">第 1 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch01.html">第 1 章 統計學習的基本問題</a></p></div></div></article><article class="exam-q" id="q2" data-key="C" data-ch="14"><div class="ex-head"><span class="ex-tag">第 2 題</span><span class="q-state"></span></div><div class="prompt"><p>In a generalized linear model, the response distribution is Poisson. You are given</p>
 <div class="items">
 <p>(i) \(y_{22}=2\)</p>
 <p>(ii) \(\hat y_{22}=2.5\)</p>
@@ -27,7 +27,7 @@
 <p>(C) −0.33</p>
 <p>(D) −0.30</p>
 <p>(E) −0.27</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>卜瓦松 GLM，第 22 筆 \(y=2\)、\(\hat y=2.5\)。求偏差殘差。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>偏差殘差 \(=\operatorname{sign}(y_i-\hat y_i)\sqrt{d_i}\)，\(d_i\) 是該筆對偏差的貢獻。卜瓦松的 \(d_i=2\left[y_i\ln\dfrac{y_i}{\hat y_i}-(y_i-\hat y_i)\right]\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>卜瓦松 GLM，第 22 筆 \(y=2\)、\(\hat y=2.5\)。求偏差殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>偏差殘差 \(=\operatorname{sign}(y_i-\hat y_i)\sqrt{d_i}\)，\(d_i\) 是該筆對偏差的貢獻。卜瓦松的 \(d_i=2\left[y_i\ln\dfrac{y_i}{\hat y_i}-(y_i-\hat y_i)\right]\)。</p>
 <p>\[d_{22}=2\left[2\ln\frac{2}{2.5}-(2-2.5)\right]=2(-0.44629+0.5)=0.10742\]</p>
 <p>\(y&lt;\hat y\)，取負號：\(-\sqrt{0.10742}=-0.328\)（<a href="ch14.html">第 14 章 14.6 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q3" data-key="E" data-ch="19"><div class="ex-head"><span class="ex-tag">第 3 題</span><span class="q-state"></span></div><div class="prompt"><p>The first ten observations of a white noise series, \(y_1,\ldots,y_{10}\), are</p>
 <p>21 24 22 18 23 22 16 18 21 22</p>
@@ -38,7 +38,7 @@
 <p>(C) 26.4</p>
 <p>(D) 26.6</p>
 <p>(E) 26.7</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>白噪音數列的前 10 筆如上，求 \(y_{12}\) 的 95% 預測區間上界。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>白噪音的各期獨立同分配，所以無論預測幾步，最佳預測都是樣本平均，預測區間也都一樣：</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>白噪音數列的前 10 筆如上，求 \(y_{12}\) 的 95% 預測區間上界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>白噪音的各期獨立同分配，所以無論預測幾步，最佳預測都是樣本平均，預測區間也都一樣：</p>
 <p>\[\bar y\pm t_{0.975,n-1}\,s_y\sqrt{1+\frac1n}\]</p>
 <p>\(\bar y=20.7\)，\(s_y=2.5408\)（除以 9），\(t_{0.975,9}=2.2622\)。上界 \(=20.7+2.2622(2.5408)\sqrt{1.1}=26.73\)（<a href="ch19.html#s3">第 19 章 19.3 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>\(\sqrt{1+1/n}\) 的「1」是新觀察值本身的變異，「\(1/n\)」是估計平均的誤差。只寫 \(\bar y\pm ts\) 會得 26.45。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch19.html">第 19 章 時間數列：從平穩性到預測誤差</a></p></div></div></article><article class="exam-q" id="q4" data-key="B" data-ch="9"><div class="ex-head"><span class="ex-tag">第 4 題</span><span class="q-state"></span></div><div class="prompt"><p>For a simple linear regression based on 18 observations of the form \(Y=\beta_0+\beta_1X+\varepsilon\), the width of a 95% prediction interval for \(Y\) when \(X=\bar x\) is 30.</p>
 <p>Let \(s_x\) be the unbiased standard deviation of \(X\).</p>
@@ -49,7 +49,7 @@
 <p>(C) 31.3</p>
 <p>(D) 31.7</p>
 <p>(E) 32.1</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>18 筆的簡單迴歸，在 \(X=\bar x\) 的 95% 預測區間寬度為 30。求 \(X=\bar x+s_x\)（\(s_x\) 為 \(X\) 的不偏標準差）時的預測區間寬度。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>預測區間寬度 \(=2t\,s\sqrt{1+\dfrac1n+\dfrac{(x^*-\bar x)^2}{S_{xx}}}\)，只有根號裡的最後一項隨 \(x^*\) 改變。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>18 筆的簡單迴歸，在 \(X=\bar x\) 的 95% 預測區間寬度為 30。求 \(X=\bar x+s_x\)（\(s_x\) 為 \(X\) 的不偏標準差）時的預測區間寬度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>預測區間寬度 \(=2t\,s\sqrt{1+\dfrac1n+\dfrac{(x^*-\bar x)^2}{S_{xx}}}\)，只有根號裡的最後一項隨 \(x^*\) 改變。</p>
 <ul>
 <li>\(x^*=\bar x\)：最後一項為 0，根號內 \(1+\tfrac1{18}\)。</li>
 <li>\(x^*=\bar x+s_x\)：\((x^*-\bar x)^2=s_x^2=S_{xx}/(n-1)\)，最後一項 \(=\tfrac1{17}\)，根號內 \(1+\tfrac1{18}+\tfrac1{17}\)。</li>
@@ -112,7 +112,7 @@
 <p>(C) 2.6</p>
 <p>(D) 3.1</p>
 <p>(E) 3.6</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>二元 logistic 迴歸，10 筆實際值與配適機率見表。求 Pearson 卡方統計量。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>伯努利的變異數 \(\pi(1-\pi)\)，所以 Pearson 卡方 \(=\sum\dfrac{(y_i-\hat\pi_i)^2}{\hat\pi_i(1-\hat\pi_i)}\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元 logistic 迴歸，10 筆實際值與配適機率見表。求 Pearson 卡方統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>伯努利的變異數 \(\pi(1-\pi)\)，所以 Pearson 卡方 \(=\sum\dfrac{(y_i-\hat\pi_i)^2}{\hat\pi_i(1-\hat\pi_i)}\)。</p>
 <p>一個化簡：\(y=0\) 時這項等於 \(\dfrac{\hat\pi}{1-\hat\pi}\)；\(y=1\) 時等於 \(\dfrac{1-\hat\pi}{\hat\pi}\)。</p>
 <ul>
 <li>\(y=0\) 五筆：\(\tfrac{0.32}{0.68}+\tfrac{0.47}{0.53}+\tfrac{0.02}{0.98}+\tfrac{0.09}{0.91}+\tfrac{0.15}{0.85}=1.6309\)</li>
@@ -130,7 +130,7 @@
 <p>(C) At least 0.04, but less than 0.05</p>
 <p>(D) At least 0.05, but less than 0.06</p>
 <p>(E) At least 0.06</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>5 個解釋變數加截距、105 筆。第 21 筆的標準化殘差 0.934、槓桿值 0.13。求 Cook 距離。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>用標準化殘差 \(r_i\) 寫的 Cook 距離：\(D_i=\dfrac{r_i^2}{p+1}\cdot\dfrac{h_{ii}}{1-h_{ii}}\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 個解釋變數加截距、105 筆。第 21 筆的標準化殘差 0.934、槓桿值 0.13。求 Cook 距離。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>用標準化殘差 \(r_i\) 寫的 Cook 距離：\(D_i=\dfrac{r_i^2}{p+1}\cdot\dfrac{h_{ii}}{1-h_{ii}}\)。</p>
 <p>\[D_{21}=\frac{0.934^2}{6}\cdot\frac{0.13}{0.87}=0.1454\times0.1494=0.0217\]</p>
 <p>（<a href="ch05.html#s2">第 5 章 5.2 節</a>）</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>用標準化殘差時分母是 \(1-h\)；用原始殘差 \(e_i\) 時才是 \((1-h)^2\) 並除以 \(s^2\)。兩式等價，別混用。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch05.html">第 5 章 線性迴歸：模型診斷</a></p></div></div></article><article class="exam-q" id="q7" data-key="E" data-ch="16"><div class="ex-head"><span class="ex-tag">第 7 題</span><span class="q-state"></span></div><div class="prompt"><p>For a set of 10 observations in a regression setting, a response variable's values are 8, 7, 4, 6, 10, 14, 16, 13, 17, 15.</p>
 <p>The response variable is modeled using a regression tree with boosting. The boosting parameters are \(d=1\), \(\lambda=0.1\), and \(B=100\).</p>
@@ -142,7 +142,7 @@
 <p>(C) 7.1</p>
 <p>(D) 7.2</p>
 <p>(E) 7.3</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>10 筆反應值如上，用 boosting（\(d=1\)、\(\lambda=0.1\)、\(B=100\)）。第一棵樹把前 5 筆與後 5 筆分開。求第二棵樹所用的、第 1 筆的「更新後反應值」（殘差）。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>boosting 從 \(\hat f=0\)、殘差 \(r_i=y_i\) 開始。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 筆反應值如上，用 boosting（\(d=1\)、\(\lambda=0.1\)、\(B=100\)）。第一棵樹把前 5 筆與後 5 筆分開。求第二棵樹所用的、第 1 筆的「更新後反應值」（殘差）。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>boosting 從 \(\hat f=0\)、殘差 \(r_i=y_i\) 開始。</p>
 <p>第一步，第一棵樹對前 5 筆的預測是它們的平均 \((8+7+4+6+10)/5=7\)。</p>
 <p>第二步，只把 \(\lambda\) 倍加進模型：\(\hat f(x_1)=0.1(7)=0.7\)。</p>
 <p>第三步，殘差更新 \(r_1=8-0.7=7.3\)，這就是第二棵樹要配適的值（<a href="ch16.html#s6">第 16 章 16.6 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>減掉的是 \(\lambda\hat f^1=0.7\)，不是整個 7；這正是「慢學習」。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q8" data-key="D" data-ch="18"><div class="ex-head"><span class="ex-tag">第 8 題</span><span class="q-state"></span></div><div class="prompt"><p>Hierarchical cluster analysis with centroid linkage and Euclidean distance dissimilarity is performed. The following four clusters result:</p>
@@ -154,7 +154,7 @@
 <p>(C) {(10,10),(18,10)} and {(15,24)}</p>
 <p>(D) {(18,16),(20,20)} and {(15,24)}</p>
 <p>(E) {(8,25),(8,30)} and {(15,24)}</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>形心連結、歐氏距離的階層式集群目前有四群（如上）。下一步會合併哪兩群？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，算形心：\((14,10)\)、\((19,18)\)、\((8,27.5)\)、\((15,24)\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>形心連結、歐氏距離的階層式集群目前有四群（如上）。下一步會合併哪兩群？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，算形心：\((14,10)\)、\((19,18)\)、\((8,27.5)\)、\((15,24)\)。</p>
 <p>第二步，算兩兩平方距離（比大小不必開根號）：</p>
 <table>
 <thead>
@@ -203,7 +203,7 @@
 <p>(C) I and III only</p>
 <p>(D) II and III only</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>關於以 \(n\) 筆資料建立的隨機森林：I. 隨機抽出一組 \(n\) 筆觀察值。II. 每個節點隨機抽 \(m\) 個解釋變數。III. 每個解釋變數最多只用在一個節點。哪些正確？（講義原題漏印選項，以上選項依講義解答補上。）</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 對：每棵樹用放回抽樣抽 \(n\) 筆（自助樣本），這是所有 bagging 都有的步驟。II 對：這是隨機森林獨有、用來讓樹彼此去相關的步驟。III 錯：沒有這種限制，同一變數可以在同一棵樹裡被分割很多次（<a href="ch16.html#s5">第 16 章 16.5 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q10" data-key="E" data-ch="5"><div class="ex-head"><span class="ex-tag">第 10 題</span><span class="q-state"></span></div><div class="prompt"><p>A linear regression of the form \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\) is based on 35 observations.</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>關於以 \(n\) 筆資料建立的隨機森林：I. 隨機抽出一組 \(n\) 筆觀察值。II. 每個節點隨機抽 \(m\) 個解釋變數。III. 每個解釋變數最多只用在一個節點。哪些正確？（講義原題漏印選項，以上選項依講義解答補上。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 對：每棵樹用放回抽樣抽 \(n\) 筆（自助樣本），這是所有 bagging 都有的步驟。II 對：這是隨機森林獨有、用來讓樹彼此去相關的步驟。III 錯：沒有這種限制，同一變數可以在同一棵樹裡被分割很多次（<a href="ch16.html#s5">第 16 章 16.5 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q10" data-key="E" data-ch="5"><div class="ex-head"><span class="ex-tag">第 10 題</span><span class="q-state"></span></div><div class="prompt"><p>A linear regression of the form \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\) is based on 35 observations.</p>
 <p>You are given:</p>
 <div class="items">
 <p>(i) The residual standard deviation is 8.25.</p>
@@ -217,7 +217,7 @@
 <p>(C) 2.0</p>
 <p>(D) 2.3</p>
 <p>(E) 2.7</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>三個解釋變數的迴歸，35 筆。殘差標準差 8.25，\(\text{se}(b_1)=0.86\)，\(x_1\) 的樣本標準差 2.70。求 \(x_1\) 的 VIF。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>多元迴歸中係數標準誤的公式把 VIF 寫得很明白：</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個解釋變數的迴歸，35 筆。殘差標準差 8.25，\(\text{se}(b_1)=0.86\)，\(x_1\) 的樣本標準差 2.70。求 \(x_1\) 的 VIF。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>多元迴歸中係數標準誤的公式把 VIF 寫得很明白：</p>
 <p>\[\text{se}(b_j)=\frac{s}{s_{x_j}\sqrt{n-1}}\sqrt{\text{VIF}_j}\]</p>
 <p>前半是「如果 \(x_j\) 跟其他變數無關」時的標準誤，\(\sqrt{\text{VIF}}\) 是共線性造成的放大倍數。移項：</p>
 <p>\[\text{VIF}_1=\left(\frac{0.86\times2.70\times\sqrt{34}}{8.25}\right)^2=1.6411^2=2.693\]</p>
@@ -231,7 +231,7 @@
 <p>(C) 142</p>
 <p>(D) 175</p>
 <p>(E) 236</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>5 個點做 K＝2 的 K 平均，起始分組為前三點一群、後兩點一群。求此時 K 平均目標函數的值。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>ISLR 的目標函數：\(\sum_k\dfrac{1}{|C_k|}\sum_{i,i&#x27;\in C_k}\sum_j(x_{ij}-x_{i&#x27;j})^2\)，其中 \(i,i&#x27;\) 跑過所有<strong>有序</strong>配對（每對算兩次）。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 個點做 K＝2 的 K 平均，起始分組為前三點一群、後兩點一群。求此時 K 平均目標函數的值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>ISLR 的目標函數：\(\sum_k\dfrac{1}{|C_k|}\sum_{i,i&#x27;\in C_k}\sum_j(x_{ij}-x_{i&#x27;j})^2\)，其中 \(i,i&#x27;\) 跑過所有<strong>有序</strong>配對（每對算兩次）。</p>
 <ul>
 <li>群 1 三點：平方距離 \((10,0)\)–\((8,3)\) 13、\((10,0)\)–\((5,6)\) 61、\((8,3)\)–\((5,6)\) 18，和 92；每對兩次再除以 3：\(2(92)/3=61.33\)。</li>
 <li>群 2 兩點：平方距離 \(1+25=26\)；\(2(26)/2=26\)。</li>
@@ -252,7 +252,7 @@
 <p>(C) III only</p>
 <p>(D) I, II, and III</p>
 <p>(E) The answer is not given by (A), (B), (C), or (D)</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>業務員銷售壽險、健康險、牙科險、失能險的 PCA 雙標圖如上。下列推論哪些可以從圖中確定？I. 壽險、健康險、牙科險的銷售彼此相關。II. Bob 賣的壽險不多。III. Sue 賣了很多牙科險。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 可以確定：三支箭頭方向相近（都主要指向第一主成分），代表這三個變數彼此正相關。II 不能確定：Bob 的第一主成分分數偏低，但第一主成分是壽險、健康險、牙科險的組合，他可能壽險賣得多、健康與牙科賣得很少。III 不能確定：Sue 落在牙科險方向附近，但她的高第一主成分分數也可能來自壽險或健康險（<a href="ch17.html#s2">第 17 章 17.2 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>雙標圖只顯示前兩個主成分，個人在某個變數上的值只能<strong>近似</strong>讀出；題目問「能否推論」時要保守。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch17.html">第 17 章 主成分分析：把多變數資料投影到少數方向</a></p></div></div></article><article class="exam-q" id="q13" data-key="C" data-ch="3"><div class="ex-head"><span class="ex-tag">第 13 題</span><span class="q-state"></span></div><div class="prompt"><p>In a multiple regression model of the form</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>業務員銷售壽險、健康險、牙科險、失能險的 PCA 雙標圖如上。下列推論哪些可以從圖中確定？I. 壽險、健康險、牙科險的銷售彼此相關。II. Bob 賣的壽險不多。III. Sue 賣了很多牙科險。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 可以確定：三支箭頭方向相近（都主要指向第一主成分），代表這三個變數彼此正相關。II 不能確定：Bob 的第一主成分分數偏低，但第一主成分是壽險、健康險、牙科險的組合，他可能壽險賣得多、健康與牙科賣得很少。III 不能確定：Sue 落在牙科險方向附近，但她的高第一主成分分數也可能來自壽險或健康險（<a href="ch17.html#s2">第 17 章 17.2 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>雙標圖只顯示前兩個主成分，個人在某個變數上的值只能<strong>近似</strong>讀出；題目問「能否推論」時要保守。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch17.html">第 17 章 主成分分析：把多變數資料投影到少數方向</a></p></div></div></article><article class="exam-q" id="q13" data-key="C" data-ch="3"><div class="ex-head"><span class="ex-tag">第 13 題</span><span class="q-state"></span></div><div class="prompt"><p>In a multiple regression model of the form</p>
 <p>\[y=\beta_1+\beta_2x_2+\beta_3x_3+\beta_4x_4+\varepsilon\]</p>
 <p>the value of \(\beta_3\) is estimated as 2.6, based on 10 data points. You are testing the hypothesis \(H_0\): \(\beta_3=2\) against \(H_1\): \(\beta_3&gt;2\). The standard error of \(b_3\) is 0.2.</p>
 <p>Which of the following statements is true?</p>
@@ -262,7 +262,7 @@
 <p>(C) Reject \(H_0\) at 2.5% significance but not at 1% significance.</p>
 <p>(D) Reject \(H_0\) at 5% significance but not at 2.5% significance.</p>
 <p>(E) Do not reject \(H_0\) at 5% significance.</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>4 個參數（含截距 \(\beta_1\)）的迴歸，10 筆資料，\(b_3=2.6\)、\(\text{se}=0.2\)。單尾檢定 \(H_0:\beta_3=2\) 對 \(H_1:\beta_3&gt;2\)，何者正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t=(2.6-2)/0.2=3\)，自由度 \(10-4=6\)。單尾臨界值：2.5% 為 \(t_{0.975,6}=2.447\)，1% 為 \(t_{0.99,6}=3.143\)。\(2.447&lt;3&lt;3.143\)，所以 2.5% 下拒絕、1% 下不拒絕（<a href="ch03.html#s3">第 3 章 3.3 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>虛無假設的值是 2，不是 0；這個模型的截距記作 \(\beta_1\)，共 4 個參數。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch03.html">第 3 章 線性迴歸：標準誤、解釋力與 t 檢定</a></p></div></div></article><article class="exam-q" id="q14" data-key="E" data-ch="16"><div class="ex-head"><span class="ex-tag">第 14 題</span><span class="q-state"></span></div><div class="prompt"><p>When fitting decision trees to data, pruning is used to prevent overfitting.</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 個參數（含截距 \(\beta_1\)）的迴歸，10 筆資料，\(b_3=2.6\)、\(\text{se}=0.2\)。單尾檢定 \(H_0:\beta_3=2\) 對 \(H_1:\beta_3&gt;2\)，何者正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t=(2.6-2)/0.2=3\)，自由度 \(10-4=6\)。單尾臨界值：2.5% 為 \(t_{0.975,6}=2.447\)，1% 為 \(t_{0.99,6}=3.143\)。\(2.447&lt;3&lt;3.143\)，所以 2.5% 下拒絕、1% 下不拒絕（<a href="ch03.html#s3">第 3 章 3.3 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>虛無假設的值是 2，不是 0；這個模型的截距記作 \(\beta_1\)，共 4 個參數。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch03.html">第 3 章 線性迴歸：標準誤、解釋力與 t 檢定</a></p></div></div></article><article class="exam-q" id="q14" data-key="E" data-ch="16"><div class="ex-head"><span class="ex-tag">第 14 題</span><span class="q-state"></span></div><div class="prompt"><p>When fitting decision trees to data, pruning is used to prevent overfitting.</p>
 <p>Consider the following ensemble methods:</p>
 <div class="items">
 <p>I. Bagging</p>
@@ -276,7 +276,7 @@
 <p>(C) I and III only</p>
 <p>(D) II and III only</p>
 <p>(E) The answer is not given by (A), (B), (C), or (D)</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>下列哪些集成方法<strong>不</strong>使用修剪？I. bagging。II. 隨機森林。III. boosting。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>三種都不修剪。bagging 與隨機森林刻意讓每棵樹長深（低偏差高變異），再靠平均降變異數；boosting 用的是由 \(d\) 事先限制大小的小樹，也不需要修剪。答案「I、II、III 皆是」不在 (A)～(D)，選 (E)（第 16 章 16.5、<a href="ch16.html#s6">16.6 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>講義答案表印 (A)，解析卻寫「三者都不用修剪」。題目問的是「哪些<strong>不</strong>使用修剪」，三者都是，(A)「三者皆非」恰好相反；依解析內容應選 (E)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q15" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 15 題</span><span class="q-state"></span></div><div class="prompt"><p>A classification decision tree is used to predict the class. There are two classes. At a certain node, the classification error is 0.2.</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>下列哪些集成方法<strong>不</strong>使用修剪？I. bagging。II. 隨機森林。III. boosting。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>三種都不修剪。bagging 與隨機森林刻意讓每棵樹長深（低偏差高變異），再靠平均降變異數；boosting 用的是由 \(d\) 事先限制大小的小樹，也不需要修剪。答案「I、II、III 皆是」不在 (A)～(D)，選 (E)（第 16 章 16.5、<a href="ch16.html#s6">16.6 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>講義答案表印 (A)，解析卻寫「三者都不用修剪」。題目問的是「哪些<strong>不</strong>使用修剪」，三者都是，(A)「三者皆非」恰好相反；依解析內容應選 (E)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q15" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 15 題</span><span class="q-state"></span></div><div class="prompt"><p>A classification decision tree is used to predict the class. There are two classes. At a certain node, the classification error is 0.2.</p>
 <p>Calculate the entropy at that node.</p>
 <div class="opts">
 <p>(A) 0.2</p>
@@ -284,7 +284,7 @@
 <p>(C) 0.4</p>
 <p>(D) 0.5</p>
 <p>(E) 0.6</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>兩類別的分類樹，某節點的分類錯誤率是 0.2。求該節點的熵。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>分類錯誤率 \(=1-\max_k\hat p_k\)，所以兩類比例是 0.8 與 0.2。熵 \(=-0.2\ln0.2-0.8\ln0.8=0.3219+0.1785=0.500\)（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q16" data-key="B" data-ch="11"><div class="ex-head"><span class="ex-tag">第 16 題</span><span class="q-state"></span></div><div class="prompt"><p>\(Y\) is a Tweedie distribution, and \(\operatorname{Var}(Y)=\phi\mu^{1.5}\).</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩類別的分類樹，某節點的分類錯誤率是 0.2。求該節點的熵。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>分類錯誤率 \(=1-\max_k\hat p_k\)，所以兩類比例是 0.8 與 0.2。熵 \(=-0.2\ln0.2-0.8\ln0.8=0.3219+0.1785=0.500\)（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q16" data-key="B" data-ch="11"><div class="ex-head"><span class="ex-tag">第 16 題</span><span class="q-state"></span></div><div class="prompt"><p>\(Y\) is a Tweedie distribution, and \(\operatorname{Var}(Y)=\phi\mu^{1.5}\).</p>
 <p>Determine the canonical link function for \(Y\).</p>
 <div class="opts">
 <p>(A) \(g(\mu)=\mu^{-2/3}\)</p>
@@ -292,7 +292,7 @@
 <p>(C) \(g(\mu)=\mu^{1/3}\)</p>
 <p>(D) \(g(\mu)=\mu^{2/5}\)</p>
 <p>(E) \(g(\mu)=\mu^{1/2}\)</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>Tweedie 分配，\(\operatorname{Var}(Y)=\phi\mu^{1.5}\)。求標準連結函數（canonical link）。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>標準連結就是把 \(\mu\) 寫回 \(\theta\)：\(g(\mu)=\theta\)。已知 \(\mu=b&#x27;(\theta)\)、\(\operatorname{Var}=\phi b&#x27;&#x27;(\theta)\)，所以變異數函數 \(V(\mu)=\dfrac{d\mu}{d\theta}\)，即</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Tweedie 分配，\(\operatorname{Var}(Y)=\phi\mu^{1.5}\)。求標準連結函數（canonical link）。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>標準連結就是把 \(\mu\) 寫回 \(\theta\)：\(g(\mu)=\theta\)。已知 \(\mu=b&#x27;(\theta)\)、\(\operatorname{Var}=\phi b&#x27;&#x27;(\theta)\)，所以變異數函數 \(V(\mu)=\dfrac{d\mu}{d\theta}\)，即</p>
 <p>\[\frac{d\theta}{d\mu}=\frac{1}{V(\mu)}=\mu^{-1.5}\quad\Rightarrow\quad\theta=\int\mu^{-1.5}\,d\mu=-2\mu^{-0.5}\]</p>
 <p>去掉常數倍數，標準連結是 \(\mu^{-1/2}\)（<a href="ch11.html#s1">第 11 章 11.1 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>通用規則：\(V(\mu)=\mu^p\) 時標準連結是 \(\mu^{1-p}\)（\(p=1\) 時是 \(\ln\mu\)）。\(p=2\)（伽瑪）得 \(\mu^{-1}\)，\(p=3\)（逆高斯）得 \(\mu^{-2}\)，都可以用這條檢查。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch11.html">第 11 章 廣義線性模型：分配、連結與估計</a></p></div></div></article><article class="exam-q" id="q17" data-key="A" data-ch="16"><div class="ex-head"><span class="ex-tag">第 17 題</span><span class="q-state"></span></div><div class="prompt"><p>At a node in a classification tree, there are 30 observations of "Yes" and 10 observations of "No". This node is split into two groups, one with 20 observations of "Yes" and 4 observations of "No" and the other group with the remainder of the observations.</p>
 <p>Calculate the reduction in the overall Gini index from this split.</p>
@@ -302,7 +302,7 @@
 <p>(C) 0.06</p>
 <p>(D) 0.08</p>
 <p>(E) 0.10</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>某節點有 30 個 Yes、10 個 No。分成「20 Yes、4 No」與其餘「10 Yes、6 No」兩組。求 Gini 指標的下降量。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩類別 Gini \(=2\hat p(1-\hat p)\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>某節點有 30 個 Yes、10 個 No。分成「20 Yes、4 No」與其餘「10 Yes、6 No」兩組。求 Gini 指標的下降量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩類別 Gini \(=2\hat p(1-\hat p)\)。</p>
 <ul>
 <li>分割前：\(2(\tfrac34)(\tfrac14)=0.375\)。</li>
 <li>分割後：組 1（24 筆）\(2(\tfrac56)(\tfrac16)=0.2778\)；組 2（16 筆）\(2(\tfrac58)(\tfrac38)=0.46875\)。加權 \(\tfrac{24}{40}(0.2778)+\tfrac{16}{40}(0.46875)=0.3542\)。</li>
@@ -315,7 +315,7 @@
 <p>(C) −0.31</p>
 <p>(D) −0.26</p>
 <p>(E) −0.20</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>時間數列 2、4、7、9、6、4、8、16，求落後 2 期的樣本自我相關。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(r_k=\dfrac{\sum_{t=k+1}^n(y_t-\bar y)(y_{t-k}-\bar y)}{\sum_{t=1}^n(y_t-\bar y)^2}\)，分母用<strong>全部</strong> \(n\) 項。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>時間數列 2、4、7、9、6、4、8、16，求落後 2 期的樣本自我相關。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(r_k=\dfrac{\sum_{t=k+1}^n(y_t-\bar y)(y_{t-k}-\bar y)}{\sum_{t=1}^n(y_t-\bar y)^2}\)，分母用<strong>全部</strong> \(n\) 項。</p>
 <p>\(\bar y=7\)，離差 \(-5,-3,0,2,-1,-3,1,9\)。</p>
 <ul>
 <li>分母：\(25+9+0+4+1+9+1+81=130\)。</li>
@@ -332,7 +332,7 @@
 <p>(C) −10.1</p>
 <p>(D) −9.4</p>
 <p>(E) −8.7</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>卜瓦松 GLM，8 筆觀察值如上，恆等連結。求最小模型（只有截距）的最大對數概似 \(l_0\)。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>最小模型所有觀察值共用一個 \(\lambda\)，MLE 是樣本平均 \(\hat\lambda=8/8=1\)（連結函數不影響這個結論）。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>卜瓦松 GLM，8 筆觀察值如上，恆等連結。求最小模型（只有截距）的最大對數概似 \(l_0\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>最小模型所有觀察值共用一個 \(\lambda\)，MLE 是樣本平均 \(\hat\lambda=8/8=1\)（連結函數不影響這個結論）。</p>
 <p>卜瓦松對數概似 \(\sum\left(-\lambda+y_i\ln\lambda-\ln y_i!\right)\)，\(\lambda=1\) 時 \(\ln\lambda=0\)：</p>
 <p>\[l_0=-8-(\ln0!\times4+\ln1!\times2+\ln2!+\ln4!)=-8-\ln2-\ln24=-11.87\]</p>
 <p>（<a href="ch14.html#s5">第 14 章 14.5 節</a>）</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q20" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 20 題</span><span class="q-state"></span></div><div class="prompt"><p>You are given the following 11 observations:</p>
@@ -412,7 +412,7 @@
 <p>(C) 21</p>
 <p>(D) 23</p>
 <p>(E) 24</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>11 筆訓練資料與決策樹的區域分割如上。求 \((x_1,x_2)=(18,11)\) 的預測值。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((18,11)\) 落在右下區域 \(x_1&gt;16\)、\(x_2&lt;12\)。這區域內的訓練點是 \((17,4)\)、\((20,3)\)、\((20,10)\)，\(y\) 為 27、18、24，平均 \(=23\)（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q21" data-key="C" data-ch="18"><div class="ex-head"><span class="ex-tag">第 21 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding dendrogram is/are true.</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>11 筆訓練資料與決策樹的區域分割如上。求 \((x_1,x_2)=(18,11)\) 的預測值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((18,11)\) 落在右下區域 \(x_1&gt;16\)、\(x_2&lt;12\)。這區域內的訓練點是 \((17,4)\)、\((20,3)\)、\((20,10)\)，\(y\) 為 27、18、24，平均 \(=23\)（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q21" data-key="C" data-ch="18"><div class="ex-head"><span class="ex-tag">第 21 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding dendrogram is/are true.</p>
 <div class="items">
 <p>I. The number of clusters is determined by the height of the split.</p>
 <p>II. The closeness of observations is determined by their horizontal distance.</p>
@@ -424,7 +424,7 @@
 <p>(C) I and III only</p>
 <p>(D) II and III only</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>關於樹狀圖：I. 群數由切割的高度決定。II. 觀察值的相近程度看水平距離。III. 在樹底部就合併的觀察值彼此相似。哪些正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I、III 對。II 錯：相近程度要看<strong>合併的高度</strong>（縱軸），水平位置可以任意翻轉，兩個水平相鄰的葉子可能很晚才合併（<a href="ch18.html#s2">第 18 章 18.2 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch18.html">第 18 章 群集分析：沒有標籤時如何界定相似</a></p></div></div></article><article class="exam-q" id="q22" data-key="B" data-ch="15"><div class="ex-head"><span class="ex-tag">第 22 題</span><span class="q-state"></span></div><div class="prompt"><p>A real-valued variable \(Y\) is modeled as a function of two variables, \(X_1\) and \(X_2\). You are given the following observations:</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>關於樹狀圖：I. 群數由切割的高度決定。II. 觀察值的相近程度看水平距離。III. 在樹底部就合併的觀察值彼此相似。哪些正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I、III 對。II 錯：相近程度要看<strong>合併的高度</strong>（縱軸），水平位置可以任意翻轉，兩個水平相鄰的葉子可能很晚才合併（<a href="ch18.html#s2">第 18 章 18.2 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch18.html">第 18 章 群集分析：沒有標籤時如何界定相似</a></p></div></div></article><article class="exam-q" id="q22" data-key="B" data-ch="15"><div class="ex-head"><span class="ex-tag">第 22 題</span><span class="q-state"></span></div><div class="prompt"><p>A real-valued variable \(Y\) is modeled as a function of two variables, \(X_1\) and \(X_2\). You are given the following observations:</p>
 <table>
 <thead>
 <tr>
@@ -489,7 +489,7 @@
 <p>(C) 33.5</p>
 <p>(D) 35.5</p>
 <p>(E) 37.5</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>\(K=4\) 的 KNN 迴歸，9 筆資料見表。求 \((4,2)\) 的預測值。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>到 \((4,2)\) 的平方距離：\((4,1)\) 1、\((3,2)\) 1、\((5,3)\) 2、\((4,4)\) 4，下一個 \((2,4)\) 與 \((3,5)\) 都是 8 以上。最近 4 點的 \(Y\)：27、32、28、39，平均 \(=31.5\)（<a href="ch15.html">第 15 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch15.html">第 15 章 K 最近鄰：從最佳分類到局部預測</a></p></div></div></article><article class="exam-q" id="q23" data-key="E" data-ch="4"><div class="ex-head"><span class="ex-tag">第 23 題</span><span class="q-state"></span></div><div class="prompt"><p>The following two models were fit to 20 observations:</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(K=4\) 的 KNN 迴歸，9 筆資料見表。求 \((4,2)\) 的預測值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>到 \((4,2)\) 的平方距離：\((4,1)\) 1、\((3,2)\) 1、\((5,3)\) 2、\((4,4)\) 4，下一個 \((2,4)\) 與 \((3,5)\) 都是 8 以上。最近 4 點的 \(Y\)：27、32、28、39，平均 \(=31.5\)（<a href="ch15.html">第 15 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch15.html">第 15 章 K 最近鄰：從最佳分類到局部預測</a></p></div></div></article><article class="exam-q" id="q23" data-key="E" data-ch="4"><div class="ex-head"><span class="ex-tag">第 23 題</span><span class="q-state"></span></div><div class="prompt"><p>The following two models were fit to 20 observations:</p>
 <ul>
 <li>Model 1: \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\varepsilon\)</li>
 <li>Model 2: \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\beta_3X_3+\beta_4X_4+\varepsilon\)</li>
@@ -506,7 +506,7 @@
 <p>(C) 0.65</p>
 <p>(D) 0.66</p>
 <p>(E) 0.67</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>20 筆資料，模型 1 有 \(X_1,X_2\)，模型 2 再加 \(X_3,X_4\)。檢定 \(\beta_3=\beta_4=0\) 的 \(F=1.875\)，模型 1 的 \(R^2=0.589\)。求模型 2 的 \(R^2\)。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F\) 用 \(R^2\) 寫：\(F=\dfrac{(R_2^2-R_1^2)/2}{(1-R_2^2)/15}\)，分母自由度 \(20-5=15\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆資料，模型 1 有 \(X_1,X_2\)，模型 2 再加 \(X_3,X_4\)。檢定 \(\beta_3=\beta_4=0\) 的 \(F=1.875\)，模型 1 的 \(R^2=0.589\)。求模型 2 的 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F\) 用 \(R^2\) 寫：\(F=\dfrac{(R_2^2-R_1^2)/2}{(1-R_2^2)/15}\)，分母自由度 \(20-5=15\)。</p>
 <p>\[1.875=7.5\cdot\frac{R_2^2-0.589}{1-R_2^2}\ \Rightarrow\ 0.25(1-R_2^2)=R_2^2-0.589\ \Rightarrow\ R_2^2=\frac{0.839}{1.25}=0.6712\]</p>
 <p>（<a href="ch04.html">第 4 章</a>）</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch04.html">第 4 章 線性迴歸：F 檢定與巢狀模型</a></p></div></div></article><article class="exam-q" id="q24" data-key="B" data-ch="12"><div class="ex-head"><span class="ex-tag">第 24 題</span><span class="q-state"></span></div><div class="prompt"><p>For a generalized linear model for the probability of a claim:</p>
 <div class="items">
@@ -555,7 +555,7 @@
 <p>(C) 0.35</p>
 <p>(D) 0.40</p>
 <p>(E) 0.45</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>二項 GLM、互補 log-log 連結，係數見表。求 34 歲男性、開 SUV 的理賠<strong>勝算</strong>。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，34 歲屬於基準年齡層（25～65），年齡項為 0：\(\eta=-2.05+0.40+0.32=-1.33\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二項 GLM、互補 log-log 連結，係數見表。求 34 歲男性、開 SUV 的理賠<strong>勝算</strong>。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，34 歲屬於基準年齡層（25～65），年齡項為 0：\(\eta=-2.05+0.40+0.32=-1.33\)。</p>
 <p>第二步，cloglog 連結 \(\eta=\ln(-\ln(1-\pi))\)，反解 \(\pi=1-\exp(-e^{\eta})=1-\exp(-0.2645)=0.2324\)。</p>
 <p>第三步，勝算 \(=\pi/(1-\pi)=0.2324/0.7676=0.303\)（<a href="ch12.html#s1">第 12 章 12.1 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>cloglog 不是 logit，\(e^{\eta}\) 不是勝算。先求機率再換勝算。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch12.html">第 12 章 類別反應：二元、名目與次序模型</a></p></div></div></article><article class="exam-q" id="q25" data-key="A" data-ch="14"><div class="ex-head"><span class="ex-tag">第 25 題</span><span class="q-state"></span></div><div class="prompt"><p>For a generalized linear model, which of the following would make it more likely that the model is accepted?</p>
 <div class="items">
@@ -570,7 +570,7 @@
 <p>(C) II only</p>
 <p>(D) III only</p>
 <p>(E) IV only</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>對 GLM 而言，下列哪些會讓模型更可能被接受？I. AIC 較高。II. BIC 較高。III. 偏差較高。IV. Pearson 卡方較高。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>四個量都是「愈小愈好」：AIC、BIC 是 \(-2\ln L\) 加懲罰，偏差與 Pearson 卡方衡量配適值離實際值多遠。數值愈高代表配適愈差（<a href="ch14.html">第 14 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q26" data-key="B" data-ch="18"><div class="ex-head"><span class="ex-tag">第 26 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding K-means clustering is/are true.</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>對 GLM 而言，下列哪些會讓模型更可能被接受？I. AIC 較高。II. BIC 較高。III. 偏差較高。IV. Pearson 卡方較高。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>四個量都是「愈小愈好」：AIC、BIC 是 \(-2\ln L\) 加懲罰，偏差與 Pearson 卡方衡量配適值離實際值多遠。數值愈高代表配適愈差（<a href="ch14.html">第 14 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q26" data-key="B" data-ch="18"><div class="ex-head"><span class="ex-tag">第 26 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding K-means clustering is/are true.</p>
 <div class="items">
 <p>I. K-means clustering is robust to perturbations in the data.</p>
 <p>II. At each iteration of the algorithm, \(Kn\) distances are calculated, where \(n\) is the number of observations.</p>
@@ -582,7 +582,7 @@
 <p>(C) III only</p>
 <p>(D) I, II, and III</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>關於 K 平均：I. 對資料擾動很穩健。II. 每次迭代計算 \(Kn\) 個距離。III. 演算法可以用相關係數這類距離。哪些正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 錯：集群方法普遍對資料擾動不穩健，換掉幾筆資料結果可能大不同。II 對：每個點都要算到 \(K\) 個形心的距離。III 錯：K 平均的「重算形心」步驟只對平方歐氏距離有效（形心正是讓平方距離和最小的點）；用相關係數等其他相異度要改用階層式集群（<a href="ch18.html#s1">第 18 章 18.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch18.html">第 18 章 群集分析：沒有標籤時如何界定相似</a></p></div></div></article><article class="exam-q" id="q27" data-key="E" data-ch="3"><div class="ex-head"><span class="ex-tag">第 27 題</span><span class="q-state"></span></div><div class="prompt"><p>For a linear regression of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) you are given</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>關於 K 平均：I. 對資料擾動很穩健。II. 每次迭代計算 \(Kn\) 個距離。III. 演算法可以用相關係數這類距離。哪些正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 錯：集群方法普遍對資料擾動不穩健，換掉幾筆資料結果可能大不同。II 對：每個點都要算到 \(K\) 個形心的距離。III 錯：K 平均的「重算形心」步驟只對平方歐氏距離有效（形心正是讓平方距離和最小的點）；用相關係數等其他相異度要改用階層式集群（<a href="ch18.html#s1">第 18 章 18.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch18.html">第 18 章 群集分析：沒有標籤時如何界定相似</a></p></div></div></article><article class="exam-q" id="q27" data-key="E" data-ch="3"><div class="ex-head"><span class="ex-tag">第 27 題</span><span class="q-state"></span></div><div class="prompt"><p>For a linear regression of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) you are given</p>
 <div class="items">
 <p>(i) There are 21 observations.</p>
 <p>(ii) The fitted value of \(\beta_1\) is 1.674.</p>
@@ -596,7 +596,7 @@
 <p>(C) 2.08</p>
 <p>(D) 2.10</p>
 <p>(E) 2.12</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>簡單迴歸 21 筆，\(b_1=1.674\)，RSS \(=25.882\)，\(S_{xx}=30.12\)。求 \(\beta_1\) 的 95% 信賴區間上界。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，\(s^2=\text{RSS}/(n-2)=25.882/19=1.3622\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單迴歸 21 筆，\(b_1=1.674\)，RSS \(=25.882\)，\(S_{xx}=30.12\)。求 \(\beta_1\) 的 95% 信賴區間上界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，\(s^2=\text{RSS}/(n-2)=25.882/19=1.3622\)。</p>
 <p>第二步，\(\text{se}(b_1)=s/\sqrt{S_{xx}}=\sqrt{1.3622/30.12}=0.2127\)。</p>
 <p>第三步，\(t_{0.975,19}=2.0930\)，上界 \(=1.674+2.0930(0.2127)=2.119\)（<a href="ch03.html#s3">第 3 章 3.3 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch03.html">第 3 章 線性迴歸：標準誤、解釋力與 t 檢定</a></p></div></div></article><article class="exam-q" id="q28" data-key="E" data-ch="21"><div class="ex-head"><span class="ex-tag">第 28 題</span><span class="q-state"></span></div><div class="prompt"><p>A time series with 15 terms has been double exponentially smoothed. You are given</p>
 <ol>
@@ -611,7 +611,7 @@
 <p>(C) 168</p>
 <p>(D) 184</p>
 <p>(E) 200</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>15 期的數列做雙重指數平滑，\(w=0.3\)，一次平滑值 \(\hat s_{15}=72\)，二次平滑值 \(\hat s_{15}^{(2)}=56\)。求 \(y_{18}\) 的預測。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>雙重平滑用兩個平滑值估計當期的截距與斜率：</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>15 期的數列做雙重指數平滑，\(w=0.3\)，一次平滑值 \(\hat s_{15}=72\)，二次平滑值 \(\hat s_{15}^{(2)}=56\)。求 \(y_{18}\) 的預測。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>雙重平滑用兩個平滑值估計當期的截距與斜率：</p>
 <p>\[b_0=2\hat s_{15}-\hat s_{15}^{(2)}=2(72)-56=88,\qquad b_1=\frac{1-w}{w}\left(\hat s_{15}-\hat s_{15}^{(2)}\right)=\frac{0.7}{0.3}(16)=37.33\]</p>
 <p>往前 3 期：\(\hat y_{18}=88+3(37.33)=200\)（<a href="ch21.html#s2">第 21 章 21.2 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>斜率係數是 \((1-w)/w\)，講義的 \(w\) 是舊值權重；寫反成 \(w/(1-w)\) 會得 108.6。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch21.html">第 21 章 預測模型：平滑、季節、單根與波動</a></p></div></div></article><article class="exam-q" id="q29" data-key="C" data-ch="13"><div class="ex-head"><span class="ex-tag">第 29 題</span><span class="q-state"></span></div><div class="prompt"><p>A zero-inflated model consists of a Poisson distribution with mean \(\lambda\) and a 0 component. The Poisson component has a weight of 0.8.</p>
 <p>Determine which of the following statements is true for this model.</p>
@@ -626,7 +626,7 @@
 <p>(C) II and III only</p>
 <p>(D) I, II, and III</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>零膨脹卜瓦松：以 0.2 的機率取 0，以 0.8 的機率來自平均 \(\lambda\) 的卜瓦松。I. 取 0 的機率是 0.2。II. 平均為 \(0.8\lambda\)。III. 取 2 的機率是取 1 的 \(\lambda/2\) 倍。哪些正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 錯：卜瓦松部分本身也會產生 0，\(\Pr(0)=0.2+0.8e^{-\lambda}\)。II 對：混合分配的平均是加權平均 \(0.2(0)+0.8\lambda\)。III 對：\(y\ge1\) 時機率都是 \(0.8\times\) 卜瓦松機率，比值與卜瓦松相同：\(\dfrac{e^{-\lambda}\lambda^2/2}{e^{-\lambda}\lambda}=\dfrac\lambda2\)（<a href="ch13.html#s3">第 13 章 13.3 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q30" data-key="E" data-ch="7"><div class="ex-head"><span class="ex-tag">第 30 題</span><span class="q-state"></span></div><div class="prompt"><p>Linear regression models are fitted based on 15 observations. Four predictors are considered. Subset selection is used to select the most significant variables. The best models for each number of predictors are</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>零膨脹卜瓦松：以 0.2 的機率取 0，以 0.8 的機率來自平均 \(\lambda\) 的卜瓦松。I. 取 0 的機率是 0.2。II. 平均為 \(0.8\lambda\)。III. 取 2 的機率是取 1 的 \(\lambda/2\) 倍。哪些正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 錯：卜瓦松部分本身也會產生 0，\(\Pr(0)=0.2+0.8e^{-\lambda}\)。II 對：混合分配的平均是加權平均 \(0.2(0)+0.8\lambda\)。III 對：\(y\ge1\) 時機率都是 \(0.8\times\) 卜瓦松機率，比值與卜瓦松相同：\(\dfrac{e^{-\lambda}\lambda^2/2}{e^{-\lambda}\lambda}=\dfrac\lambda2\)（<a href="ch13.html#s3">第 13 章 13.3 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q30" data-key="E" data-ch="7"><div class="ex-head"><span class="ex-tag">第 30 題</span><span class="q-state"></span></div><div class="prompt"><p>Linear regression models are fitted based on 15 observations. Four predictors are considered. Subset selection is used to select the most significant variables. The best models for each number of predictors are</p>
 <table>
 <thead>
 <tr>
@@ -664,7 +664,7 @@
 <p>(C) 2</p>
 <p>(D) 3</p>
 <p>(E) 4</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>15 筆資料、4 個候選變數，各大小的最佳模型 RSS 見表。用調整 \(R^2\) 會選幾個變數？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\bar R^2=1-\dfrac{\text{RSS}/(n-d-1)}{\text{TSS}/(n-1)}\)，TSS 固定，所以只要比 \(\text{RSS}/(n-d-1)\)，愈小愈好：</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>15 筆資料、4 個候選變數，各大小的最佳模型 RSS 見表。用調整 \(R^2\) 會選幾個變數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\bar R^2=1-\dfrac{\text{RSS}/(n-d-1)}{\text{TSS}/(n-1)}\)，TSS 固定，所以只要比 \(\text{RSS}/(n-d-1)\)，愈小愈好：</p>
 <table>
 <thead>
 <tr>
@@ -707,7 +707,7 @@
 <p>(C) III only</p>
 <p>(D) I, II, and III</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>關於隨機森林：I. \(B\) 再大也不會過度配適。II. 每次分割考慮固定數量的變數。III. 隨機森林能降低變異數。哪些正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 對：增加樹的棵數只是讓平均更穩定，不會過度配適（boosting 才會）。II 對：每次分割都隨機抽 \(m\) 個（固定數量）變數。III 對：平均去相關的樹，變異數比平均高度相關的樹更低（<a href="ch16.html#s5">第 16 章 16.5 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q32" data-key="E" data-ch="15"><div class="ex-head"><span class="ex-tag">第 32 題</span><span class="q-state"></span></div><div class="prompt"><p>The random variable \(X\) has four possible values: A, B, C, and D. The random variable \(Y\) has three possible values: 1, 2, and 3. The probabilities of these values are as follows:</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>關於隨機森林：I. \(B\) 再大也不會過度配適。II. 每次分割考慮固定數量的變數。III. 隨機森林能降低變異數。哪些正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 對：增加樹的棵數只是讓平均更穩定，不會過度配適（boosting 才會）。II 對：每次分割都隨機抽 \(m\) 個（固定數量）變數。III 對：平均去相關的樹，變異數比平均高度相關的樹更低（<a href="ch16.html#s5">第 16 章 16.5 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q32" data-key="E" data-ch="15"><div class="ex-head"><span class="ex-tag">第 32 題</span><span class="q-state"></span></div><div class="prompt"><p>The random variable \(X\) has four possible values: A, B, C, and D. The random variable \(Y\) has three possible values: 1, 2, and 3. The probabilities of these values are as follows:</p>
 <table>
 <thead>
 <tr>
@@ -756,7 +756,7 @@
 <p>(C) 0.56</p>
 <p>(D) 0.57</p>
 <p>(E) 0.58</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>\(X\) 取 A～D、\(Y\) 取 1～3，機率見表。求用 \(X\) 預測 \(Y\) 的貝氏錯誤率。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>貝氏分類器在每個 \(x\) 都選條件機率最大的類別，錯誤率 \(=1-\max_y\Pr(Y=y\mid x)\)；再依 \(\Pr(X=x)\) 加權：</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(X\) 取 A～D、\(Y\) 取 1～3，機率見表。求用 \(X\) 預測 \(Y\) 的貝氏錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>貝氏分類器在每個 \(x\) 都選條件機率最大的類別，錯誤率 \(=1-\max_y\Pr(Y=y\mid x)\)；再依 \(\Pr(X=x)\) 加權：</p>
 <table>
 <thead>
 <tr>
@@ -798,7 +798,7 @@
 <p>(C) 1.62</p>
 <p>(D) 1.85</p>
 <p>(E) 2.02</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>AR(1)：\(y_t=2-0.7y_{t-1}+\varepsilon_t\)，\(y_T=4\)。求往前 4 步的預測。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>多步預測就是把上一步的預測值代回去（未來誤差的期望為 0）：</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1)：\(y_t=2-0.7y_{t-1}+\varepsilon_t\)，\(y_T=4\)。求往前 4 步的預測。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>多步預測就是把上一步的預測值代回去（未來誤差的期望為 0）：</p>
 <p>\(\hat y_{T+1}=2-0.7(4)=-0.8\)；\(\hat y_{T+2}=2-0.7(-0.8)=2.56\)；\(\hat y_{T+3}=2-0.7(2.56)=0.208\)；\(\hat y_{T+4}=2-0.7(0.208)=1.854\)。</p>
 <p>（<a href="ch20.html">第 20 章</a>）預測值會在長期平均 \(2/1.7=1.176\) 附近擺盪收斂，因為 \(\beta_1&lt;0\)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch20.html">第 20 章 自迴歸：記憶、估計與多步預測</a></p></div></div></article><article class="exam-q" id="q34" data-key="D" data-ch="11,13"><div class="ex-head"><span class="ex-tag">第 34 題</span><span class="q-state"></span></div><div class="prompt"><p>For a generalized linear model for claim frequency, you are given:</p>
 <p>Response variable: Claim frequency
@@ -858,7 +858,7 @@ Link: log</p>
 <p>(C) 2.5</p>
 <p>(D) 2.7</p>
 <p>(E) 2.9</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>負二項 GLM、對數連結，過度離散參數 1.3，係數見表。求「地區 B、前一年 1 次理賠」保戶理賠次數的變異數。</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，\(\ln\mu=0.205+0.132+0.405=0.742\)，\(\mu=e^{0.742}=2.100\)。</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>負二項 GLM、對數連結，過度離散參數 1.3，係數見表。求「地區 B、前一年 1 次理賠」保戶理賠次數的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，\(\ln\mu=0.205+0.132+0.405=0.742\)，\(\mu=e^{0.742}=2.100\)。</p>
 <p>第二步，講義在這題的設定下把過度離散參數當成「變異數是平均的幾倍」：\(\operatorname{Var}=1.3\mu=2.73\)（<a href="ch11.html#s1">第 11 章 11.1 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>負二項有不同的參數化。若用 ISLR／R 常見的 \(\operatorname{Var}=\mu+\kappa\mu^2\)，會得 \(2.1+1.3(2.1^2)=7.83\)，不在選項中；看選項範圍可以判斷題目採用的是「變異數＝參數 × 平均」。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch11.html">第 11 章 廣義線性模型：分配、連結與估計</a>、<a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q35" data-key="C" data-ch="10"><div class="ex-head"><span class="ex-tag">第 35 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Underfitting a model results in biased estimates.</p>
@@ -871,4 +871,4 @@ Link: log</p>
 <p>(C) I and III only</p>
 <p>(D) II and III only</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><details class="zh"><summary>看中文題意（不影響作答）</summary><p>I. 模型配適不足（漏放變數）會導致估計偏誤。II. 過度配適（多放變數）會導致估計偏誤。III. 嚴重設限的資料會導致估計偏誤。哪些正確？</p></details><div class="exam-sol" hidden><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 對：遺漏重要變數時，保留下來的係數會吸收被遺漏變數的效果（遺漏變數偏誤）。II 錯：多放無關變數，估計仍不偏，只是變異數變大。III 對：大額理賠被截斷時，觀察到的資料系統性偏低（<a href="ch10.html">第 10 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch10.html">第 10 章 如何解讀迴歸結果</a></p></div></div></article></section><div class="navfoot"><a href="exams.html">← 練習測驗列表</a><a href="exam5.html">練習測驗 5 →</a></div></main></body></html>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>I. 模型配適不足（漏放變數）會導致估計偏誤。II. 過度配適（多放變數）會導致估計偏誤。III. 嚴重設限的資料會導致估計偏誤。哪些正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 對：遺漏重要變數時，保留下來的係數會吸收被遺漏變數的效果（遺漏變數偏誤）。II 錯：多放無關變數，估計仍不偏，只是變異數變大。III 對：大額理賠被截斷時，觀察到的資料系統性偏低（<a href="ch10.html">第 10 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch10.html">第 10 章 如何解讀迴歸結果</a></p></div></div></article></section><div class="navfoot"><a href="exams.html">← 練習測驗列表</a><a href="exam5.html">練習測驗 5 →</a></div></main></body></html>
