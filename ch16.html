@@ -192,7 +192,9 @@
 <div class="opts">
 <p>(A) 4.7　(B) 6.6　(C) 7.4　(D) 9.2　(E) 9.4</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>根節點：ShelveLoc 是 Good，不是 Bad 或 Medium，往右。右節點：Price = 120 ≥ 110，往左，到 9.2。</p></div></div></article><article class="exercise" id="q16-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.3 題</b><small>・講義 p.286・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #33] The regression tree shown below was produced from a dataset of auto claim payments. Age Category (1, 2, 3, 4, 5, 6) and Vehicle Age (1, 2, 3, 4) are both predictor variables, and log of claim amount (LCA) is the dependent variable.</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>根節點：ShelveLoc 是 Good，不是 Bad 或 Medium，往右。右節點：Price = 120 ≥ 110，往左，到 9.2。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>Good、120</strong>：這筆的 ShelveLoc 與 Price，依序比對樹上的條件；Age、Advertising 用不到。</li>
+</ul></div></div></article><article class="exercise" id="q16-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.3 題</b><small>・講義 p.286・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #33] The regression tree shown below was produced from a dataset of auto claim payments. Age Category (1, 2, 3, 4, 5, 6) and Vehicle Age (1, 2, 3, 4) are both predictor variables, and log of claim amount (LCA) is the dependent variable.</p>
 <figure><img src="assets/fig/ch16-ex3.svg" alt="依題目原圖重畫。" loading="lazy"><figcaption>依題目原圖重畫。</figcaption></figure>
 
 <p>Consider three autos I, II, III:</p>
@@ -222,7 +224,9 @@
 <li>II：agecat ≥ 1.5 往左；veh_age = 5 ≥ 2.5 往右；agecat ≥ 4.5 往左；veh_age ≥ 3.5 往右，8.028。</li>
 <li>III：同 II，但最後 veh_age = 3 &lt; 3.5 往左，7.771。</li>
 </ul>
-<p>7.771 &lt; 8.028 &lt; 8.146。</p></div></div></article><article class="exercise" id="q16-4"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.4 題</b><small>・講義 p.287・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #51] You are given the following regression tree predicting the weight of ducks in kilograms (kg):</p>
+<p>7.771 &lt; 8.028 &lt; 8.146。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.5、2.5、4.5、3.5</strong>：樹上 agecat 與 veh_age 的分割點；三輛車依序代入。</li>
+</ul></div></div></article><article class="exercise" id="q16-4"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.4 題</b><small>・講義 p.287・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #51] You are given the following regression tree predicting the weight of ducks in kilograms (kg):</p>
 <figure><img src="assets/fig/ch16-ex4.svg" alt="依題目原圖重畫，注意每個節點左邊是 [no]、右邊是 [yes]。" loading="lazy"><figcaption>依題目原圖重畫，注意每個節點左邊是 [no]、右邊是 [yes]。</figcaption></figure>
 
 <p>You predict the weight of the following three ducks:</p>
@@ -359,7 +363,9 @@ Z: Wing Span = 5.7 cm, Male, Age = 8 years</p>
 <p>(C) 20</p>
 <p>(D) 12</p>
 <p>(E) 17</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>迴歸樹根節點 \(X_1&lt;5\)；成立（左）時再問 \(X_2&lt;3\)，葉子預測 10（成立）與 14（不成立）；\(X_1\ge5\) 時預測 20。求 \((4,6)\) 的預測。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X_1=4&lt;5\) 往左；\(X_2=6\ge3\) 往右，14。(D)、(E) 是把葉子平均，樹不會這樣做。</p></div></div></article><article class="exercise concept-q" id="qC16-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A binary decision tree has 7 internal (split) nodes.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>迴歸樹根節點 \(X_1&lt;5\)；成立（左）時再問 \(X_2&lt;3\)，葉子預測 10（成立）與 14（不成立）；\(X_1\ge5\) 時預測 20。求 \((4,6)\) 的預測。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X_1=4&lt;5\) 往左；\(X_2=6\ge3\) 往右，14。(D)、(E) 是把葉子平均，樹不會這樣做。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(4,6)</strong>：\(X_1=4&lt;5\) 往左，\(X_2=6\ge3\) 往右，到 14。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A binary decision tree has 7 internal (split) nodes.</p>
 <p>Determine the number of terminal nodes.</p>
 <div class="opts">
 <p>(A) 7</p>
@@ -383,7 +389,9 @@ Z: Wing Span = 5.7 cm, Male, Age = 8 years</p>
 <p>(C) A; 5/7</p>
 <p>(D) A; 5/12</p>
 <p>(E) B; 5/12</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹某個葉子有 A 類 7 筆、B 類 5 筆，預測哪一類？錯誤率多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>多數決預測 A；錯誤率 \(1-7/12=5/12\)。(C) 分母用錯。</p></div></div></article></div></section><section class="unit" id="s2"><h2>16.2 樹怎麼長出來：遞迴二元分割</h2><h3>一、迴歸樹：最小化 RSS</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹某個葉子有 A 類 7 筆、B 類 5 筆，預測哪一類？錯誤率多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>多數決預測 A；錯誤率 \(1-7/12=5/12\)。(C) 分母用錯。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7、5</strong>：A、B 的筆數；<strong>12</strong>：總筆數。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>16.2 樹怎麼長出來：遞迴二元分割</h2><h3>一、迴歸樹：最小化 RSS</h3>
 <p>理想上要找讓
 \[\text{RSS}=\sum_{j=1}^J\sum_{i\in R_j}(y_i-\hat y_{R_j})^2\]
 最小的分區，但可能的分法太多，算不完。實際用<strong>遞迴二元分割</strong>（recursive binary splitting）：</p>
@@ -620,7 +628,10 @@ Z: Wing Span = 5.7 cm, Male, Age = 8 years</p>
 \[\frac{41}{71}\cdot2\cdot\frac{12}{41}\cdot\frac{29}{41}+\frac{30}{71}\cdot2\cdot\frac{16}{30}\cdot\frac{14}{30}=0.2391+0.2103=0.4494 .\]
 <strong>用 \(X_2\)</strong>：\(X_2=0\) 共 45 人（15 過、30 沒過）；\(X_2=1\) 共 26 人（13、13）。
 \[\frac{45}{71}(0.4444)+\frac{26}{71}(0.5)=0.2817+0.1831=0.4648 .\]
-\(X_1\) 的 Gini 較小。</p></div></div></article><article class="exercise" id="q16-17"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.17 題</b><small>・講義 p.293・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:40] You are given the following classification decision tree and data set:</p>
+\(X_1\) 的 Gini 較小。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>41、30</strong>：\(X_1=0\)、1 的人數（5＋20＋7＋9、10＋10＋6＋4）；<strong>12、16</strong>：各自通過的人數。</li>
+<li><strong>45、26</strong>：\(X_2=0\)、1 的人數；<strong>71</strong>：總人數，當權數的分母。</li>
+</ul></div></div></article><article class="exercise" id="q16-17"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.17 題</b><small>・講義 p.293・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:40] You are given the following classification decision tree and data set:</p>
 <figure><img src="assets/fig/ch16-ex17.svg" alt="依題目原圖重畫。" loading="lazy"><figcaption>依題目原圖重畫。</figcaption></figure>
 
 <table>
@@ -691,7 +702,10 @@ Z: Wing Span = 5.7 cm, Male, Age = 8 years</p>
 <li>\(X_1\ge21\)、\(X_2=\) Y：\(i=4,6\)，T、F 各一。錯誤率 \(1/2\)、Gini \(1/2\)、熵 \(\ln2=0.6931\)。</li>
 <li>\(X_1\ge21\)、\(X_2=\) N：\(i=2,5\)，T、F 各一。同上。</li>
 </ul>
-<p>加總：錯誤率 1.333、Gini 1.444、熵 2.023。題目要的是加總（不是加權平均），講義也這樣解。</p></div></div></article><article class="exercise" id="q16-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.18 題</b><small>・講義 p.293・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #9] A classification tree is being constructed to predict if an insurance policy will lapse. A random sample of 100 policies contains 30 that lapsed. You are considering two splits:</p>
+<p>加總：錯誤率 1.333、Gini 1.444、熵 2.023。題目要的是加總（不是加權平均），講義也這樣解。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>21、Y／N</strong>：樹的分割條件；七筆資料依 \(X_1\)、\(X_2\) 分到三片葉子。</li>
+<li><strong>加總</strong>：題目要的是三片葉子的指標直接相加，不加權。</li>
+</ul></div></div></article><article class="exercise" id="q16-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.18 題</b><small>・講義 p.293・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #9] A classification tree is being constructed to predict if an insurance policy will lapse. A random sample of 100 policies contains 30 that lapsed. You are considering two splits:</p>
 <p>Split 1: One node has 20 observations with 12 lapses and one node has 80 observations with 18 lapses.
 Split 2: One node has 10 observations with 8 lapses and one node has 90 observations with 22 lapses.</p>
 <p>The total Gini index after a split is the weighted average of the Gini index at each node, with the weights proportional to the number of observations in each node. The total entropy after a split is the weighted average of the entropy at each node, with the weights proportional to the number of observations in each node.</p>
@@ -741,7 +755,10 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 </tr>
 </tbody>
 </table>
-<p>三種準則都是分割 2 較好，三句話都錯。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC16-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A node of a classification tree has two classes with proportions 0.3 and 0.7.</p>
+<p>三種準則都是分割 2 較好，三句話都錯。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20 張（12 失效）、80 張（18）</strong>：分割 1 的兩個節點；<strong>10（8）、90（22）</strong>：分割 2。</li>
+<li><strong>錯誤數</strong>：每個節點少數類別的筆數，例如 20 張中失效 12 張，錯 8 張。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC16-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A node of a classification tree has two classes with proportions 0.3 and 0.7.</p>
 <p>Calculate the Gini index of the node.</p>
 <div class="opts">
 <p>(A) 0.42</p>
@@ -749,7 +766,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 0.30</p>
 <p>(D) 0.61</p>
 <p>(E) 0.58</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹某節點兩類比例 0.3、0.7，求 Gini 指數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.3(0.7)+0.7(0.3)=0.42\)。(B) 只算了一項；(D) 是熵 \(-0.3\ln0.3-0.7\ln0.7=0.611\)；(C) 是錯誤率。</p></div></div></article><article class="exercise concept-q" id="qC16-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A node of a classification tree has two classes in equal proportions.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹某節點兩類比例 0.3、0.7，求 Gini 指數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.3(0.7)+0.7(0.3)=0.42\)。(B) 只算了一項；(D) 是熵 \(-0.3\ln0.3-0.7\ln0.7=0.611\)；(C) 是錯誤率。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.3、0.7</strong>：兩類比例，Gini \(=\sum p(1-p)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A node of a classification tree has two classes in equal proportions.</p>
 <p>Calculate the entropy of the node (natural logarithm).</p>
 <div class="opts">
 <p>(A) 0.500</p>
@@ -757,7 +776,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 0.250</p>
 <p>(D) 0.347</p>
 <p>(E) 0.693</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹某節點兩類各半，求熵（自然對數）。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-2(0.5\ln0.5)=\ln2=0.693\)，這是兩類時熵的最大值。(A) 是 Gini 的最大值；(B) 是以 2 為底的熵。</p></div></div></article><article class="exercise concept-q" id="qC16-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression tree with one predictor is fitted to the data \((x,y)\): (1,1), (2,2), (3,7), (4,8).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹某節點兩類各半，求熵（自然對數）。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-2(0.5\ln0.5)=\ln2=0.693\)，這是兩類時熵的最大值。(A) 是 Gini 的最大值；(B) 是以 2 為底的熵。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5、0.5</strong>：兩類各半；熵 \(-\sum p\ln p=\ln2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression tree with one predictor is fitted to the data \((x,y)\): (1,1), (2,2), (3,7), (4,8).</p>
 <p>Calculate the RSS after the first split chosen by recursive binary splitting.</p>
 <div class="opts">
 <p>(A) 0.0</p>
@@ -765,7 +786,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 8.7</p>
 <p>(D) 36.7</p>
 <p>(E) 2.0</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>一個解釋變數的迴歸樹，資料 (1,1)、(2,2)、(3,7)、(4,8)。遞迴二元分割選出的第一刀之後，RSS 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>切在 2 與 3 之間：兩群平均 1.5、7.5，RSS \(=0.5+0.5=1.0\)。切在 1、2 之間：\(\{1\}\) 與 \(\{2,7,8\}\)（平均 5.67，RSS 20.67）；切在 3、4 之間：\(\{1,2,7\}\)（平均 3.33，RSS 20.67）與 \(\{8\}\)。所以選中間那刀。(D) 是不分割時的總平方和。</p></div></div></article><article class="exercise concept-q" id="qC16-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A split produces two nodes: Node 1 has 10 observations (8 class A, 2 class B), and Node 2 has 30 observations (15 class A, 15 class B).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>一個解釋變數的迴歸樹，資料 (1,1)、(2,2)、(3,7)、(4,8)。遞迴二元分割選出的第一刀之後，RSS 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>切在 2 與 3 之間：兩群平均 1.5、7.5，RSS \(=0.5+0.5=1.0\)。切在 1、2 之間：\(\{1\}\) 與 \(\{2,7,8\}\)（平均 5.67，RSS 20.67）；切在 3、4 之間：\(\{1,2,7\}\)（平均 3.33，RSS 20.67）與 \(\{8\}\)。所以選中間那刀。(D) 是不分割時的總平方和。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1,1)、(2,2)、(3,7)、(4,8)</strong>：四筆資料；切在 2、3 之間兩群平均 1.5、7.5。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A split produces two nodes: Node 1 has 10 observations (8 class A, 2 class B), and Node 2 has 30 observations (15 class A, 15 class B).</p>
 <p>Calculate the total Gini index after the split.</p>
 <div class="opts">
 <p>(A) 0.410</p>
@@ -774,7 +797,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(D) 0.500</p>
 <p>(E) 0.820</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分割後兩個節點：節點 1 有 10 筆（A 8、B 2），節點 2 有 30 筆（A、B 各 15）。求分割後的總 Gini。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>節點 1：\(2(0.8)(0.2)=0.32\)；節點 2：\(0.5\)。以觀察數加權：\(\frac{10(0.32)+30(0.5)}{40}=0.455\)。</p>
-<p>(A) 是兩者的簡單平均；(E) 是直接相加。</p></div></div></article><article class="exercise concept-q" id="qC16-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about recursive binary splitting is/are true.</p>
+<p>(A) 是兩者的簡單平均；(E) 是直接相加。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、30</strong>：兩個節點的筆數，當權數；<strong>0.8、0.2</strong>／<strong>0.5、0.5</strong>：兩個節點的比例。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about recursive binary splitting is/are true.</p>
 <div class="items">
 <p>I. It is greedy: each split is the best split at that step only.</p>
 <p>II. It is top-down: it starts from a single region containing all observations.</p>
@@ -948,13 +973,19 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <li>IV：\(82+81+11+86=260\)，4 片，296。</li>
 <li>V：\(251+11+86=348\)，3 片，375。</li>
 </ul>
-<p>IV 最小。虛無模型的 RSS 用不到。</p></div></div></article><article class="exercise" id="q16-11"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.11 題</b><small>・講義 p.292・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a regression tree, two nodes of the tree have the following response values:</p>
+<p>IV 最小。虛無模型的 RSS 用不到。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>82、81、11、20、58</strong>：五片葉子的 RSS；<strong>251、209、86</strong>：剪掉 S、T、X 之後的 RSS。</li>
+<li><strong>9</strong>：α，每片葉子罰 9。</li>
+</ul></div></div></article><article class="exercise" id="q16-11"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 16.11 題</b><small>・講義 p.292・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a regression tree, two nodes of the tree have the following response values:</p>
 <p>\(R_4\): 2, 3, 3, 4, 5
 \(R_5\): 2, 4, 6</p>
 <p>The tree is pruned using cost complexity pruning. The split of \(R_4\) and \(R_5\) is the optimal one to prune.</p>
 <p>Determine the smallest value of \(\alpha\) for which pruning will occur.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>迴歸樹的兩個節點的反應值：\(R_4\)：2、3、3、4、5；\(R_5\)：2、4、6。以成本複雜度修剪，\(R_4\) 與 \(R_5\) 的分割是最適合剪掉的。求會發生修剪的最小 \(\alpha\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.675</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>分開：\(R_4\) 平均 3.4，平方和 \(1.96+0.16+0.16+0.36+2.56=5.2\)；\(R_5\) 平均 4，平方和 8；合計 13.2。</p>
 <p>合併：8 個值平均 3.625，平方和 \(119-8(3.625^2)=13.875\)。</p>
-<p>剪掉使 RSS 增加 0.675、葉子少 1，\(\alpha\ge0.675\) 時剪掉。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC16-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>In cost complexity pruning, collapsing a certain internal node into a single leaf increases the RSS by 12 and reduces the number of terminal nodes from 4 to 1.</p>
+<p>剪掉使 RSS 增加 0.675、葉子少 1，\(\alpha\ge0.675\) 時剪掉。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、3、3、4、5</strong>：\(R_4\) 的值，平均 3.4；<strong>2、4、6</strong>：\(R_5\)，平均 4。</li>
+<li><strong>119</strong>：8 個值的平方和；<strong>3.625</strong>：合併後的平均。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC16-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>In cost complexity pruning, collapsing a certain internal node into a single leaf increases the RSS by 12 and reduces the number of terminal nodes from 4 to 1.</p>
 <p>Determine the smallest \(\alpha\) for which this pruning is worthwhile.</p>
 <div class="opts">
 <p>(A) 12</p>
@@ -984,7 +1015,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) Tree A; 108</p>
 <p>(D) Tree B; 134</p>
 <p>(E) They tie at 145</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\alpha=5\) 比較兩棵子樹：A 的 RSS 100、8 片葉子；B 的 RSS 130、4 片葉子。選哪一棵？成本多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>A：\(100+5(8)=140\)；B：\(130+5(4)=150\)。選 A。(C)、(D) 忘了乘 \(\alpha\)。</p></div></div></article></div></section><section class="unit" id="s4"><h2>16.4 樹與線性模型</h2><p><strong>樹的優點</strong>（樣題 29）：</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\alpha=5\) 比較兩棵子樹：A 的 RSS 100、8 片葉子；B 的 RSS 130、4 片葉子。選哪一棵？成本多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>A：\(100+5(8)=140\)；B：\(130+5(4)=150\)。選 A。(C)、(D) 忘了乘 \(\alpha\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>100、8</strong>／<strong>130、4</strong>：兩棵子樹的 RSS 與葉子數；<strong>5</strong>：α。</li>
+</ul></div></div></article></div></section><section class="unit" id="s4"><h2>16.4 樹與線性模型</h2><p><strong>樹的優點</strong>（樣題 29）：</p>
 <ol>
 <li>容易解釋，甚至比線性迴歸更容易向非專業人士說明。</li>
 <li>比較接近人做決定的方式。</li>
@@ -1118,7 +1151,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(D) 4.00</p>
 <p>(E) 0.25</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>100 棵 bagging 的樹在某點的預測變異數都是 4，任兩棵相關係數 0.25。求平均預測的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\rho\sigma^2+\frac{1-\rho}{B}\sigma^2=1+\frac{0.75}{100}(4)=1.03\)。</p>
-<p>(A) 假設樹獨立（\(\sigma^2/B\)）；(B) 是 \(B\to\infty\) 的極限。</p></div></div></article><article class="exercise concept-q" id="qC16-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Bagged trees have prediction variance \(\sigma^2=4\) and pairwise correlation \(\rho=0.25\).</p>
+<p>(A) 假設樹獨立（\(\sigma^2/B\)）；(B) 是 \(B\to\infty\) 的極限。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：每棵樹的變異數 \(\sigma^2\)；<strong>0.25</strong>：相關係數 ρ；<strong>100</strong>：樹的棵數 B。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Bagged trees have prediction variance \(\sigma^2=4\) and pairwise correlation \(\rho=0.25\).</p>
 <p>Determine the limit of the variance of the bagged prediction as \(B\to\infty\).</p>
 <div class="opts">
 <p>(A) 1.00</p>
@@ -1126,14 +1161,18 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 0.25</p>
 <p>(D) 4.00</p>
 <p>(E) 3.00</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>bagging 的樹預測變異數 4、兩兩相關 0.25。\(B\to\infty\) 時平均預測的變異數趨近多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>極限是 \(\rho\sigma^2=1\)。樹之間有相關，再多棵也降不到 0；隨機森林就是要降低 \(\rho\)。</p></div></div></article><article class="exercise concept-q" id="qC16-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-3</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>For a large training set, determine the approximate proportion of observations that are not used to build a given bagged tree.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>bagging 的樹預測變異數 4、兩兩相關 0.25。\(B\to\infty\) 時平均預測的變異數趨近多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>極限是 \(\rho\sigma^2=1\)。樹之間有相關，再多棵也降不到 0；隨機森林就是要降低 \(\rho\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ρσ²＝0.25×4</strong>：B 無限大時第二項消失，只剩這一項。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-3</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>For a large training set, determine the approximate proportion of observations that are not used to build a given bagged tree.</p>
 <div class="opts">
 <p>(A) 0.500</p>
 <p>(B) 0.368</p>
 <p>(C) 0.632</p>
 <p>(D) 0.250</p>
 <p>(E) 0.100</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>訓練資料很大時，某一棵 bagging 的樹大約有多少比例的觀察沒被用到？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-1/n)^n\to e^{-1}=0.368\)，這些是袋外觀察。(C) 是被用到的比例。</p></div></div></article><article class="exercise concept-q" id="qC16-5-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-4</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>A random forest uses \(m=4\) of \(p=16\) predictors at each split.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>訓練資料很大時，某一棵 bagging 的樹大約有多少比例的觀察沒被用到？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-1/n)^n\to e^{-1}=0.368\)，這些是袋外觀察。(C) 是被用到的比例。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1−1/n)ⁿ</strong>：每次都沒抽到某筆的機率，n 大時趨近 \(e^{-1}\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-5-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-4</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>A random forest uses \(m=4\) of \(p=16\) predictors at each split.</p>
 <p>Calculate the probability that a given split does not consider the strongest predictor.</p>
 <div class="opts">
 <p>(A) 0.25</p>
@@ -1141,7 +1180,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 0.50</p>
 <p>(D) 0.75</p>
 <p>(E) 0.94</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>隨機森林每次分割從 16 個變數中選 4 個。某次分割沒有考慮最強變數的機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{p-m}{p}=\frac{12}{16}=0.75\)。(A) 是考慮到它的機率。</p></div></div></article><article class="exercise concept-q" id="qC16-5-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-5</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>A random forest is built for a problem with \(p=16\) predictors.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>隨機森林每次分割從 16 個變數中選 4 個。某次分割沒有考慮最強變數的機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{p-m}{p}=\frac{12}{16}=0.75\)。(A) 是考慮到它的機率。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>16、4</strong>：p 與 m；最強變數不在 4 個候選裡的機率 \((16-4)/16\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-5-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-5</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>A random forest is built for a problem with \(p=16\) predictors.</p>
 <p>Determine the typical choice of \(m\), the number of predictors considered at each split.</p>
 <div class="opts">
 <p>(A) 16</p>
@@ -1149,7 +1190,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 2</p>
 <p>(D) 1</p>
 <p>(E) 4</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>16 個解釋變數的問題建立隨機森林，每次分割考慮的變數數 \(m\) 通常取多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(m\approx\sqrt p=4\)。(A) 就是 bagging；(B) 是 \(p/2\)（樣題 41 的錯誤選項）。</p></div></div></article><article class="exercise concept-q" id="qC16-5-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-6</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about bagging is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>16 個解釋變數的問題建立隨機森林，每次分割考慮的變數數 \(m\) 通常取多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(m\approx\sqrt p=4\)。(A) 就是 bagging；(B) 是 \(p/2\)（樣題 41 的錯誤選項）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>√16</strong>：隨機森林常用 \(m\approx\sqrt p\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-5-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.5-6</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about bagging is/are true.</p>
 <div class="items">
 <p>I. Each bagged tree is pruned to reduce its variance.</p>
 <p>II. Using too many trees causes bagging to overfit.</p>
@@ -1332,7 +1375,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <li>第 3 棵：\(X_7&lt;6.5\) 是 → \(X_1=\) Y 否 → 2.81。</li>
 <li>第 4 棵：\(X_6&lt;1\) 是 → 0.34。</li>
 </ul>
-<p>預測 \(=0.2(3.14+3.5+2.81+0.34)=1.958\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘了乘 \(\lambda\) 會得到 9.79，選 (D)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC16-6-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.6-1</b><small>仿 SOA 樣題・<a href="#s6">回到本節開頭</a></small></div><div class="prompt"><p>A boosted regression tree uses \(\lambda=0.1\). Initially \(\hat f=0\). For an observation with \(y=80\), the first tree predicts 50.</p>
+<p>預測 \(=0.2(3.14+3.5+2.81+0.34)=1.958\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3.14、3.5、2.81、0.34</strong>：四棵樹各自走到的葉子值；<strong>0.2</strong>：λ。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘了乘 \(\lambda\) 會得到 9.79，選 (D)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC16-6-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.6-1</b><small>仿 SOA 樣題・<a href="#s6">回到本節開頭</a></small></div><div class="prompt"><p>A boosted regression tree uses \(\lambda=0.1\). Initially \(\hat f=0\). For an observation with \(y=80\), the first tree predicts 50.</p>
 <p>Calculate the residual for this observation after the first update.</p>
 <div class="opts">
 <p>(A) 30</p>
@@ -1340,7 +1385,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 75</p>
 <p>(D) 5</p>
 <p>(E) 45</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>boosting 的 \(\lambda=0.1\)，一開始 \(\hat f=0\)。某觀察 \(y=80\)，第一棵樹預測 50。第一次更新後的殘差是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(r=80-0.1(50)=75\)。(A) 忘了乘 \(\lambda\)；(B) 是乘在 \(y\) 上；(D) 是更新後的預測。</p></div></div></article><article class="exercise concept-q" id="qC16-6-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.6-2</b><small>仿 SOA 樣題・<a href="#s6">回到本節開頭</a></small></div><div class="prompt"><p>A boosted regression tree uses \(\lambda=0.1\). Initially \(\hat f=0\). For an observation with \(y=80\), the first tree predicts 50.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>boosting 的 \(\lambda=0.1\)，一開始 \(\hat f=0\)。某觀察 \(y=80\)，第一棵樹預測 50。第一次更新後的殘差是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(r=80-0.1(50)=75\)。(A) 忘了乘 \(\lambda\)；(B) 是乘在 \(y\) 上；(D) 是更新後的預測。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>80</strong>：y；<strong>0.1×50</strong>：只把第一棵樹的預測乘 λ 加進模型。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-6-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.6-2</b><small>仿 SOA 樣題・<a href="#s6">回到本節開頭</a></small></div><div class="prompt"><p>A boosted regression tree uses \(\lambda=0.1\). Initially \(\hat f=0\). For an observation with \(y=80\), the first tree predicts 50.</p>
 <p>Calculate the updated prediction \(\hat f(x)\) for this observation.</p>
 <div class="opts">
 <p>(A) 5</p>
@@ -1348,7 +1395,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <p>(C) 8</p>
 <p>(D) 75</p>
 <p>(E) 0</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題，第一次更新後的預測 \(\hat f(x)\) 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat f=0+0.1(50)=5\)。檢查：預測 5 ＋殘差 75 ＝ \(y=80\)。</p></div></div></article><article class="exercise concept-q" id="qC16-6-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.6-3</b><small>仿 SOA 樣題・<a href="#s6">回到本節開頭</a></small></div><div class="prompt"><p>In boosting, the number of splits in each tree is set to \(d=1\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題，第一次更新後的預測 \(\hat f(x)\) 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat f=0+0.1(50)=5\)。檢查：預測 5 ＋殘差 75 ＝ \(y=80\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.1×50</strong>：λ 乘第一棵樹的預測，起點 \(\hat f=0\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC16-6-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C16.6-3</b><small>仿 SOA 樣題・<a href="#s6">回到本節開頭</a></small></div><div class="prompt"><p>In boosting, the number of splits in each tree is set to \(d=1\).</p>
 <p>Determine the consequence.</p>
 <div class="opts">
 <p>(A) The model can capture all two-way interactions</p>
@@ -1399,7 +1448,9 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 <li>切在 1 與 3 之間：平均 6.5、7，RSS \(=2(1.5^2)+2(1^2)=6.5\)。</li>
 <li>切在 3 與 6 之間：左群平均 7，RSS \(=1+1+0=6\)。</li>
 </ul>
-<p>第一種 RSS 最小。</p></div></div></article><article class="exercise" id="q16-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.12 題</b><small>・講義 p.292・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #25] Determine which of the following statements concerning decision tree pruning is/are true.</p>
+<p>第一種 RSS 最小。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(0,8)、(1,5)、(3,8)、(6,6)</strong>：四筆資料；三種切法各算兩邊的平均與 RSS。</li>
+</ul></div></div></article><article class="exercise" id="q16-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.12 題</b><small>・講義 p.292・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #25] Determine which of the following statements concerning decision tree pruning is/are true.</p>
 <div class="items">
 <p>I. The recursive binary splitting method can lead to overfitting the data.</p>
 <p>II. A tree with more splits tends to have lower variance.</p>
@@ -1452,8 +1503,14 @@ Split 2: One node has 10 observations with 8 lapses and one node has 90 observat
 </table>
 <p>Calculate the classification error rate for Region I.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類樹依地區預測類別，各地區、各類別的觀察數：</p>
 <p>求地區 I 的分類錯誤率。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.28</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>地區 I 預測 A（最多），錯誤率 \(1-\frac{72}{100}=0.28\)。</p></div></div></article><article class="exercise" id="q16-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.15 題</b><small>・講義 p.292・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the data of Exercise 16.14. Calculate the Gini index for Region II.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch16.html#q16-14">16.14</a>，求地區 II 的 Gini 指數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.5370</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比例 \(\frac{55}{90}\)、\(\frac{25}{90}\)、\(\frac{10}{90}\)：
-\[0.6111(0.3889)+0.2778(0.7222)+0.1111(0.8889)=0.2377+0.2006+0.0988=0.5370 .\]</p></div></div></article><article class="exercise" id="q16-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.16 題</b><small>・講義 p.292・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the data of Exercise 16.14. Calculate the entropy of Region I.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch16.html#q16-14">16.14</a>，求地區 I 的熵。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7384</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-(0.72\ln0.72+0.22\ln0.22+0.06\ln0.06)=0.2365+0.3331+0.1688=0.7384\)。</p></div></div></article><article class="exercise" id="q16-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.19 題</b><small>・講義 p.294・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #50] Determine which of the following statements regarding statistical learning methods is/are true.</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.28</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>地區 I 預測 A（最多），錯誤率 \(1-\frac{72}{100}=0.28\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>72、100</strong>：地區 I 的 A 類筆數與總筆數。</li>
+</ul></div></div></article><article class="exercise" id="q16-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.15 題</b><small>・講義 p.292・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the data of Exercise 16.14. Calculate the Gini index for Region II.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch16.html#q16-14">16.14</a>，求地區 II 的 Gini 指數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.5370</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比例 \(\frac{55}{90}\)、\(\frac{25}{90}\)、\(\frac{10}{90}\)：
+\[0.6111(0.3889)+0.2778(0.7222)+0.1111(0.8889)=0.2377+0.2006+0.0988=0.5370 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>55、25、10、90</strong>：地區 II 三類的筆數與總數；Gini \(=\sum p(1-p)\)。</li>
+</ul></div></div></article><article class="exercise" id="q16-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.16 題</b><small>・講義 p.292・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the data of Exercise 16.14. Calculate the entropy of Region I.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch16.html#q16-14">16.14</a>，求地區 I 的熵。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7384</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-(0.72\ln0.72+0.22\ln0.22+0.06\ln0.06)=0.2365+0.3331+0.1688=0.7384\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.72、0.22、0.06</strong>：地區 I 三類的比例（72、22、6 除以 100）。</li>
+</ul></div></div></article><article class="exercise" id="q16-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 16.19 題</b><small>・講義 p.294・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #50] Determine which of the following statements regarding statistical learning methods is/are true.</p>
 <div class="items">
 <p>I. Methods that are highly interpretable are more likely to be highly flexible.</p>
 <p>II. When inference is the goal, there are clear advantages to using a lasso method versus a bagging method.</p>

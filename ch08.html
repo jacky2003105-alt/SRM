@@ -173,7 +173,10 @@
 <p><strong>平均</strong>：\(\bar x=61/8=7.625\)。</p>
 <p><strong>變異數（分母 \(n\)）</strong>：\(\sum x_i^2=531\)，\(\sum(x_i-\bar x)^2=531-8(7.625)^2=65.875\)，除以 8 得 8.234375。</p>
 <p><strong>標準差</strong>：\(\sqrt{8.234375}=2.86956\)。</p>
-<p><strong>標準化</strong>：\(4/2.86956=1.3939\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這個公式只除以標準差，不減平均。若題目給的是「先減平均再除以標準差」的定義，答案會是 \((4-7.625)/2.86956=-1.2633\)，照題目的定義算。</p></div></div></article><article class="exercise" id="q8-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.16 題</b><small>・講義 p.143・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:34] You are estimating the coefficients of a linear regression model by minimizing the sum:
+<p><strong>標準化</strong>：\(4/2.86956=1.3939\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>61、8</strong>：8 個觀察值的和與筆數，平均 7.625；<strong>531</strong>：\(\sum x^2\)。</li>
+<li><strong>÷8</strong>：這裡的標準差分母用 n；<strong>4</strong>：第一個觀察值，只除以標準差、不減平均。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這個公式只除以標準差，不減平均。若題目給的是「先減平均再除以標準差」的定義，答案會是 \((4-7.625)/2.86956=-1.2633\)，照題目的定義算。</p></div></div></article><article class="exercise" id="q8-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.16 題</b><small>・講義 p.143・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:34] You are estimating the coefficients of a linear regression model by minimizing the sum:
 \[\sum_{i=1}^n\Big(y_i-\beta_0-\sum_{j=1}^k\beta_jx_{ij}\Big)^2\quad\text{subject to}\quad\sum_{j=1}^k\beta_j^2\le s\]
 From this model, you have produced the following plot of various statistics as a function of the budget parameter, \(s\):</p>
 <figure><img src="assets/fig/ch08-ex16.svg" alt="依題目原圖重畫的示意圖，橫軸是預算參數 （0 到 ）。實線 X 從約 1.2 一路平滑下降到約 0.2 後持平；虛線 Y 從約 1.25 先下降到約 0.95 的最低點，再回升到約 1.3。" loading="lazy"><figcaption>依題目原圖重畫的示意圖，橫軸是預算參數 \(s\)（0 到 \(10^{10}\)）。實線 X 從約 1.2 一路平滑下降到約 0.2 後持平；虛線 Y 從約 1.25 先下降到約 0.95 的最低點，再回升到約 1.3。</figcaption></figure>
@@ -244,7 +247,9 @@ Using \(\lambda=2\), calculate the ridge penalty minus the lasso penalty.</p>
 <p>(E) 45</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\hat y=4+1.5x_1-2x_2+0.5x_3\)，\(\lambda=2\)。求 ridge 懲罰減去 lasso 懲罰。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>ridge</strong>：\(2(1.5^2+2^2+0.5^2)=2(2.25+4+0.25)=13\)。</p>
 <p><strong>lasso</strong>：\(2(1.5+2+0.5)=2\times4=8\)。</p>
-<p>差 \(13-8=5\)。(E) 45 是把截距 4 也算進 ridge 懲罰（\(2(16+6.5)=45\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>截距不受懲罰。</p></div></div></article><article class="exercise concept-q" id="qC8-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Before applying the lasso, each predictor is standardized by dividing it by its standard deviation computed with divisor \(n\). The values of one predictor are
+<p>差 \(13-8=5\)。(E) 45 是把截距 4 也算進 ridge 懲罰（\(2(16+6.5)=45\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2</strong>：λ；<strong>1.5、−2、0.5</strong>：三個斜率；截距 4 不罰。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>截距不受懲罰。</p></div></div></article><article class="exercise concept-q" id="qC8-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Before applying the lasso, each predictor is standardized by dividing it by its standard deviation computed with divisor \(n\). The values of one predictor are
 \[2,\quad 4,\quad 6,\quad 8 .\]
 Calculate the standardized value of the observation 8.</p>
 <div class="opts">
@@ -254,7 +259,10 @@ Calculate the standardized value of the observation 8.</p>
 <p>(D) 3.0984</p>
 <p>(E) 3.5777</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>把解釋變數除以「分母為 \(n\) 的標準差」做標準化。資料 2、4、6、8，求 8 標準化後的值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)：3.5777</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平均 5，離差平方和 \(9+1+1+9=20\)，除以 \(n=4\) 得 5，標準差 \(\sqrt5=2.23607\)。\(8/2.23607=3.5777\)。</p>
-<p>(D) 3.0984 是分母用 \(n-1\)（\(\sqrt{20/3}\)）；(B) 1.3416 是先減平均 \((8-5)/\sqrt5\)，但題目的定義只除以標準差。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>照題目給的定義算：分母 \(n\) 或 \(n-1\)、減不減平均都會改變數值。</p></div></div></article><article class="exercise concept-q" id="qC8-1-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.1-5</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about shrinkage methods is NOT true.</p>
+<p>(D) 3.0984 是分母用 \(n-1\)（\(\sqrt{20/3}\)）；(B) 1.3416 是先減平均 \((8-5)/\sqrt5\)，但題目的定義只除以標準差。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5、20、4</strong>：平均、離差平方和、n；分母用 n，標準差 \(\sqrt5\)。</li>
+<li><strong>8</strong>：要標準化的值，只除以標準差。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>照題目給的定義算：分母 \(n\) 或 \(n-1\)、減不減平均都會改變數值。</p></div></div></article><article class="exercise concept-q" id="qC8-1-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.1-5</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about shrinkage methods is NOT true.</p>
 <div class="opts">
 <p>(A) Ridge regression coefficient estimates are not scale equivariant.</p>
 <p>(B) Predictors should be standardized before applying the lasso.</p>
@@ -467,13 +475,17 @@ Calculate the standardized value of the observation 8.</p>
 <p><strong>模型 2</strong>：\(9+(1.0^2+0.1^2)\lambda=9+1.01\lambda\)。</p>
 <p>偏好模型 2 的條件：
 \[9+1.01\lambda&lt;4+1.85\lambda\ \Rightarrow\ 5&lt;0.84\lambda\ \Rightarrow\ \lambda&gt;\frac{5}{0.84}=5.952 .\]
-直覺：模型 1 配適得比較好（RSS 小 5），但係數比較大；懲罰夠重時，係數小的模型 2 勝出。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>截距 5 和 3 不進懲罰。</p></div></div></article><article class="exercise" id="q8-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.10 題</b><small>・講義 p.140・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model with 8 explanatory variables and no intercept:</p>
+直覺：模型 1 配適得比較好（RSS 小 5），但係數比較大；懲罰夠重時，係數小的模型 2 勝出。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、9</strong>：兩個模型的 RSS；<strong>1.1、0.8</strong>／<strong>1.0、0.1</strong>：各自的斜率，平方和 1.85 與 1.01。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>截距 5 和 3 不進懲罰。</p></div></div></article><article class="exercise" id="q8-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.10 題</b><small>・講義 p.140・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model with 8 explanatory variables and no intercept:</p>
 <ul>
 <li>There are 8 observations.</li>
 <li>\(x_{ij}=0\) for \(i\ne j\) and \(x_{ii}=1\).</li>
 <li>The response vector is \((3,-5,10,14,-12,7,3,-4)\).</li>
 </ul>
-<p>Ridge regression is used with \(\lambda=2\). Determine the fitted values of \(\hat\beta_i\), \(i=1,\ldots,8\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題（\(X\) 為單位矩陣，反應向量 \((3,-5,10,14,-12,7,3,-4)\)，沒有截距），改用 \(\lambda=2\) 的 ridge 迴歸，求 \(b_1,\ldots,b_8\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\big(1,\ -\tfrac53,\ \tfrac{10}3,\ \tfrac{14}3,\ -4,\ \tfrac73,\ 1,\ -\tfrac43\big)\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X=I\) 時 \(X&#x27;X=I\)，ridge 的解 \(\mathbf b^R=(I+\lambda I)^{-1}\mathbf y=\mathbf y/(1+\lambda)\)，每個分量除以 3。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 是按比例縮小，所以沒有一個變成 0；和上一題 lasso 的結果對照著看。</p></div></div></article><article class="exercise" id="q8-14"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.14 題</b><small>・講義 p.141・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A ridge regression is performed based on two predictors and an intercept:
+<p>Ridge regression is used with \(\lambda=2\). Determine the fitted values of \(\hat\beta_i\), \(i=1,\ldots,8\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題（\(X\) 為單位矩陣，反應向量 \((3,-5,10,14,-12,7,3,-4)\)，沒有截距），改用 \(\lambda=2\) 的 ridge 迴歸，求 \(b_1,\ldots,b_8\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\big(1,\ -\tfrac53,\ \tfrac{10}3,\ \tfrac{14}3,\ -4,\ \tfrac73,\ 1,\ -\tfrac43\big)\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X=I\) 時 \(X&#x27;X=I\)，ridge 的解 \(\mathbf b^R=(I+\lambda I)^{-1}\mathbf y=\mathbf y/(1+\lambda)\)，每個分量除以 3。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1＋λ＝3</strong>：\(X=I\) 時 ridge 的解是 \(\mathbf y/(1+\lambda)\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 是按比例縮小，所以沒有一個變成 0；和上一題 lasso 的結果對照著看。</p></div></div></article><article class="exercise" id="q8-14"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.14 題</b><small>・講義 p.141・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A ridge regression is performed based on two predictors and an intercept:
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\]
 For \(\beta_1\) and \(\beta_2\), only integer values between 1 and 4 are considered.</p>
 <p>The resulting lowest residual sum of squares for the optimal value of \(\hat\beta_0\) and each combination of \(\hat\beta_1\) and \(\hat\beta_2\) is:</p>
@@ -557,7 +569,9 @@ For \(\beta_1\) and \(\beta_2\), only integer values between 1 and 4 are conside
 </tbody>
 </table>
 <p>三個條件都要成立，取最大，\(\lambda\ge0.6\)。</p>
-<p><strong>檢查上限</strong>：RSS 比 34 大、懲罰比較小的格子會限制 \(\lambda\) 不能太大，例如 \((2,2)\)：\(34+13\lambda\le41+8\lambda\) 得 \(\lambda\le1.4\)；\((1,2)\)：\(34+13\lambda\le48+5\lambda\) 得 \(\lambda\le1.75\)。最緊的是 1.4，所以 \((3,2)\) 在 \(0.6\le\lambda\le1.4\) 時是解，最小的 \(\lambda\) 是 0.6。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>三個下限要<strong>同時</strong>成立，答案是最大的那個（0.6），不是最小的。\((4,3)\) 的比值是 \(1/12\)（\(25-13=12\)），講義寫成 \(1/8\) 是筆誤，不影響答案。</p></div></div></article><article class="exercise" id="q8-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.15 題</b><small>・講義 p.142・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:37] For a set of data with 40 observations, 2 predictors (\(X_1\) and \(X_2\)), and one response (\(Y\)), the residual sum of squares has been calculated for several different estimates of a linear model with an intercept. Only integer values from 1 to 3 were considered for estimates of \(\beta_0\) (the intercept), \(\beta_1\), and \(\beta_2\).</p>
+<p><strong>檢查上限</strong>：RSS 比 34 大、懲罰比較小的格子會限制 \(\lambda\) 不能太大，例如 \((2,2)\)：\(34+13\lambda\le41+8\lambda\) 得 \(\lambda\le1.4\)；\((1,2)\)：\(34+13\lambda\le48+5\lambda\) 得 \(\lambda\le1.75\)。最緊的是 1.4，所以 \((3,2)\) 在 \(0.6\le\lambda\le1.4\) 時是解，最小的 \(\lambda\) 是 0.6。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>34、13</strong>：(3,2) 的 RSS 與懲罰係數 \(3^2+2^2\)；<strong>30／20、31／18、33／25</strong>：RSS 比 34 小的格子與它們的懲罰係數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>三個下限要<strong>同時</strong>成立，答案是最大的那個（0.6），不是最小的。\((4,3)\) 的比值是 \(1/12\)（\(25-13=12\)），講義寫成 \(1/8\) 是筆誤，不影響答案。</p></div></div></article><article class="exercise" id="q8-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.15 題</b><small>・講義 p.142・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:37] For a set of data with 40 observations, 2 predictors (\(X_1\) and \(X_2\)), and one response (\(Y\)), the residual sum of squares has been calculated for several different estimates of a linear model with an intercept. Only integer values from 1 to 3 were considered for estimates of \(\beta_0\) (the intercept), \(\beta_1\), and \(\beta_2\).</p>
 <p>The grid below shows the residual sum of squares for every combination of the parameter estimates, after standardization:</p>
 <table>
 <thead>
@@ -690,7 +704,9 @@ For \(\beta_1\) and \(\beta_2\), only integer values between 1 and 4 are conside
 </tr>
 </tbody>
 </table>
-<p>最小是 1,671，在 \(b_0=3\)、\(b_1=1\)、\(b_2=2\)，和為 6。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>注意 \((b_1,b_2)=(1,2)\) 在表中是「\(b_1=1\) 那一列、\(b_2=2\) 那一欄」。截距不受預算限制，所以三張表都要看。</p></div></div></article><article class="exercise" id="q8-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.18 題</b><small>・講義 p.145・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the following observations of two variables:</p>
+<p>最小是 1,671，在 \(b_0=3\)、\(b_1=1\)、\(b_2=2\)，和為 6。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5</strong>：預算，\(b_1^2+b_2^2\le5\) 只留 (1,1)、(1,2)、(2,1)；截距不受限制，三張表都要看。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>注意 \((b_1,b_2)=(1,2)\) 在表中是「\(b_1=1\) 那一列、\(b_2=2\) 那一欄」。截距不受預算限制，所以三張表都要看。</p></div></div></article><article class="exercise" id="q8-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.18 題</b><small>・講義 p.145・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the following observations of two variables:</p>
 <table>
 <thead>
 <tr>
@@ -734,7 +750,10 @@ For \(\beta_1\) and \(\beta_2\), only integer values between 1 and 4 are conside
 \[5b_0+15b_1=50,\]
 \[15b_0+(55+4)b_1=190 .\]
 第二式減去第一式的 3 倍：\((59-45)b_1=190-150\)，\(14b_1=40\)，\(b_1=2.857\)。</p>
-<p>也可以直接套公式 \(b_1^R=S_{xy}/(S_{xx}+\lambda)\)：\(S_{xx}=55-45=10\)，\(S_{xy}=190-150=40\)，\(40/(10+4)=2.857\)。最小平方是 \(40/10=4\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>懲罰只加在 \(b_1\) 的方程式，\(\lambda\) 加在 \(\sum x_i^2\) 上；對 \(b_0\) 的方程式不變。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC8-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 4 observations using ridge regression with \(\lambda=5\). You are given
+<p>也可以直接套公式 \(b_1^R=S_{xy}/(S_{xx}+\lambda)\)：\(S_{xx}=55-45=10\)，\(S_{xy}=190-150=40\)，\(40/(10+4)=2.857\)。最小平方是 \(40/10=4\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>15、50、55、190</strong>：\(\sum x\)、\(\sum y\)、\(\sum x^2\)、\(\sum xy\)；<strong>4</strong>：λ，加在 \(b_1\) 的方程式。</li>
+<li><strong>10、40</strong>：\(S_{xx}\)、\(S_{xy}\)，公式 \(S_{xy}/(S_{xx}+\lambda)\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>懲罰只加在 \(b_1\) 的方程式，\(\lambda\) 加在 \(\sum x_i^2\) 上；對 \(b_0\) 的方程式不變。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC8-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 4 observations using ridge regression with \(\lambda=5\). You are given
 \[\sum x_i=10,\quad \sum x_i^2=45,\quad \sum y_i=20,\quad \sum x_iy_i=100 .\]
 Calculate the ridge estimate of the slope.</p>
 <div class="opts">
@@ -745,7 +764,10 @@ Calculate the ridge estimate of the slope.</p>
 <p>(E) 4.00</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 筆資料、\(\lambda=5\) 的 ridge 簡單迴歸，\(\sum x=10\)、\(\sum x^2=45\)、\(\sum y=20\)、\(\sum xy=100\)。求斜率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：2.00</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(S_{xx}=45-4(2.5)^2=20\)，\(S_{xy}=100-4(2.5)(5)=50\)。最小平方斜率 \(50/20=2.5\)。</p>
 <p>ridge：\(b_1^R=S_{xy}/(S_{xx}+\lambda)=50/(20+5)=2.00\)。</p>
-<p>(A) 1.67 是把 \(2\lambda\) 加到分母（\(50/30\)）；(D) 2.50 是最小平方；(C) 2.22 是直接用 \(\sum xy/\sum x^2=100/45\)，沒有減掉平均的部分。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分母是 \(S_{xx}+\lambda\)；目標函數的懲罰是 \(\lambda b_1^2\)，微分後除以 2，所以加的是 \(\lambda\) 不是 \(2\lambda\)。</p></div></div></article><article class="exercise concept-q" id="qC8-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Two fitted models are compared using ridge regression:</p>
+<p>(A) 1.67 是把 \(2\lambda\) 加到分母（\(50/30\)）；(D) 2.50 是最小平方；(C) 2.22 是直接用 \(\sum xy/\sum x^2=100/45\)，沒有減掉平均的部分。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、45、20、100、4</strong>：\(\sum x\)、\(\sum x^2\)、\(\sum y\)、\(\sum xy\)、n，平均 2.5、5。</li>
+<li><strong>5</strong>：λ，加在 \(S_{xx}\) 上。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分母是 \(S_{xx}+\lambda\)；目標函數的懲罰是 \(\lambda b_1^2\)，微分後除以 2，所以加的是 \(\lambda\) 不是 \(2\lambda\)。</p></div></div></article><article class="exercise concept-q" id="qC8-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Two fitted models are compared using ridge regression:</p>
 <ol>
 <li>Slopes \((2,\ 1)\), residual sum of squares 30.</li>
 <li>Slopes \((1,\ 0.5)\), residual sum of squares 40.</li>
@@ -759,7 +781,9 @@ Calculate the ridge estimate of the slope.</p>
 <p>(E) 4.00</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>模型 1 斜率 \((2,1)\)、RSS 30；模型 2 斜率 \((1,0.5)\)、RSS 40。用 ridge 比較，\(\lambda\) 超過多少時偏好模型 2？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：2.67</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>模型 1：\(30+(4+1)\lambda=30+5\lambda\)；模型 2：\(40+(1+0.25)\lambda=40+1.25\lambda\)。</p>
 <p>\(40+1.25\lambda&lt;30+5\lambda\Rightarrow10&lt;3.75\lambda\Rightarrow\lambda&gt;2.67\)。</p>
-<p>(B) 2.00 是忘了模型 2 也有懲罰（\(10/5\)）。若把 \(0.5^2\) 誤寫成 0.5，會得到 \(10/3.5=2.86\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 用斜率<strong>平方</strong>和：\(0.5^2=0.25\)，不是 0.5。</p></div></div></article><article class="exercise concept-q" id="qC8-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression with no intercept has design matrix equal to the \(3\times3\) identity matrix and response vector \((6,\ -3,\ 1.5)\). Ridge regression with \(\lambda=0.5\) is used.</p>
+<p>(B) 2.00 是忘了模型 2 也有懲罰（\(10/5\)）。若把 \(0.5^2\) 誤寫成 0.5，會得到 \(10/3.5=2.86\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>30、40</strong>：兩個模型的 RSS；<strong>5、1.25</strong>：斜率平方和 \(2^2+1^2\)、\(1^2+0.5^2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 用斜率<strong>平方</strong>和：\(0.5^2=0.25\)，不是 0.5。</p></div></div></article><article class="exercise concept-q" id="qC8-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression with no intercept has design matrix equal to the \(3\times3\) identity matrix and response vector \((6,\ -3,\ 1.5)\). Ridge regression with \(\lambda=0.5\) is used.</p>
 <p>Calculate the first coefficient estimate.</p>
 <div class="opts">
 <p>(A) 3.0</p>
@@ -768,7 +792,9 @@ Calculate the ridge estimate of the slope.</p>
 <p>(D) 5.75</p>
 <p>(E) 6.0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>沒有截距、\(X\) 為 \(3\times3\) 單位矩陣、\(\mathbf y=(6,-3,1.5)\)，\(\lambda=0.5\) 的 ridge，求第一個係數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：4.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X=I\) 時 \(b_j^R=y_j/(1+\lambda)=6/1.5=4.0\)。三個係數是 \((4,-2,1)\)，全部按同一比例縮小。</p>
-<p>(D) 5.75 是 lasso 的軟門檻 \(6-0.5/2\)；(C) 5.5 是減掉 \(\lambda\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 是乘上比例 \(1/(1+\lambda)\)；減去一個固定量是 lasso。</p></div></div></article><article class="exercise concept-q" id="qC8-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-4</b><small>仿 SOA 樣題・跨章：第 2 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about ridge regression is/are true.</p>
+<p>(D) 5.75 是 lasso 的軟門檻 \(6-0.5/2\)；(C) 5.5 是減掉 \(\lambda\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6</strong>：\(y_1\)；<strong>1.5</strong>：\(1+\lambda\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 是乘上比例 \(1/(1+\lambda)\)；減去一個固定量是 lasso。</p></div></div></article><article class="exercise concept-q" id="qC8-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.2-4</b><small>仿 SOA 樣題・跨章：第 2 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about ridge regression is/are true.</p>
 <div class="items">
 <p>I. For \(\lambda&gt;0\), the matrix \(X&#x27;X+\lambda I\) is invertible even when the number of predictors exceeds the number of observations.</p>
 <p>II. For a sufficiently large but finite \(\lambda\), ridge regression sets some coefficients exactly to zero.</p>
@@ -826,7 +852,9 @@ Calculate the ridge estimate of the slope.</p>
 <p>(D) 5</p>
 <p>(E) 6</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>ridge、預算 \(s=8\)，斜率只考慮 1～3 的整數，RSS 表如上（列是 \(b_2\)、欄是 \(b_1\)）。求 \(b_1+b_2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：4</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>限制 \(b_1^2+b_2^2\le8\)：允許 \((1,1)\)、\((2,1)\)、\((1,2)\)、\((2,2)\)，RSS 分別是 40、35、33、28。最小 28，在 \((b_1,b_2)=(2,2)\)，和為 4。</p>
-<p>\((3,1)\) 與 \((1,3)\) 的 RSS 都是 30，但平方和 10 超出預算。若誤用 lasso 的預算 \(\lvert b_1\rvert+\lvert b_2\rvert\le8\)，整張表都允許，會選 \((3,3)\) 得 (E) 6。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 的預算是平方和；lasso 才是絕對值和。</p></div></div></article></div></section><section class="unit" id="s3"><h2>8.3 Lasso</h2><h3>一、定義</h3>
+<p>\((3,1)\) 與 \((1,3)\) 的 RSS 都是 30，但平方和 10 超出預算。若誤用 lasso 的預算 \(\lvert b_1\rvert+\lvert b_2\rvert\le8\)，整張表都允許，會選 \((3,3)\) 得 (E) 6。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8</strong>：預算，\(b_1^2+b_2^2\le8\)；<strong>28</strong>：可行格子裡最小的 RSS，在 (2,2)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 的預算是平方和；lasso 才是絕對值和。</p></div></div></article></div></section><section class="unit" id="s3"><h2>8.3 Lasso</h2><h3>一、定義</h3>
 <p><strong>Lasso</strong>（least absolute shrinkage and selection operator）選係數使</p>
 <p>\[\sum_{i=1}^n\Big(y_i-b_0-\sum_{j=1}^kb_jx_{ij}\Big)^2+\lambda\sum_{j=1}^k\lvert b_j\rvert\]</p>
 <p>最小。和 ridge 只差在懲罰從平方改成絕對值，但這一點差別讓 lasso 會把一些係數<strong>剛好變成 0</strong>，等於把那些變數從模型拿掉。所以 lasso 同時做收縮與<strong>變數選擇</strong>（feature selection），得到的模型比較<strong>稀疏</strong>（sparse），也比較好解釋。</p>
@@ -1031,7 +1059,9 @@ Calculate the ridge estimate of the slope.</p>
 </tr>
 </tbody>
 </table>
-<p>只留下 4 個變數，這就是 lasso 的變數選擇。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>門檻是 \(\lambda/2\) 不是 \(\lambda\)：目標函數是 \((y_j-b)^2+\lambda\lvert b\rvert\)，微分後 \(\lambda\) 被平方項的係數 2 除掉。\(y_j=-5\) 剛好等於門檻，也是 0。</p></div></div></article><article class="exercise" id="q8-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.12 題</b><small>・講義 p.140・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are considering the following two linear models for a set of observations:</p>
+<p>只留下 4 個變數，這就是 lasso 的變數選擇。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>λ/2＝5</strong>：\(X=I\) 時 lasso 的軟門檻；<strong>3、−5、…</strong>：反應向量，絕對值不超過 5 的設成 0，其餘往 0 移 5。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>門檻是 \(\lambda/2\) 不是 \(\lambda\)：目標函數是 \((y_j-b)^2+\lambda\lvert b\rvert\)，微分後 \(\lambda\) 被平方項的係數 2 除掉。\(y_j=-5\) 剛好等於門檻，也是 0。</p></div></div></article><article class="exercise" id="q8-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.12 題</b><small>・講義 p.140・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are considering the following two linear models for a set of observations:</p>
 <ol>
 <li>\(y_i=4.2-1.7x_{i1}+2.5x_{i2}+1.2x_{i3}+\varepsilon_i\), residual sum of squares is 26.</li>
 <li>\(y_i=5.4+3.1x_{i2}+\varepsilon_i\), residual sum of squares is 50.</li>
@@ -1044,7 +1074,9 @@ Calculate the ridge estimate of the slope.</p>
 <p>使用 lasso 時，調整參數 \(\lambda\) 在什麼範圍會偏好第二個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\lambda&gt;10.4348\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>lasso 比較「RSS ＋ \(\lambda\times\) 斜率絕對值和」。</p>
 <p><strong>模型 1</strong>：\(26+(1.7+2.5+1.2)\lambda=26+5.4\lambda\)。</p>
 <p><strong>模型 2</strong>：\(50+3.1\lambda\)。</p>
-<p>\[50+3.1\lambda&lt;26+5.4\lambda\ \Rightarrow\ 24&lt;2.3\lambda\ \Rightarrow\ \lambda&gt;\frac{24}{2.3}=10.4348 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(-1.7\) 的絕對值是 1.7，不是 \(-1.7\)；若誤把它當負數，模型 1 的懲罰會算成 \(2.0\lambda\)，結論完全不同。</p></div></div></article><article class="exercise" id="q8-17"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.17 題</b><small>・講義 p.144・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:37] You are estimating the coefficients of a linear regression model by minimizing the sum:
+<p>\[50+3.1\lambda&lt;26+5.4\lambda\ \Rightarrow\ 24&lt;2.3\lambda\ \Rightarrow\ \lambda&gt;\frac{24}{2.3}=10.4348 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>26、50</strong>：兩個模型的 RSS；<strong>1.7＋2.5＋1.2</strong>：模型 1 斜率的絕對值和；<strong>3.1</strong>：模型 2 的。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(-1.7\) 的絕對值是 1.7，不是 \(-1.7\)；若誤把它當負數，模型 1 的懲罰會算成 \(2.0\lambda\)，結論完全不同。</p></div></div></article><article class="exercise" id="q8-17"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.17 題</b><small>・講義 p.144・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:37] You are estimating the coefficients of a linear regression model by minimizing the sum:
 \[\sum_{i=1}^n\Big(y_i-\beta_0-\sum_{j=1}^p\beta_jx_{ij}\Big)^2+\lambda\sum_{j=1}^p\lvert\beta_j\rvert\]
 From this model you have produced the following plot of various statistics as a function of the tuning parameter \(\lambda\):</p>
 <figure><img src="assets/fig/ch08-ex17.svg" alt="依題目原圖重畫的示意圖，橫軸是 （0 到 ）。實線 X 從約 1.0 緩慢下降到約 0.6 的最低點，接著急升到約 2.2 後持平；虛線 Y 從約 0.3 幾乎持平，後段急升到約 2.0 後持平，始終在 X 下方。" loading="lazy"><figcaption>依題目原圖重畫的示意圖，橫軸是 \(\lambda\)（0 到 \(10^{10}\)）。實線 X 從約 1.0 緩慢下降到約 0.6 的最低點，接著急升到約 2.2 後持平；虛線 Y 從約 0.3 幾乎持平，後段急升到約 2.0 後持平，始終在 X 下方。</figcaption></figure>
@@ -1112,7 +1144,10 @@ From this model you have produced the following plot of various statistics as a 
 <p>對 \(b_0\) 微分：\(5b_0+15b_1=50\)（和 ridge 一樣）。</p>
 <p>對 \(b_1\) 微分：\(-2\sum x_i(y_i-b_0-b_1x_i)+4=0\)，除以 2：\(15b_0+55b_1=190-2=188\)。</p>
 <p>第二式減去第一式的 3 倍：\(10b_1=38\)，\(b_1=3.8\)。結果是正的，假設成立。</p>
-<p>公式：\(b_1^L=(S_{xy}-\lambda/2)/S_{xx}=(40-2)/10=3.8\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>減的是 \(\lambda/2=2\)，不是 \(\lambda=4\)（後者會得到 3.6）。</p></div></div></article><article class="exercise" id="q8-22"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.22 題</b><small>・講義 p.146・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:36] For a set of data with 40 observations, 2 predictors (\(X_1\) and \(X_2\)), and one response (\(Y\)), the residual sum of squares has been calculated for several different estimates of a linear model with no intercept. Only integer values from 1 to 5 were considered for estimates of \(\beta_1\) and \(\beta_2\).</p>
+<p>公式：\(b_1^L=(S_{xy}-\lambda/2)/S_{xx}=(40-2)/10=3.8\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4/2＝2</strong>：lasso 對 \(b_1\) 微分時 \(4|b_1|\) 變成 4，除以 2 後在右邊減 2。</li>
+<li><strong>40、10</strong>：\(S_{xy}\)、\(S_{xx}\)；公式 \((S_{xy}-\lambda/2)/S_{xx}\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>減的是 \(\lambda/2=2\)，不是 \(\lambda=4\)（後者會得到 3.6）。</p></div></div></article><article class="exercise" id="q8-22"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.22 題</b><small>・講義 p.146・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:36] For a set of data with 40 observations, 2 predictors (\(X_1\) and \(X_2\)), and one response (\(Y\)), the residual sum of squares has been calculated for several different estimates of a linear model with no intercept. Only integer values from 1 to 5 were considered for estimates of \(\beta_1\) and \(\beta_2\).</p>
 <p>The grid below shows the residual sum of squares for every combination of the parameter estimates, after standardization:</p>
 <table>
 <thead>
@@ -1209,7 +1244,9 @@ From this model you have produced the following plot of various statistics as a 
 </tr>
 </tbody>
 </table>
-<p>最小 216.3，在 \(b_1=2\)、\(b_2=3\)，比值 \(2/3=0.667\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>表中更小的 23.7、60.5、65.1、81.6 都超出預算（係數和 7、7、6、6）。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC8-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted using the lasso. You are given \(S_{xx}=20\) and \(S_{xy}=50\), and the lasso slope is positive.</p>
+<p>最小 216.3，在 \(b_1=2\)、\(b_2=3\)，比值 \(2/3=0.667\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5</strong>：預算，\(b_1+b_2\le5\)；<strong>216.3</strong>：可行格子裡最小的 RSS，在 (2,3)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>表中更小的 23.7、60.5、65.1、81.6 都超出預算（係數和 7、7、6、6）。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC8-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted using the lasso. You are given \(S_{xx}=20\) and \(S_{xy}=50\), and the lasso slope is positive.</p>
 <p>Calculate the lasso estimate of the slope when \(\lambda=30\).</p>
 <div class="opts">
 <p>(A) 1.00</p>
@@ -1218,7 +1255,9 @@ From this model you have produced the following plot of various statistics as a 
 <p>(D) 2.25</p>
 <p>(E) 2.50</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單迴歸的 lasso，\(S_{xx}=20\)、\(S_{xy}=50\)，斜率為正。求 \(\lambda=30\) 時的斜率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：1.75</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_1^L=(S_{xy}-\lambda/2)/S_{xx}=(50-15)/20=1.75\)，結果為正，假設成立。</p>
-<p>(A) 1.00 是減掉 \(\lambda\) 而不是 \(\lambda/2\)；(B) 1.43 是 \(50/35\)，把 \(\lambda/2\) 加到分母（和 ridge 混在一起）；(E) 2.50 是最小平方。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>lasso 減在分子、減 \(\lambda/2\)；ridge 加在分母、加 \(\lambda\)。</p></div></div></article><article class="exercise concept-q" id="qC8-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For the simple linear regression in the previous question (\(S_{xx}=20\), \(S_{xy}=50\)), determine the smallest value of \(\lambda\) for which the lasso slope estimate equals 0.</p>
+<p>(A) 1.00 是減掉 \(\lambda\) 而不是 \(\lambda/2\)；(B) 1.43 是 \(50/35\)，把 \(\lambda/2\) 加到分母（和 ridge 混在一起）；(E) 2.50 是最小平方。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>50、20</strong>：\(S_{xy}\)、\(S_{xx}\)；<strong>30/2</strong>：lasso 的 \(\lambda/2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>lasso 減在分子、減 \(\lambda/2\)；ridge 加在分母、加 \(\lambda\)。</p></div></div></article><article class="exercise concept-q" id="qC8-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For the simple linear regression in the previous question (\(S_{xx}=20\), \(S_{xy}=50\)), determine the smallest value of \(\lambda\) for which the lasso slope estimate equals 0.</p>
 <div class="opts">
 <p>(A) 25</p>
 <p>(B) 50</p>
@@ -1226,7 +1265,9 @@ From this model you have produced the following plot of various statistics as a 
 <p>(D) 200</p>
 <p>(E) The slope is never exactly 0 for finite \(\lambda\).</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題，\(\lambda\) 至少多大時 lasso 的斜率會變成 0？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：100</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_1^L=(S_{xy}-\lambda/2)/S_{xx}\) 在 \(S_{xy}-\lambda/2\le0\) 時變成 0，即 \(\lambda\ge2S_{xy}=100\)。</p>
-<p>(E) 是 ridge 的性質；(B) 50 是忘了除以 2。</p></div></div></article><article class="exercise concept-q" id="qC8-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A regression with no intercept has design matrix equal to the \(4\times4\) identity matrix and response vector \((4,\ -1,\ 2.5,\ -6)\). The lasso is used with \(\lambda=3\).</p>
+<p>(E) 是 ridge 的性質；(B) 50 是忘了除以 2。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>50</strong>：\(S_{xy}\)；\(\lambda/2\ge50\) 時斜率歸零。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC8-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A regression with no intercept has design matrix equal to the \(4\times4\) identity matrix and response vector \((4,\ -1,\ 2.5,\ -6)\). The lasso is used with \(\lambda=3\).</p>
 <p>Calculate the estimate of the fourth coefficient.</p>
 <div class="opts">
 <p>(A) \(-6.0\)</p>
@@ -1235,7 +1276,9 @@ From this model you have produced the following plot of various statistics as a 
 <p>(D) \(-1.5\)</p>
 <p>(E) 0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>沒有截距、\(X\) 為 \(4\times4\) 單位矩陣、\(\mathbf y=(4,-1,2.5,-6)\)，\(\lambda=3\) 的 lasso，求第四個係數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：\(-4.5\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>軟門檻 \(\lambda/2=1.5\)。\(y_4=-6&lt;-1.5\)，所以 \(b_4^L=-6+1.5=-4.5\)。全部係數是 \((2.5,\ 0,\ 1.0,\ -4.5)\)，第二個因為 \(\lvert-1\rvert\le1.5\) 變成 0。</p>
-<p>(C) \(-3.0\) 是減掉 \(\lambda\)；(A) 是最小平方。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>負的係數往 0 移，是<strong>加上</strong> \(\lambda/2\)。</p></div></div></article><article class="exercise concept-q" id="qC8-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A lasso regression with two predictors and an intercept considers only integer slopes from 0 to 2. For the optimal intercept, the residual sums of squares are (rows: \(\hat\beta_2\); columns: \(\hat\beta_1\)):</p>
+<p>(C) \(-3.0\) 是減掉 \(\lambda\)；(A) 是最小平方。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3/2＝1.5</strong>：軟門檻；<strong>−6</strong>：\(y_4\)，往 0 移 1.5。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>負的係數往 0 移，是<strong>加上</strong> \(\lambda/2\)。</p></div></div></article><article class="exercise concept-q" id="qC8-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A lasso regression with two predictors and an intercept considers only integer slopes from 0 to 2. For the optimal intercept, the residual sums of squares are (rows: \(\hat\beta_2\); columns: \(\hat\beta_1\)):</p>
 <table>
 <thead>
 <tr>
@@ -1304,7 +1347,9 @@ From this model you have produced the following plot of various statistics as a 
 </tr>
 </tbody>
 </table>
-<p>最小 46，在 \((b_1,b_2)=(1,1)\)。RSS 最小的 \((2,2)\) 加懲罰後是 50。</p></div></div></article><article class="exercise concept-q" id="qC8-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-5</b><small>仿 SOA 樣題・跨章：第 2 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the lasso is/are true.</p>
+<p>最小 46，在 \((b_1,b_2)=(1,1)\)。RSS 最小的 \((2,2)\) 加懲罰後是 50。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5×(b₁＋b₂)</strong>：每格加的懲罰；表中 RSS 加上它再取最小。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC8-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.3-5</b><small>仿 SOA 樣題・跨章：第 2 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the lasso is/are true.</p>
 <div class="items">
 <p>I. The lasso estimate is the posterior mode when each coefficient has a double-exponential (Laplace) prior.</p>
 <p>II. The lasso estimate is the posterior mean when each coefficient has a double-exponential prior.</p>
@@ -1528,7 +1573,10 @@ From this model you have produced the following plot of various statistics as a 
 <p>用偏最小平方配適 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\)，第一個方向 \(Z_1=\phi_1X_1+\phi_2X_2\)。不標準化，求 \(\phi_1\) 與 \(\phi_2\)。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\phi_1=2.3,\ \phi_2=-0.81395\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>PLS 第一個方向的係數是 \(y\) 對每個 \(X_j\) 做簡單迴歸的斜率 \(S_{x_jy}/S_{x_jx_j}\)：
 \[\phi_1=\frac{158-15(45)/5}{55-15^2/5}=\frac{158-135}{55-45}=\frac{23}{10}=2.3,\]
-\[\phi_2=\frac{148-18(45)/5}{82-18^2/5}=\frac{148-162}{82-64.8}=\frac{-14}{17.2}=-0.81395 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是 \(y\) 對 \(X_j\) 的迴歸（\(S_{xy}/S_{xx}\)），不是 \(X_j\) 對 \(y\) 的迴歸（\(S_{xy}/S_{yy}\)）。\(\sum y^2=539\) 是用不到的資訊。</p></div></div></article><article class="exercise" id="q8-27"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.27 題</b><small>・講義 p.147・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:37] You want to perform a regression of \(Y\) onto predictors \(X_1,X_2,\ldots,X_p\), using a large number of observations, and are considering the following modelling techniques:</p>
+\[\phi_2=\frac{148-18(45)/5}{82-18^2/5}=\frac{148-162}{82-64.8}=\frac{-14}{17.2}=-0.81395 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>158、15、45、5</strong>：\(\sum x_1y\)、\(\sum x_1\)、\(\sum y\)、n，得 \(S_{x_1y}=23\)；<strong>55</strong>：\(\sum x_1^2\)，得 \(S_{x_1x_1}=10\)。</li>
+<li><strong>148、18、82</strong>：\(\sum x_2y\)、\(\sum x_2\)、\(\sum x_2^2\)，同樣算出 \(x_2\) 的兩個離差和。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是 \(y\) 對 \(X_j\) 的迴歸（\(S_{xy}/S_{xx}\)），不是 \(X_j\) 對 \(y\) 的迴歸（\(S_{xy}/S_{yy}\)）。\(\sum y^2=539\) 是用不到的資訊。</p></div></div></article><article class="exercise" id="q8-27"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 8.27 題</b><small>・講義 p.147・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:37] You want to perform a regression of \(Y\) onto predictors \(X_1,X_2,\ldots,X_p\), using a large number of observations, and are considering the following modelling techniques:</p>
 <ul>
 <li>Lasso Regression</li>
 <li>Partial Least Squares</li>
@@ -1554,7 +1602,9 @@ From this model you have produced the following plot of various statistics as a 
 <p>(D) 3.4</p>
 <p>(E) 4.2</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(Z_1=0.8(X_1-\bar X_1)-0.6(X_2-\bar X_2)\)，\(\bar X_1=10\)、\(\bar X_2=20\)。求 \((12,23)\) 的主成分分數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：\(-0.2\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.8(12-10)-0.6(23-20)=1.6-1.8=-0.2\)。</p>
-<p>(A) \(-4.2\) 是沒有置中：\(0.8(12)-0.6(23)=9.6-13.8\)。(D) 3.4 是把負號弄丟（\(1.6+1.8\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分數用置中後的值算。</p></div></div></article><article class="exercise concept-q" id="qC8-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Partial least squares is applied to the following data without standardizing the predictors:</p>
+<p>(A) \(-4.2\) 是沒有置中：\(0.8(12)-0.6(23)=9.6-13.8\)。(D) 3.4 是把負號弄丟（\(1.6+1.8\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.8、−0.6</strong>：負荷量；<strong>10、20</strong>：兩個變數的平均，先置中；<strong>12、23</strong>：觀察值。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分數用置中後的值算。</p></div></div></article><article class="exercise concept-q" id="qC8-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Partial least squares is applied to the following data without standardizing the predictors:</p>
 <table>
 <thead>
 <tr>
@@ -1594,7 +1644,9 @@ From this model you have produced the following plot of various statistics as a 
 <p>(D) 2.20</p>
 <p>(E) 2.75</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>不標準化，用偏最小平方，第一個方向 \(Z_1=\phi_1X_1+\phi_2X_2\)。求 \(\phi_1\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：2.20</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\phi_1\) 是 \(y\) 對 \(x_1\) 的簡單迴歸斜率。\(\sum x_1=10\)、\(\sum x_1^2=30\)，\(S_{x_1x_1}=30-25=5\)；\(\sum y=24\)、\(\sum x_1y=3+10+18+40=71\)，\(S_{x_1y}=71-10(24)/4=11\)。\(\phi_1=11/5=2.20\)。</p>
-<p>（同理 \(\sum x_2y=65\)，\(\phi_2=(65-60)/5=1.00\)，是選項 (B)。）(A) 0.45 是把比值倒過來（\(S_{x_1x_1}/S_{x_1y}=5/11\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是「\(y\) 對 \(X_j\)」的斜率 \(S_{x_jy}/S_{x_jx_j}\)。</p></div></div></article><article class="exercise concept-q" id="qC8-4-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.4-3</b><small>仿 SOA 樣題・跨章：第 17 章・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
+<p>（同理 \(\sum x_2y=65\)，\(\phi_2=(65-60)/5=1.00\)，是選項 (B)。）(A) 0.45 是把比值倒過來（\(S_{x_1x_1}/S_{x_1y}=5/11\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、30</strong>：\(\sum x_1\)、\(\sum x_1^2\)；<strong>24、71</strong>：\(\sum y\)、\(\sum x_1y\)；<strong>4</strong>：n。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是「\(y\) 對 \(X_j\)」的斜率 \(S_{x_jy}/S_{x_jx_j}\)。</p></div></div></article><article class="exercise concept-q" id="qC8-4-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.4-3</b><small>仿 SOA 樣題・跨章：第 17 章・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Principal components regression uses the response variable when constructing the principal components.</p>
 <p>II. Partial least squares uses the response variable when constructing its directions.</p>
@@ -1712,7 +1764,9 @@ From this model you have produced the following plot of various statistics as a 
 <p>(D) 21</p>
 <p>(E) The residuals can never all be zero.</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆觀察、有截距的最小平方，解釋變數彼此沒有特殊的線性關係。至少要幾個解釋變數才能保證殘差全部為 0？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：19</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>有截距時共 \(k+1\) 個係數。要讓配適面穿過 20 個點，需要 \(k+1=20\) 個係數，即 \(k=19\)。這時 \(R^2=1\)，殘差自由度 \(n-k-1=0\)，\(s^2\) 無法估計。</p>
-<p>(C) 20 是忘了截距也算一個係數。</p></div></div></article><article class="exercise concept-q" id="qC8-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.5-3</b><small>仿 SOA 樣題・跨章：第 7 章・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about high-dimensional regression is NOT true.</p>
+<p>(C) 20 是忘了截距也算一個係數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20</strong>：觀察筆數，需要 20 個係數才能穿過每一點；扣掉截距是 19 個解釋變數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC8-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C8.5-3</b><small>仿 SOA 樣題・跨章：第 7 章・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about high-dimensional regression is NOT true.</p>
 <div class="opts">
 <p>(A) When the number of predictors is close to the number of observations, least squares tends to overfit.</p>
 <p>(B) Adding predictors unrelated to the response tends to increase test error in high-dimensional settings.</p>
@@ -1734,12 +1788,16 @@ From this model you have produced the following plot of various statistics as a 
 <p>Calculate the shrinkage penalty imposed by ridge regression when \(\lambda=3\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適好的線性模型為
 求 \(\lambda=3\) 時 ridge 迴歸的收縮懲罰。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>49.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>ridge 的懲罰是 \(\lambda\sum_{j\ge1}b_j^2\)，截距不算：
-\[3\big(2.5^2+(-3.1)^2+0.8^2\big)=3(6.25+9.61+0.64)=3\times16.5=49.5 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不要把截距 11.5 算進去；負號平方後消失。</p></div></div></article><article class="exercise" id="q8-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.4 題</b><small>・講義 p.139・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Consider the following fitted linear model:</p>
+\[3\big(2.5^2+(-3.1)^2+0.8^2\big)=3(6.25+9.61+0.64)=3\times16.5=49.5 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：λ；<strong>2.5、−3.1、0.8</strong>：三個斜率，平方相加；截距 11.5 不罰。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不要把截距 11.5 算進去；負號平方後消失。</p></div></div></article><article class="exercise" id="q8-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.4 題</b><small>・講義 p.139・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Consider the following fitted linear model:</p>
 <p>\[y_i=9.2+3.4x_{i1}-2.4x_{i2}+0.8x_{i3}+2.1x_{i4}+\varepsilon_i .\]</p>
 <p>Calculate the shrinkage penalty imposed by the lasso when \(\lambda=5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適好的線性模型為
 求 \(\lambda=5\) 時 lasso 的收縮懲罰。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>43.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>lasso 的懲罰是 \(\lambda\sum_{j\ge1}\lvert b_j\rvert\)：
-\[5\,(3.4+2.4+0.8+2.1)=5\times8.7=43.5 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(-2.4\) 取絕對值是 2.4；截距 9.2 不算。</p></div></div></article><article class="exercise" id="q8-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.6 題</b><small>・講義 p.139・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:28] Determine which one of the following statements about ridge regression is false.</p>
+\[5\,(3.4+2.4+0.8+2.1)=5\times8.7=43.5 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5</strong>：λ；<strong>3.4、2.4、0.8、2.1</strong>：四個斜率的絕對值（−2.4 取 2.4）；截距 9.2 不罰。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(-2.4\) 取絕對值是 2.4；截距 9.2 不算。</p></div></div></article><article class="exercise" id="q8-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.6 題</b><small>・講義 p.139・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:28] Determine which one of the following statements about ridge regression is false.</p>
 <div class="opts">
 <p>(A) As the tuning parameter \(\lambda\to\infty\), the coefficients tend to zero.</p>
 <p>(B) The ridge regression coefficients can be calculated by determining the coefficients \(\hat\beta_0^R,\hat\beta_1^R,\ldots,\hat\beta_p^R\) that minimize \(\sum_{i=1}^n\big(y_i-\beta_0-\sum_{j=1}^p\beta_jx_{ij}\big)^2+\lambda\sum_{j=1}^p\beta_j^2\).</p>
@@ -1756,8 +1814,12 @@ From this model you have produced the following plot of various statistics as a 
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>收縮是<strong>增加</strong>偏差、<strong>減少</strong>變異數，(E) 錯。</p>
 <p>(A) 對：懲罰無限大時只能讓斜率都是 0。(B) 是定義。(C) 對：懲罰把各係數平方直接相加，換單位會改變解，所以要先標準化。(D) 對：截距不受懲罰。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「收縮減少偏差」和「收縮減少變異數」只差兩個字，要記清楚方向：收縮用偏差換變異數。</p></div></div></article><article class="exercise" id="q8-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.7 題</b><small>・講義 p.140・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the coefficient vector \((3,-1,4,1,-6,-9)\).</p>
 <p>Calculate the \(\ell_2\) norm of the vector.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>係數向量為 \((3,-1,4,1,-6,-9)\)。求它的 \(\ell_2\) 範數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>12</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ell_2\) 範數是各分量平方和開根號：
-\[\sqrt{3^2+1^2+4^2+1^2+6^2+9^2}=\sqrt{9+1+16+1+36+81}=\sqrt{144}=12 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 的懲罰用的是 \(\ell_2\) 範數的<strong>平方</strong> 144，不是 12。</p></div></div></article><article class="exercise" id="q8-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.8 題</b><small>・講義 p.140・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the coefficient vector \((3,-1,4,1,-6,-9)\).</p>
-<p>Calculate the \(\ell_1\) norm of the vector.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的係數向量 \((3,-1,4,1,-6,-9)\)，求它的 \(\ell_1\) 範數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>24</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ell_1\) 範數是各分量絕對值的和：\(3+1+4+1+6+9=24\)。這就是 lasso 懲罰裡 \(\lambda\) 後面的那個量。</p></div></div></article><article class="exercise" id="q8-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.11 題</b><small>・講義 p.140・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:36] You are given the following three statements regarding shrinkage methods in linear regression:</p>
+\[\sqrt{3^2+1^2+4^2+1^2+6^2+9^2}=\sqrt{9+1+16+1+36+81}=\sqrt{144}=12 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3、−1、4、1、−6、−9</strong>：係數向量，平方相加 144。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>ridge 的懲罰用的是 \(\ell_2\) 範數的<strong>平方</strong> 144，不是 12。</p></div></div></article><article class="exercise" id="q8-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.8 題</b><small>・講義 p.140・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the coefficient vector \((3,-1,4,1,-6,-9)\).</p>
+<p>Calculate the \(\ell_1\) norm of the vector.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的係數向量 \((3,-1,4,1,-6,-9)\)，求它的 \(\ell_1\) 範數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>24</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ell_1\) 範數是各分量絕對值的和：\(3+1+4+1+6+9=24\)。這就是 lasso 懲罰裡 \(\lambda\) 後面的那個量。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3、1、4、1、6、9</strong>：各分量取絕對值。</li>
+</ul></div></div></article><article class="exercise" id="q8-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.11 題</b><small>・講義 p.140・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:36] You are given the following three statements regarding shrinkage methods in linear regression:</p>
 <div class="items">
 <p>I. As tuning parameter \(\lambda\) increases towards \(\infty\), the penalty term has no effect and a ridge regression will result in the unconstrained estimates.</p>
 <p>II. For a given dataset, the number of variables in a lasso regression model will always be greater than or equal to the number of variables in a ridge regression model.</p>
@@ -1862,7 +1924,9 @@ For \(\beta_1\) and \(\beta_2\), only integer values between 1 and 4 are conside
 </tr>
 </tbody>
 </table>
-<p>最小 RSS 41，在 \((b_1,b_2)=(2,2)\)。表中 RSS 只有 16 的 \((4,2)\) 平方和是 20，不允許。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>先看清楚列是 \(b_2\)、欄是 \(b_1\)。預算題不加懲罰，直接刪掉超出預算的格子再找最小。</p></div></div></article><article class="exercise" id="q8-20"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.20 題</b><small>・講義 p.145・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A linear regression is performed based on two predictors and an intercept:
+<p>最小 RSS 41，在 \((b_1,b_2)=(2,2)\)。表中 RSS 只有 16 的 \((4,2)\) 平方和是 20，不允許。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12</strong>：預算 s，限制 \(b_1^2+b_2^2\le12\)；<strong>41</strong>：可行格子裡最小的 RSS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>先看清楚列是 \(b_2\)、欄是 \(b_1\)。預算題不加懲罰，直接刪掉超出預算的格子再找最小。</p></div></div></article><article class="exercise" id="q8-20"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.20 題</b><small>・講義 p.145・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A linear regression is performed based on two predictors and an intercept:
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\]
 For \(\beta_1\) and \(\beta_2\), only integer values between 0 and 3 are considered.</p>
 <p>The resulting lowest residual sum of squares for the optimal value of \(\hat\beta_0\) and each combination of \(\hat\beta_1\) and \(\hat\beta_2\) is:</p>
@@ -1936,7 +2000,9 @@ For \(\beta_1\) and \(\beta_2\), only integer values between 0 and 3 are conside
 </tr>
 </tbody>
 </table>
-<p>最小 62，在 \((b_1,b_2)=(3,0)\)：lasso 把 \(b_2\) 設成 0。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>列是 \(b_2\)：右上角的 62 是 \(b_1=3\)、\(b_2=0\)，不是反過來。</p></div></div></article><article class="exercise" id="q8-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.21 題</b><small>・講義 p.146・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A linear regression is performed based on two predictors and an intercept:
+<p>最小 62，在 \((b_1,b_2)=(3,0)\)：lasso 把 \(b_2\) 設成 0。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：預算，\(|b_1|+|b_2|\le3\)；<strong>62</strong>：可行格子裡最小的 RSS，在 (3,0)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>列是 \(b_2\)：右上角的 62 是 \(b_1=3\)、\(b_2=0\)，不是反過來。</p></div></div></article><article class="exercise" id="q8-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.21 題</b><small>・講義 p.146・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A linear regression is performed based on two predictors and an intercept:
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\]
 For \(\beta_1\) and \(\beta_2\), only integer values between 0 and 3 are considered.</p>
 <p>The resulting lowest residual sum of squares for the optimal value of \(\hat\beta_0\) and each combination of \(\hat\beta_1\) and \(\hat\beta_2\) is:</p>
@@ -2025,7 +2091,9 @@ For \(\beta_1\) and \(\beta_2\), only integer values between 0 and 3 are conside
 </tr>
 </tbody>
 </table>
-<p>最小 76，在 \((b_1,b_2)=(1,2)\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>RSS 最小的 56（\((3,3)\)）加上懲罰後是 80，反而最大。</p></div></div></article><article class="exercise" id="q8-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.24 題</b><small>・講義 p.147・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following statements regarding partial least squares:</p>
+<p>最小 76，在 \((b_1,b_2)=(1,2)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4×(b₁＋b₂)</strong>：每格加的懲罰，例如 (1,2) 是 \(64+12\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>RSS 最小的 56（\((3,3)\)）加上懲罰後是 80，反而最大。</p></div></div></article><article class="exercise" id="q8-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 8.24 題</b><small>・講義 p.147・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following statements regarding partial least squares:</p>
 <div class="items">
 <p>I. Partial least squares is a supervised alternative to principal components analysis.</p>
 <p>II. The direction of a partial least squares variable does not fit the predictors as well as the direction of a principal components regression.</p>

@@ -108,7 +108,9 @@
 <div class="opts">
 <p>(A) \(\beta_0\neq0\)　(B) \(\beta_0=1\)　(C) \(\beta_1=0\)　(D) \(\beta_1=1\)　(E) \(|\beta_1|&lt;1\)</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AR(1) 平穩若且唯若 \(|\beta_1|&lt;1\)。\(\beta_0\) 可以是任何常數；\(\beta_1=0\) 只是特例（白噪音）；\(\beta_1=1\) 是隨機漫步，不平穩。</p></div></div></article><article class="exercise" id="q20-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.3 題</b><small>・講義 p.373・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the AR(1) process \(y_t=0.9y_{t-1}+\varepsilon_t\). Also, \(\sigma_\varepsilon^2=4\).</p>
-<p>Determine \(\mathrm{Var}(y_t)\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 過程 \(y_t=0.9y_{t-1}+\varepsilon_t\)，\(\sigma_\varepsilon^2=4\)。求 \(\mathrm{Var}(y_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>21.0526</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mathrm{Var}(y_t)=\frac{4}{1-0.81}=21.05\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分母是 \(1-\beta_1^2\)，不是 \(1-\beta_1\)（那會得到 40）。</p></div></div></article><article class="exercise" id="q20-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.8 題</b><small>・講義 p.376・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #22] A stationary autoregressive model of order one can be written as \(y_t=\beta_0+\beta_1y_{t-1}+\varepsilon_t\), \(t=1,2,\ldots\)</p>
+<p>Determine \(\mathrm{Var}(y_t)\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 過程 \(y_t=0.9y_{t-1}+\varepsilon_t\)，\(\sigma_\varepsilon^2=4\)。求 \(\mathrm{Var}(y_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>21.0526</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mathrm{Var}(y_t)=\frac{4}{1-0.81}=21.05\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：誤差變異數；<strong>0.81</strong>：\(0.9^2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分母是 \(1-\beta_1^2\)，不是 \(1-\beta_1\)（那會得到 40）。</p></div></div></article><article class="exercise" id="q20-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.8 題</b><small>・講義 p.376・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #22] A stationary autoregressive model of order one can be written as \(y_t=\beta_0+\beta_1y_{t-1}+\varepsilon_t\), \(t=1,2,\ldots\)</p>
 <p>Determine which of the following statements about this model is false.</p>
 <div class="opts">
 <p>(A) The parameter \(\beta_0\) must not equal 1.</p>
@@ -131,7 +133,9 @@
 <p>(C) 15</p>
 <p>(D) 2.4</p>
 <p>(E) 4.29</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) \(y_t=6+0.4y_{t-1}+\varepsilon_t\)，求平均。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mu=\beta_0/(1-\beta_1)=6/0.6=10\)。(C) 是除以 0.4；(E) 是除以 1.4。</p></div></div></article><article class="exercise concept-q" id="qC20-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) process has \(\beta_1=0.5\) and error variance \(\sigma^2=3\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) \(y_t=6+0.4y_{t-1}+\varepsilon_t\)，求平均。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mu=\beta_0/(1-\beta_1)=6/0.6=10\)。(C) 是除以 0.4；(E) 是除以 1.4。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6、0.4</strong>：\(\beta_0\) 與 \(\beta_1\)；平均 \(\beta_0/(1-\beta_1)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) process has \(\beta_1=0.5\) and error variance \(\sigma^2=3\).</p>
 <p>Calculate \(\mathrm{Var}(y_t)\).</p>
 <div class="opts">
 <p>(A) 6</p>
@@ -139,7 +143,9 @@
 <p>(C) 4</p>
 <p>(D) 12</p>
 <p>(E) 2</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(\beta_1=0.5\)、誤差變異數 3，求 \(\mathrm{Var}(y_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(3/(1-0.25)=4\)。(A) 用了 \(1-\beta_1\)。</p></div></div></article><article class="exercise concept-q" id="qC20-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) process has \(\beta_1=1.2\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(\beta_1=0.5\)、誤差變異數 3，求 \(\mathrm{Var}(y_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(3/(1-0.25)=4\)。(A) 用了 \(1-\beta_1\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：誤差變異數；<strong>0.25</strong>：\(0.5^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) process has \(\beta_1=1.2\).</p>
 <p>Determine which statement is correct.</p>
 <div class="opts">
 <p>(A) It is stationary with variance \(\sigma^2/(1-1.44)\)</p>
@@ -172,7 +178,9 @@
 <p>(C) 18</p>
 <p>(D) 9</p>
 <p>(E) 36</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(\beta_1=-0.5\)、\(\sigma^2=9\)，求 \(\mathrm{Var}(y_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(9/(1-0.25)=12\)。\(\beta_1\) 平方後正負號消失。(A) 是 \(9/1.5\)。</p></div></div></article><article class="exercise concept-q" id="qC20-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine why the variance of a stationary AR(1) series exceeds the error variance \(\sigma^2\) when \(\beta_1\neq0\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(\beta_1=-0.5\)、\(\sigma^2=9\)，求 \(\mathrm{Var}(y_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(9/(1-0.25)=12\)。\(\beta_1\) 平方後正負號消失。(A) 是 \(9/1.5\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9</strong>：\(\sigma^2\)；<strong>0.25</strong>：\((-0.5)^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine why the variance of a stationary AR(1) series exceeds the error variance \(\sigma^2\) when \(\beta_1\neq0\).</p>
 <div class="opts">
 <p>(A) Because \(\beta_0\) adds variance</p>
 <p>(B) Because the series is not stationary</p>
@@ -187,7 +195,9 @@
 <p>(C) 1.5</p>
 <p>(D) 0.25</p>
 <p>(E) 0.0625</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\beta_1=0.5\) 的平穩 AR(1) 寫成 \(y_t-\mu=\sum_j\beta_1^j\varepsilon_{t-j}\)，\(\varepsilon_{t-3}\) 的權重是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\beta_1^3=0.125\)。三期前的衝擊只剩 1/8 的影響。</p></div></div></article></div></section><section class="unit" id="s2"><h2>20.2 自相關與白噪音檢定</h2><div class="box derive">
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\beta_1=0.5\) 的平穩 AR(1) 寫成 \(y_t-\mu=\sum_j\beta_1^j\varepsilon_{t-j}\)，\(\varepsilon_{t-3}\) 的權重是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\beta_1^3=0.125\)。三期前的衝擊只剩 1/8 的影響。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5³</strong>：三期前的衝擊被乘了三次 \(\beta_1\)。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>20.2 自相關與白噪音檢定</h2><div class="box derive">
 <div class="box-t">推導：\(\rho_k=\beta_1^k\)</div>
 <p>離差形式 \(y_t-\mu=\beta_1(y_{t-1}-\mu)+\varepsilon_t\)，兩邊乘上 \(y_{t-k}-\mu\)（\(k\geq1\)）取期望值。\(\varepsilon_t\) 與過去的 \(y\) 獨立：
 \[\mathrm{Cov}(y_t,y_{t-k})=\beta_1\,\mathrm{Cov}(y_{t-1},y_{t-k}).\]
@@ -230,7 +240,9 @@
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（VEE 應用統計 2005 夏:1）AR(1) 時間數列模型的 \(\rho_2=0.8\)。求 \(|\beta_1|\)。</p>
 <div class="opts">
 <p>(A) 0.5　(B) 0.6　(C) 0.7　(D) 0.8　(E) 0.9</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\rho_2=\beta_1^2=0.8\)，\(|\beta_1|=\sqrt{0.8}=0.894\)。正負號無法由 \(\rho_2\) 決定。</p></div></div></article><article class="exercise" id="q20-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.7 題</b><small>・講義 p.375・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:43] You are given an autoregressive time series of order 1: \(x_t=\beta_1x_{t-1}+\varepsilon_t\), and the following time series graphs:</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\rho_2=\beta_1^2=0.8\)，\(|\beta_1|=\sqrt{0.8}=0.894\)。正負號無法由 \(\rho_2\) 決定。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.8</strong>：\(\rho_2=\beta_1^2\)，開根號只能決定絕對值。</li>
+</ul></div></div></article><article class="exercise" id="q20-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.7 題</b><small>・講義 p.375・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:43] You are given an autoregressive time series of order 1: \(x_t=\beta_1x_{t-1}+\varepsilon_t\), and the following time series graphs:</p>
 <figure><img src="assets/fig/ch20-ex7.svg" alt="四條數列（雜訊大小不同，僅供判斷型態）。" loading="lazy"><figcaption>四條數列（雜訊大小不同，僅供判斷型態）。</figcaption></figure>
 
 <p>Determine the most likely coefficient \(\beta_1\) for each graph, s1–s4.</p>
@@ -257,7 +269,9 @@
 <p>(C) 1.8</p>
 <p>(D) 0.36</p>
 <p>(E) 0.0467</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 的 \(\beta_1=0.6\)，求 \(\rho_3\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\rho_k=\beta_1^k=0.6^3=0.216\)。(E) 是 \(0.6^6\)。</p></div></div></article><article class="exercise concept-q" id="qC20-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A stationary AR(1) process has \(\beta_1=-0.7\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 的 \(\beta_1=0.6\)，求 \(\rho_3\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\rho_k=\beta_1^k=0.6^3=0.216\)。(E) 是 \(0.6^6\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6³</strong>：\(\rho_k=\beta_1^k\)，k＝3。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A stationary AR(1) process has \(\beta_1=-0.7\).</p>
 <p>Determine \(\rho_2\).</p>
 <div class="opts">
 <p>(A) −0.49</p>
@@ -265,7 +279,9 @@
 <p>(C) −0.7</p>
 <p>(D) 0.49</p>
 <p>(E) 0.70</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 的 \(\beta_1=-0.7\)，求 \(\rho_2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((-0.7)^2=0.49\)，偶數落後為正。</p></div></div></article><article class="exercise concept-q" id="qC20-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A series of \(T=100\) observations has sample autocorrelation \(r_1=0.15\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 的 \(\beta_1=-0.7\)，求 \(\rho_2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((-0.7)^2=0.49\)，偶數落後為正。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(−0.7)²</strong>：偶數次方為正。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A series of \(T=100\) observations has sample autocorrelation \(r_1=0.15\).</p>
 <p>Determine the conclusion of the usual test of whether the series is white noise.</p>
 <div class="opts">
 <p>(A) Reject white noise, since \(0.15&gt;1/\sqrt{100}\)</p>
@@ -273,7 +289,9 @@
 <p>(C) Reject white noise, since \(r_1\neq0\)</p>
 <p>(D) The test requires \(r_2\)</p>
 <p>(E) Do not reject, since \(0.15&lt;1\)</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(T=100\)、\(r_1=0.15\)，白噪音檢定的結論是？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>臨界值 \(2/\sqrt T=0.2\)；\(0.15\) 未超過，不拒絕白噪音。(A) 用了一個標準誤當臨界值。</p></div></div></article><article class="exercise concept-q" id="qC20-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>The sample autocorrelations of a stationary series alternate in sign and decrease in magnitude geometrically.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(T=100\)、\(r_1=0.15\)，白噪音檢定的結論是？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>臨界值 \(2/\sqrt T=0.2\)；\(0.15\) 未超過，不拒絕白噪音。(A) 用了一個標準誤當臨界值。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2/√100</strong>：白噪音檢定的近似臨界值 0.2；<strong>0.15</strong>：\(r_1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>The sample autocorrelations of a stationary series alternate in sign and decrease in magnitude geometrically.</p>
 <p>Determine the most likely AR(1) coefficient.</p>
 <div class="opts">
 <p>(A) \(\beta_1=-0.6\)</p>
@@ -289,7 +307,9 @@
 <p>(C) 0.125</p>
 <p>(D) 0.25</p>
 <p>(E) 0.0625</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 的 \(\rho_1=0.5\)，求 \(\rho_4\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\beta_1=\rho_1=0.5\)，\(\rho_4=0.5^4=0.0625\)。</p></div></div></article><article class="exercise concept-q" id="qC20-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Several AR(1) series are generated from white noise with the same variance. Determine which of the following statements is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 的 \(\rho_1=0.5\)，求 \(\rho_4\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\beta_1=\rho_1=0.5\)，\(\rho_4=0.5^4=0.0625\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5</strong>：\(\beta_1=\rho_1\)；<strong>4 次方</strong>：\(\rho_4\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Several AR(1) series are generated from white noise with the same variance. Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. The closer \(|\beta_1|\) is to 1, the larger the variance of the series.</p>
 <p>II. A series with \(\beta_1\) close to 1 tends to stay on one side of its mean for long stretches.</p>
@@ -414,7 +434,11 @@
 </tr>
 </tbody>
 </table>
-<p>\(\bar e=2.782\)，\(\sum(e_t-\bar e)^2=65.912\)。\(s^2=65.912/(6-3)=21.97\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>本題殘差平均 2.78 很大（近似法不保證殘差平均為 0），不減 \(\bar e\) 會差很多：\(\sum e_t^2=104.6\)，除以 3 得 34.9，就是 (E)；除以 4 得 26.2，就是 (D)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC20-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For a series with \(\bar y=20\), the lag-1 sample autocorrelation is \(r_1=0.3\).</p>
+<p>\(\bar e=2.782\)，\(\sum(e_t-\bar e)^2=65.912\)。\(s^2=65.912/(6-3)=21.97\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>40</strong>：六個觀察的平均；<strong>262</strong>：離差平方和；<strong>117</strong>：相鄰離差相乘的和，\(r_1=117/262\)。</li>
+<li><strong>40(1−r₁)</strong>：近似的 \(b_0\)；預測從 t＝2 開始，每期用前一期的實際值。</li>
+<li><strong>T−3＝3</strong>：6 筆資料、5 個殘差、估 2 個參數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>本題殘差平均 2.78 很大（近似法不保證殘差平均為 0），不減 \(\bar e\) 會差很多：\(\sum e_t^2=104.6\)，除以 3 得 34.9，就是 (E)；除以 4 得 26.2，就是 (D)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC20-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For a series with \(\bar y=20\), the lag-1 sample autocorrelation is \(r_1=0.3\).</p>
 <p>Calculate the approximate conditional least squares estimate \(b_0\).</p>
 <div class="opts">
 <p>(A) 6</p>
@@ -422,7 +446,9 @@
 <p>(C) 14</p>
 <p>(D) 26</p>
 <p>(E) 28.6</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\bar y=20\)、\(r_1=0.3\)，求近似條件最小平方估計 \(b_0\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_0=\bar y(1-r_1)=20(0.7)=14\)。(D) 是 \(20(1.3)\)；(A) 是 \(20(0.3)\)。</p></div></div></article><article class="exercise concept-q" id="qC20-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) model is fitted to \(T=10\) observations.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\bar y=20\)、\(r_1=0.3\)，求近似條件最小平方估計 \(b_0\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_0=\bar y(1-r_1)=20(0.7)=14\)。(D) 是 \(20(1.3)\)；(A) 是 \(20(0.3)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20、0.3</strong>：\(\bar y\) 與 \(r_1\)；\(b_0=\bar y(1-r_1)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) model is fitted to \(T=10\) observations.</p>
 <p>Determine the denominator used in \(s^2=\frac{1}{\text{denominator}}\sum(e_t-\bar e)^2\).</p>
 <div class="opts">
 <p>(A) 7</p>
@@ -430,7 +456,9 @@
 <p>(C) 8</p>
 <p>(D) 10</p>
 <p>(E) 6</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>用 \(T=10\) 個觀察配適 AR(1)，\(s^2\) 的分母是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>殘差從 \(t=2\) 開始，共 9 個；減去 2 個參數，自由度 7。</p></div></div></article><article class="exercise concept-q" id="qC20-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>When \(s^2\) is computed for an AR(1) model fitted with \(b_1=r_1\) and \(b_0=\bar y(1-r_1)\), the mean of the residuals \(\bar e\) is subtracted.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>用 \(T=10\) 個觀察配適 AR(1)，\(s^2\) 的分母是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>殘差從 \(t=2\) 開始，共 9 個；減去 2 個參數，自由度 7。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10−1</strong>：殘差從 t＝2 開始；<strong>−2</strong>：估了兩個參數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>When \(s^2\) is computed for an AR(1) model fitted with \(b_1=r_1\) and \(b_0=\bar y(1-r_1)\), the mean of the residuals \(\bar e\) is subtracted.</p>
 <p>Determine the reason.</p>
 <div class="opts">
 <p>(A) The residuals are always positive</p>
@@ -446,7 +474,9 @@
 <p>(C) 2.25</p>
 <p>(D) 1.5</p>
 <p>(E) 4.5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>6 個觀察配適 AR(1)，五個殘差的 \(\sum(e_t-\bar e)^2=9\)。求 \(s^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(9/(6-3)=3\)。(A) 除以 5；(C) 除以 4；(D) 除以 6。</p></div></div></article><article class="exercise concept-q" id="qC20-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine what "conditional least squares" means for an AR(1) model.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>6 個觀察配適 AR(1)，五個殘差的 \(\sum(e_t-\bar e)^2=9\)。求 \(s^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(9/(6-3)=3\)。(A) 除以 5；(C) 除以 4；(D) 除以 6。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9</strong>：殘差的離差平方和；<strong>6−3</strong>：\(T-3\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine what "conditional least squares" means for an AR(1) model.</p>
 <div class="opts">
 <p>(A) Least squares using only observations above the mean</p>
 <p>(B) Least squares with the constraint \(|\beta_1|&lt;1\)</p>
@@ -515,7 +545,10 @@ where \(\varepsilon_t\) is white noise with \(\mathrm E[\varepsilon_t]=0\) and \
 <p>\(y_{20}=60\). Forecasts are based on \(y_{20}\).</p>
 <p>Determine the lowest \(t\) for which \(\hat y_{20+t}&lt;53\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 過程 \(y_t-50=0.75(y_{t-1}-50)+\varepsilon_t\)，\(\varepsilon_t\) 是白噪音，\(\mathrm E[\varepsilon_t]=0\)，\(\mathrm{Var}(\varepsilon_t)=\sigma^2\)。\(y_{20}=60\)，預測以 \(y_{20}\) 為基礎。</p>
 <p>求使 \(\hat y_{20+t}&lt;53\) 的最小 \(t\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_{20+t}-50=0.75^t(60-50)\)。要 \(10(0.75)^t&lt;3\)：\(t&gt;\frac{\ln0.3}{\ln0.75}=4.185\)，最小整數 \(t=5\)。</p>
-<p>驗算：預測依序 57.5、55.63、54.22、53.16、52.37。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\ln0.75&lt;0\)，兩邊同除時不等號要反向。</p></div></div></article><article class="exercise" id="q20-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.9 題</b><small>・講義 p.376・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:42] An AR(1) model is fitted to time series data through time \(t=7\). The resulting model is
+<p>驗算：預測依序 57.5、55.63、54.22、53.16、52.37。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>50</strong>：長期平均；<strong>0.75</strong>：係數；<strong>60−50</strong>：\(y_{20}\) 離平均的距離 10。</li>
+<li><strong>3</strong>：53 減 50；解 \(10(0.75)^t&lt;3\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\ln0.75&lt;0\)，兩邊同除時不等號要反向。</p></div></div></article><article class="exercise" id="q20-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.9 題</b><small>・講義 p.376・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:42] An AR(1) model is fitted to time series data through time \(t=7\). The resulting model is
 \[y_t=14.3379-0.79y_{t-1}+\varepsilon_t\]
 You are given that \(y_7=8.50\).</p>
 <p>Calculate the forecast for the observation at \(t=9\), \(\hat y_9\).</p>
@@ -527,7 +560,9 @@ You are given that \(y_7=8.50\).</p>
 <p>(E) At least 8.55</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（S-F15:42）用到時間 \(t=7\) 的資料配適 AR(1) 模型：
 已知 \(y_7=8.50\)。求 \(t=9\) 的預測 \(\hat y_9\)。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_8=14.3379-0.79(8.50)=7.6229\)；\(\hat y_9=14.3379-0.79(7.6229)=8.3158\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>第二步要代入 \(\hat y_8\)，不是 \(y_7\)。</p></div></div></article><article class="exercise" id="q20-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.10 題</b><small>・講義 p.376・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:44] You are given the following fitted AR(1) model:
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_8=14.3379-0.79(8.50)=7.6229\)；\(\hat y_9=14.3379-0.79(7.6229)=8.3158\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>14.3379、−0.79</strong>：截距與係數；<strong>8.50</strong>：\(y_7\)；預測 \(\hat y_9\) 要先算 \(\hat y_8\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>第二步要代入 \(\hat y_8\)，不是 \(y_7\)。</p></div></div></article><article class="exercise" id="q20-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.10 題</b><small>・講義 p.376・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:44] You are given the following fitted AR(1) model:
 \[y_t=5+0.85y_{t-1}+\varepsilon_t\]
 The estimated variance of the error is 13.645.</p>
 <p>Calculate the two-step ahead forecast standard error.</p>
@@ -538,7 +573,9 @@ The estimated variance of the error is 13.645.</p>
 <p>(D) At least 10.0, but less than 13.0</p>
 <p>(E) At least 13.0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（MAS-I-S18:44）配適的 AR(1) 模型 \(y_t=5+0.85y_{t-1}+\varepsilon_t\)，誤差變異數的估計是 13.645。求兩步預測的標準誤。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sqrt{13.645(1+0.85^2)}=\sqrt{23.50}=4.848\)。</p></div></div></article><article class="exercise" id="q20-11"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.11 題</b><small>・講義 p.376・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following fitted AR(1) model based on 20 observations:
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sqrt{13.645(1+0.85^2)}=\sqrt{23.50}=4.848\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>13.645</strong>：誤差變異數；<strong>0.85²</strong>：兩步預測多出前一步誤差傳過來的部分。</li>
+</ul></div></div></article><article class="exercise" id="q20-11"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.11 題</b><small>・講義 p.376・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following fitted AR(1) model based on 20 observations:
 \[y_t=4-0.9y_{t-1}+\varepsilon_t\]
 You are given:</p>
 <div class="items">
@@ -551,7 +588,10 @@ You are given:</p>
 <p>(ii) 誤差變異數的估計是 12.5。</p>
 </div>
 <p>求 \(y_{23}\) 的近似 95% 預測區間。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\((-10.016,\ 12.193)\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_{21}=4-0.9(3.5)=0.85\)；\(\hat y_{22}=4-0.9(0.85)=3.235\)；\(\hat y_{23}=4-0.9(3.235)=1.0885\)。</p>
-<p>3 期後的標準誤 \(\sqrt{12.5(1+0.81+0.6561)}=5.552\)。區間 \(1.0885\pm2(5.552)=(-10.016,12.193)\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\beta_1=-0.9\) 平方後是 0.81，四次方 0.6561，都是正的。</p></div></div></article><article class="exercise" id="q20-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.13 題</b><small>・講義 p.377・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>For an AR(1) process:</p>
+<p>3 期後的標準誤 \(\sqrt{12.5(1+0.81+0.6561)}=5.552\)。區間 \(1.0885\pm2(5.552)=(-10.016,12.193)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、−0.9、3.5</strong>：截距、係數、\(y_{20}\)；往前三步逐步代入。</li>
+<li><strong>12.5</strong>：誤差變異數；<strong>1＋0.81＋0.6561</strong>：三步預測的 \(1+\beta_1^2+\beta_1^4\)；<strong>2</strong>：近似 95%。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\beta_1=-0.9\) 平方後是 0.81，四次方 0.6561，都是正的。</p></div></div></article><article class="exercise" id="q20-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 20.13 題</b><small>・講義 p.377・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>For an AR(1) process:</p>
 <div class="items">
 <p>(i) \(\mathrm{Var}(\hat y_{T+1})=10\)</p>
 <p>(ii) \(\mathrm{Var}(\hat y_{T+2})=15\)</p>
@@ -561,21 +601,27 @@ You are given:</p>
 <p>(i) \(\mathrm{Var}(\hat y_{T+1})=10\)。</p>
 <p>(ii) \(\mathrm{Var}(\hat y_{T+2})=15\)。</p>
 </div>
-<p>求 \(\mathrm{Var}(\hat y_{T+3})\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>17.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>由 (i) \(s^2=10\)；由 (ii) \(10(1+\beta_1^2)=15\)，\(\beta_1^2=0.5\)。\(\mathrm{Var}(\hat y_{T+3})=10(1+0.5+0.25)=17.5\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC20-4-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-1</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For the fitted AR(1) model \(y_t=2+0.5y_{t-1}\) and \(y_T=10\), calculate \(\hat y_{T+2}\).</p>
+<p>求 \(\mathrm{Var}(\hat y_{T+3})\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>17.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>由 (i) \(s^2=10\)；由 (ii) \(10(1+\beta_1^2)=15\)，\(\beta_1^2=0.5\)。\(\mathrm{Var}(\hat y_{T+3})=10(1+0.5+0.25)=17.5\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10</strong>：一步預測的變異數就是 \(s^2\)；<strong>15</strong>：兩步，\(10(1+\beta_1^2)\) 解出 \(\beta_1^2=0.5\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC20-4-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-1</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For the fitted AR(1) model \(y_t=2+0.5y_{t-1}\) and \(y_T=10\), calculate \(\hat y_{T+2}\).</p>
 <div class="opts">
 <p>(A) 5.5</p>
 <p>(B) 7</p>
 <p>(C) 4.5</p>
 <p>(D) 4</p>
 <p>(E) 4.75</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適的 AR(1) \(y_t=2+0.5y_{t-1}\)，\(y_T=10\)，求 \(\hat y_{T+2}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_{T+1}=2+5=7\)，\(\hat y_{T+2}=2+3.5=5.5\)。(B) 是一步預測；(E) 是三步預測。</p></div></div></article><article class="exercise concept-q" id="qC20-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For the fitted AR(1) model \(y_t=2+0.5y_{t-1}\), determine the limit of \(\hat y_{T+k}\) as \(k\to\infty\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適的 AR(1) \(y_t=2+0.5y_{t-1}\)，\(y_T=10\)，求 \(\hat y_{T+2}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_{T+1}=2+5=7\)，\(\hat y_{T+2}=2+3.5=5.5\)。(B) 是一步預測；(E) 是三步預測。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、0.5、10</strong>：截距、係數、\(y_T\)；兩步要先算一步。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For the fitted AR(1) model \(y_t=2+0.5y_{t-1}\), determine the limit of \(\hat y_{T+k}\) as \(k\to\infty\).</p>
 <div class="opts">
 <p>(A) 2</p>
 <p>(B) \(y_T\)</p>
 <p>(C) 4</p>
 <p>(D) 0</p>
 <p>(E) It grows without bound</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適的 AR(1) \(y_t=2+0.5y_{t-1}\)，\(k\to\infty\) 時 \(\hat y_{T+k}\) 的極限是？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>預測回歸平均 \(\mu=2/(1-0.5)=4\)。</p></div></div></article><article class="exercise concept-q" id="qC20-4-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-3</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>A stationary AR(1) process has mean 100 and \(\beta_1=0.8\). The last observation is \(y_T=150\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適的 AR(1) \(y_t=2+0.5y_{t-1}\)，\(k\to\infty\) 時 \(\hat y_{T+k}\) 的極限是？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>預測回歸平均 \(\mu=2/(1-0.5)=4\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2/(1−0.5)</strong>：長期平均。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-4-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-3</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>A stationary AR(1) process has mean 100 and \(\beta_1=0.8\). The last observation is \(y_T=150\).</p>
 <p>Calculate \(\hat y_{T+3}\).</p>
 <div class="opts">
 <p>(A) 140</p>
@@ -583,7 +629,9 @@ You are given:</p>
 <p>(C) 120</p>
 <p>(D) 112.8</p>
 <p>(E) 102.4</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 平均 100、\(\beta_1=0.8\)，\(y_T=150\)。求 \(\hat y_{T+3}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_{T+3}-100=0.8^3(50)=25.6\)，所以 125.6。</p></div></div></article><article class="exercise concept-q" id="qC20-4-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-4</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) model has \(s^2=4\) and \(b_1=0.5\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>平穩 AR(1) 平均 100、\(\beta_1=0.8\)，\(y_T=150\)。求 \(\hat y_{T+3}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y_{T+3}-100=0.8^3(50)=25.6\)，所以 125.6。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>100</strong>：平均；<strong>0.8³</strong>：三步後剩下的比例；<strong>50</strong>：\(y_T\) 離平均的距離。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-4-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-4</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>An AR(1) model has \(s^2=4\) and \(b_1=0.5\).</p>
 <p>Calculate the estimated variance of the 2-step-ahead forecast.</p>
 <div class="opts">
 <p>(A) 5</p>
@@ -591,7 +639,9 @@ You are given:</p>
 <p>(C) 6</p>
 <p>(D) 8</p>
 <p>(E) 4.25</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(s^2=4\)、\(b_1=0.5\)，求兩步預測的變異數估計。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(4(1+0.25)=5\)。(C) 用了 \(1+b_1\)；(D) 是隨機漫步的 \(2s^2\)。</p></div></div></article><article class="exercise concept-q" id="qC20-4-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-5</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For a stationary AR(1) process, determine the limit of the \(k\)-step forecast error variance as \(k\to\infty\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(s^2=4\)、\(b_1=0.5\)，求兩步預測的變異數估計。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(4(1+0.25)=5\)。(C) 用了 \(1+b_1\)；(D) 是隨機漫步的 \(2s^2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：\(s^2\)；<strong>0.25</strong>：\(b_1^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-4-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-5</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For a stationary AR(1) process, determine the limit of the \(k\)-step forecast error variance as \(k\to\infty\).</p>
 <div class="opts">
 <p>(A) 0</p>
 <p>(B) \(\sigma^2\)</p>
@@ -606,7 +656,9 @@ You are given:</p>
 <p>(C) 2.72</p>
 <p>(D) 2.0</p>
 <p>(E) 2.979</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(s^2=2\)、\(b_1=-0.6\)，求三步預測的變異數估計。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(1+0.36+0.1296)=2.979\)。平方後都是正的。(C) 只加到 \(b_1^2\)。</p></div></div></article><article class="exercise concept-q" id="qC20-4-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-7</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the \(k\)-step forecast error variance is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 的 \(s^2=2\)、\(b_1=-0.6\)，求三步預測的變異數估計。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(1+0.36+0.1296)=2.979\)。平方後都是正的。(C) 只加到 \(b_1^2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2</strong>：\(s^2\)；<strong>0.36、0.1296</strong>：\(b_1^2\)、\(b_1^4\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC20-4-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C20.4-7</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the \(k\)-step forecast error variance is/are true.</p>
 <div class="items">
 <p>I. For white noise, it is the same for every \(k\).</p>
 <p>II. For a random walk, it grows without bound as \(k\) increases.</p>
@@ -624,7 +676,9 @@ You are given:</p>
 <p>II. 隨機漫步隨 \(k\) 無限增加。</p>
 <p>III. 平穩 AR(1) 隨 \(k\) 遞減。</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：只有 I、II 正確</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>III 錯：AR(1) 的預測變異數隨 \(k\) <strong>遞增</strong>，但有上限 \(\sigma^2/(1-\beta_1^2)\)。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（2 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q20-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 20.4 題</b><small>・講義 p.373・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For an AR(1) process \(y_t=0.6y_{t-1}+\varepsilon_t\), you are given that \(\mathrm{Var}(y_t)=5\).</p>
-<p>Determine \(\sigma_\varepsilon^2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 過程 \(y_t=0.6y_{t-1}+\varepsilon_t\)，已知 \(\mathrm{Var}(y_t)=5\)。求 \(\sigma_\varepsilon^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3.2</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sigma^2=5(1-0.36)=3.2\)。</p></div></div></article><article class="exercise" id="q20-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 20.12 題</b><small>・講義 p.377・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following fitted AR(1) model based on 15 observations:
+<p>Determine \(\sigma_\varepsilon^2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>AR(1) 過程 \(y_t=0.6y_{t-1}+\varepsilon_t\)，已知 \(\mathrm{Var}(y_t)=5\)。求 \(\sigma_\varepsilon^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3.2</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sigma^2=5(1-0.36)=3.2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5</strong>：\(\text{Var}(y_t)\)；<strong>0.36</strong>：\(0.6^2\)，乘 \(1-\beta_1^2\) 還原。</li>
+</ul></div></div></article><article class="exercise" id="q20-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 20.12 題</b><small>・講義 p.377・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following fitted AR(1) model based on 15 observations:
 \[y_t=10+0.4y_{t-1}+\varepsilon_t\]
 You are given:</p>
 <div class="items">
@@ -637,4 +691,7 @@ You are given:</p>
 <p>(ii) 殘差與其平均之差的平方和是 60。</p>
 </div>
 <p>用 \(t\) 分配求 \(y_{17}\) 的 99% 預測區間上限。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>23.756</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=60/(15-3)=5\)。\(\hat y_{16}=10+0.4(15)=16\)，\(\hat y_{17}=10+0.4(16)=16.4\)。</p>
-<p>自由度 12，\(t_{0.995}=3.0545\)。上限 \(16.4+3.0545\sqrt{5(1+0.16)}=16.4+3.0545(2.408)=23.756\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>雙尾 99% 用 0.995 分位數；自由度 \(T-3=12\)。</p></div></div></article></section><div class="navfoot"><a href="ch19.html">← 第 19 章</a><a href="ch21.html">第 21 章 →</a></div></main></body></html>
+<p>自由度 12，\(t_{0.995}=3.0545\)。上限 \(16.4+3.0545\sqrt{5(1+0.16)}=16.4+3.0545(2.408)=23.756\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>60、15−3</strong>：殘差平方和與自由度（14 個殘差減 2 個參數）。</li>
+<li><strong>10、0.4、15</strong>：截距、係數、\(y_{15}\)；<strong>3.0545</strong>：\(t_{12}\) 的 99.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>雙尾 99% 用 0.995 分位數；自由度 \(T-3=12\)。</p></div></div></article></section><div class="navfoot"><a href="ch19.html">← 第 19 章</a><a href="ch21.html">第 21 章 →</a></div></main></body></html>

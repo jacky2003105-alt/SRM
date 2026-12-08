@@ -142,7 +142,9 @@
 <p>(D) 1.20</p>
 <p>(E) 3.00</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>101 筆觀察，\(s=6\)、\(x_j\) 的樣本標準差 2、\(\mathrm{VIF}_j=4\)，求 \(b_j\) 的標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：0.60</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_j}=\dfrac{6\sqrt4}{2\sqrt{100}}=\dfrac{12}{20}=0.60\)。</p>
-<p>(B) 0.30 是忘了乘 \(\sqrt{\mathrm{VIF}}\)；(D) 1.20 是把 VIF 直接相乘而不開根號（\(6\times4/20\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是 \(\sqrt{\mathrm{VIF}}\) 與 \(\sqrt{n-1}\)，兩個都要開根號。</p></div></div></article><article class="exercise concept-q" id="qC10-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.1-3</b><small>仿 SOA 樣題・跨章：第 3 章・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
+<p>(B) 0.30 是忘了乘 \(\sqrt{\mathrm{VIF}}\)；(D) 1.20 是把 VIF 直接相乘而不開根號（\(6\times4/20\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6</strong>：s；<strong>√4</strong>：\(\sqrt{\text{VIF}}\)；<strong>2</strong>：\(x_j\) 的樣本標準差；<strong>√100</strong>：\(\sqrt{n-1}\)，n＝101。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是 \(\sqrt{\mathrm{VIF}}\) 與 \(\sqrt{n-1}\)，兩個都要開根號。</p></div></div></article><article class="exercise concept-q" id="qC10-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.1-3</b><small>仿 SOA 樣題・跨章：第 3 章・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. A statistically significant coefficient always indicates a practically important effect.</p>
 <p>II. With a very large sample, a coefficient representing a negligible financial effect can be statistically significant.</p>
@@ -174,7 +176,9 @@
 <p>(C) 1.0</p>
 <p>(D) 2.0</p>
 <p>(E) 0.125</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>17 筆觀察，殘差標準誤 4；\(x_j\) 的樣本標準差 2，與其他變數無關。求 \(b_j\) 的標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>VIF \(=1\)：\(s_{b_j}=\frac{4}{2\sqrt{16}}=0.5\)。</p></div></div></article><article class="exercise concept-q" id="qC10-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Other things being equal (including the residual standard error and the spread of \(x_j\)), the number of observations is quadrupled.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>17 筆觀察，殘差標準誤 4；\(x_j\) 的樣本標準差 2，與其他變數無關。求 \(b_j\) 的標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>VIF \(=1\)：\(s_{b_j}=\frac{4}{2\sqrt{16}}=0.5\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：s；<strong>2</strong>：\(x_j\) 的樣本標準差；<strong>√16</strong>：\(\sqrt{n-1}\)；與其他變數無關所以 VIF＝1。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC10-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Other things being equal (including the residual standard error and the spread of \(x_j\)), the number of observations is quadrupled.</p>
 <p>Determine the effect on the standard error of \(b_j\).</p>
 <div class="opts">
 <p>(A) It is roughly halved</p>
@@ -182,7 +186,9 @@
 <p>(C) It is unchanged</p>
 <p>(D) It doubles</p>
 <p>(E) It is reduced by a factor of 16</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>其他條件（殘差標準誤、\(x_j\) 的分散）不變，觀察數變成 4 倍。\(b_j\) 的標準誤如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_j}\propto1/\sqrt{n-1}\)，約變成一半。所以樣本很大時，再小的效果都會「顯著」。</p></div></div></article><article class="exercise concept-q" id="qC10-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a regression on 50,000 policies, a coefficient is 0.02 (dollars of premium per dollar of income) with standard error 0.005.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>其他條件（殘差標準誤、\(x_j\) 的分散）不變，觀察數變成 4 倍。\(b_j\) 的標準誤如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_j}\propto1/\sqrt{n-1}\)，約變成一半。所以樣本很大時，再小的效果都會「顯著」。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4 倍</strong>：n 變 4 倍，\(\sqrt{n-1}\) 約變 2 倍，在分母。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC10-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a regression on 50,000 policies, a coefficient is 0.02 (dollars of premium per dollar of income) with standard error 0.005.</p>
 <p>Determine the most appropriate conclusion.</p>
 <div class="opts">
 <p>(A) The effect is both statistically and practically large</p>
@@ -198,7 +204,9 @@
 <p>(C) It is unchanged</p>
 <p>(D) It doubles</p>
 <p>(E) It is multiplied by 16</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>其他條件不變，因為加入相關的變數，\(x_j\) 的 VIF 從 1 變成 4。\(b_j\) 的標準誤如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>標準誤與 \(\sqrt{\mathrm{VIF}}\) 成正比：\(\sqrt4=2\) 倍。(B) 是變異數的倍數。</p></div></div></article></div></section><section class="unit" id="s2"><h2>10.2 迴歸模型的用途</h2><p><strong>比較基準</strong>（benchmarking）：用迴歸算出「考慮所有因素之後，應該是多少」，再看實際值有沒有偏離。例如用房屋特徵迴歸房價，判斷某一間房子的價格是否合理；或用保戶特徵迴歸理賠，找出異常高的理賠。這時殘差就是「無法用已知因素解釋的部分」。</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>其他條件不變，因為加入相關的變數，\(x_j\) 的 VIF 從 1 變成 4。\(b_j\) 的標準誤如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>標準誤與 \(\sqrt{\mathrm{VIF}}\) 成正比：\(\sqrt4=2\) 倍。(B) 是變異數的倍數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>√4＝2</strong>：標準誤與 \(\sqrt{\text{VIF}}\) 成正比。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>10.2 迴歸模型的用途</h2><p><strong>比較基準</strong>（benchmarking）：用迴歸算出「考慮所有因素之後，應該是多少」，再看實際值有沒有偏離。例如用房屋特徵迴歸房價，判斷某一間房子的價格是否合理；或用保戶特徵迴歸理賠，找出異常高的理賠。這時殘差就是「無法用已知因素解釋的部分」。</p>
 <p><strong>預測</strong>（<a href="ch09.html">第 9 章</a>）：預測時應該附上預測區間。解釋變數離配適資料的中心越遠，預測區間越寬；離開資料的範圍之外，連模型本身是否成立都不確定（<a href="ch10.html#s4">10.4 節</a>）。</p>
 <div class="box exam">
 <div class="box-t">考試怎麼考：用途</div>
@@ -276,7 +284,9 @@
 <p>(D) 3.5</p>
 <p>(E) 5.0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>真實模型 \(\beta_1=2\)、\(\beta_2=3\)，資料中 \(x_2\) 對 \(x_1\) 的迴歸斜率 0.5。只用 \(x_1\) 迴歸時，斜率的期望值是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：3.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(E(b_1)=\beta_1+\beta_2\delta=2+3(0.5)=3.5\)。</p>
-<p>(B) 2.0 是以為沒有偏差；(E) 5.0 是把 \(\beta_2\) 整個加上去（忘了乘 \(\delta\)）。</p></div></div></article><article class="exercise concept-q" id="qC10-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about adding an extraneous variable (one whose true coefficient is zero) to a regression model is/are true.</p>
+<p>(B) 2.0 是以為沒有偏差；(E) 5.0 是把 \(\beta_2\) 整個加上去（忘了乘 \(\delta\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、3</strong>：真實的 \(\beta_1\)、\(\beta_2\)；<strong>0.5</strong>：\(x_2\) 對 \(x_1\) 的斜率 δ，漏掉的 \(x_2\) 透過它跑進 \(b_1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC10-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about adding an extraneous variable (one whose true coefficient is zero) to a regression model is/are true.</p>
 <div class="items">
 <p>I. The coefficient estimates of the other variables become biased.</p>
 <p>II. One residual degree of freedom is lost.</p>
@@ -309,7 +319,9 @@
 <p>(C) 4</p>
 <p>(D) −2</p>
 <p>(E) 6</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>真實模型 \(y=\beta_0+2x_1-4x_2+\varepsilon\)，資料中 \(x_2\) 對 \(x_1\) 的斜率 \(-0.5\)。只用 \(x_1\) 配適，\(b_1\) 的期望值是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(E(b_1)=\beta_1+\beta_2\delta=2+(-4)(-0.5)=4\)。(B) 是符號弄錯：\(2+(-4)(0.5)\)。</p></div></div></article><article class="exercise concept-q" id="qC10-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>An important predictor \(x_2\) is omitted, but it is uncorrelated with the included predictor \(x_1\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>真實模型 \(y=\beta_0+2x_1-4x_2+\varepsilon\)，資料中 \(x_2\) 對 \(x_1\) 的斜率 \(-0.5\)。只用 \(x_1\) 配適，\(b_1\) 的期望值是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(E(b_1)=\beta_1+\beta_2\delta=2+(-4)(-0.5)=4\)。(B) 是符號弄錯：\(2+(-4)(0.5)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、−4</strong>：真實的 \(\beta_1\)、\(\beta_2\)；<strong>−0.5</strong>：δ；\((-4)(-0.5)=+2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC10-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C10.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>An important predictor \(x_2\) is omitted, but it is uncorrelated with the included predictor \(x_1\).</p>
 <p>Determine which statement is true.</p>
 <div class="opts">
 <p>(A) \(b_1\) is biased</p>

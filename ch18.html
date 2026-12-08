@@ -195,7 +195,10 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>以歐氏距離平方為準，求目標函數（演算法要最小化的函數）的值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>26</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>用恆等式 (18.2)：目標函數＝2×到重心的距離平方和。</p>
 <p>A 的重心 \((1.5,1)\)：每點的距離平方都是 \(0.5^2\text{ 或 }1.5^2\) 加 \(1\)：\((2.25+1)+(0.25+1)+(0.25+1)+(2.25+1)=9\)。</p>
 <p>B 的重心 \((1,4)\)：\((1+1)+(0+1)+(1+0)=4\)。</p>
-<p>目標函數 \(=2(9+4)=26\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用兩兩距離算時，記得有序配對（或無序配對乘 2），再除以各自的群大小 4 與 3。</p></div></div></article><article class="exercise" id="q18-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.8 題</b><small>・講義 p.339・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #59] You apply 2-means clustering to a set of five observations with two features. You are given the following initial cluster assignments:</p>
+<p>目標函數 \(=2(9+4)=26\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1.5, 1)、(1, 4)</strong>：A、B 兩群座標的平均（重心）。</li>
+<li><strong>×2</strong>：ISLR 的目標函數等於到重心距離平方和的 2 倍。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用兩兩距離算時，記得有序配對（或無序配對乘 2），再除以各自的群大小 4 與 3。</p></div></div></article><article class="exercise" id="q18-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.8 題</b><small>・講義 p.339・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #59] You apply 2-means clustering to a set of five observations with two features. You are given the following initial cluster assignments:</p>
 <table>
 <thead>
 <tr>
@@ -253,7 +256,10 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>群 1 三個無序配對的距離平方：1–2 是 2，1–3 是 26，2–3 是 40，合計 68；有序配對 136，除以 3 得 45.33。</p>
 <p>群 2：\((1-5)^2+(6-2)^2=32\)，有序配對 64，除以 2 得 32。</p>
 <p>總和 \(45.33+32=77.33\)。</p>
-<p>驗算（到重心）：群 1 重心 \((7/3,3)\)，距離平方和 \(22.67\)；群 2 重心 \((3,4)\)，距離平方和 16；\(2(22.67+16)=77.33\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘記乘 2（到重心）或用無序配對時會得到 \(22.67+16=38.67\)；(A) 32 只是群 2 的那一對距離平方。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC18-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A cluster consists of the three points \((0,0)\), \((2,0)\), and \((1,3)\).</p>
+<p>驗算（到重心）：群 1 重心 \((7/3,3)\)，距離平方和 \(22.67\)；群 2 重心 \((3,4)\)，距離平方和 16；\(2(22.67+16)=77.33\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、26、40</strong>：群 1 三對點的距離平方，例如 1–3 是 \(5^2+1^2\)；<strong>32</strong>：群 2 那一對。</li>
+<li><strong>×2、÷群大小</strong>：有序配對算兩次，再除以群內點數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘記乘 2（到重心）或用無序配對時會得到 \(22.67+16=38.67\)；(A) 32 只是群 2 的那一對距離平方。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（5 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC18-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A cluster consists of the three points \((0,0)\), \((2,0)\), and \((1,3)\).</p>
 <p>Calculate \(W(C_k)\) for this cluster, using squared Euclidean distance as in the \(K\)-means objective.</p>
 <div class="opts">
 <p>(A) 16</p>
@@ -263,7 +269,9 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>(E) 12</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>一群三個點 \((0,0)\)、\((2,0)\)、\((1,3)\)，用 K 平均目標函數中的歐氏距離平方，求 \(W(C_k)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>重心 \((1,1)\)，到重心的距離平方 \(2+2+4=8\)，\(W=2\times8=16\)。</p>
 <p>或用兩兩距離：無序配對 4、10、10，合計 24；有序配對 48，除以 3 得 16。</p>
-<p>(B) 忘了乘 2；(C) 用無序配對、沒除群大小；(D) 沒除群大小。</p></div></div></article><article class="exercise concept-q" id="qC18-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following expressions equals \(W(C_k)=\frac{1}{|C_k|}\sum_{i,i&#x27;\in C_k}\sum_j(x_{ij}-x_{i&#x27;j})^2\).</p>
+<p>(B) 忘了乘 2；(C) 用無序配對、沒除群大小；(D) 沒除群大小。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1, 1)</strong>：三點的重心；<strong>2、2、4</strong>：各點到重心的距離平方；<strong>×2</strong>：目標函數的定義。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following expressions equals \(W(C_k)=\frac{1}{|C_k|}\sum_{i,i&#x27;\in C_k}\sum_j(x_{ij}-x_{i&#x27;j})^2\).</p>
 <div class="opts">
 <p>(A) \(\sum_{i\in C_k}\sum_j(x_{ij}-\bar x_{kj})^2\)</p>
 <p>(B) \(\frac{1}{|C_k|}\sum_{i\in C_k}\sum_j(x_{ij}-\bar x_{kj})^2\)</p>
@@ -278,7 +286,9 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>(C) 12.5</p>
 <p>(D) 5</p>
 <p>(E) 100</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>一群只有兩個點 \((1,3)\)、\((4,7)\)，求 \(W(C_k)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>距離平方 \(9+16=25\)。有序配對兩項共 50，除以 2 得 25。兩點的群 \(W\) 就等於兩點的距離平方。(D) 是距離沒有平方。</p></div></div></article><article class="exercise concept-q" id="qC18-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following best describes the goal of cluster analysis, as opposed to principal components analysis.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>一群只有兩個點 \((1,3)\)、\((4,7)\)，求 \(W(C_k)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>距離平方 \(9+16=25\)。有序配對兩項共 50，除以 2 得 25。兩點的群 \(W\) 就等於兩點的距離平方。(D) 是距離沒有平方。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9＋16</strong>：兩點的距離平方；有序配對兩項共 50，除以 2。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following best describes the goal of cluster analysis, as opposed to principal components analysis.</p>
 <div class="opts">
 <p>(A) To predict a response variable from the features</p>
 <p>(B) To partition the observations into homogeneous subgroups</p>
@@ -512,7 +522,10 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 </table>
 <p>新群 1：\(\{3,4,5\}\)，重心 \((4.333,1.333)\)；新群 2：\(\{1,2,6,7\}\)，重心 \((3.5,5.5)\)。再指派一次，沒有點改變，收斂。</p>
 <p>觀察 5 到 \((3.5,5.5)\) 的距離 \(=\sqrt{1.5^2+4.5^2}=\sqrt{22.5}=4.743\)。</p>
-<figure><img src="assets/fig/ch18-ex7.svg" alt="左：初始分群與重心。右：一次重新分配後的分群，再算重心後已不再改變；虛線是觀察 5 到群 2 最終重心的距離。" loading="lazy"><figcaption>左：初始分群與重心。右：一次重新分配後的分群，再算重心後已不再改變；虛線是觀察 5 到群 2 最終重心的距離。</figcaption></figure></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>題目問的是「群 2 的最終重心」，而觀察 5 最後屬於群 1，兩者容易混淆。</p></div></div></article><article class="exercise" id="q18-11"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.11 題</b><small>・講義 p.340・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #60] Determine which of the following statements about selecting the optimal number of clusters in \(K\)-means clustering is/are true:</p>
+<figure><img src="assets/fig/ch18-ex7.svg" alt="左：初始分群與重心。右：一次重新分配後的分群，再算重心後已不再改變；虛線是觀察 5 到群 2 最終重心的距離。" loading="lazy"><figcaption>左：初始分群與重心。右：一次重新分配後的分群，再算重心後已不再改變；虛線是觀察 5 到群 2 最終重心的距離。</figcaption></figure></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(3.667, 3.000)、(4.0, 4.250)</strong>：題目給的初始重心。</li>
+<li><strong>新群的重心</strong>：每次重新指派後，新的群座標平均；重複到不再變動。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>題目問的是「群 2 的最終重心」，而觀察 5 最後屬於群 1，兩者容易混淆。</p></div></div></article><article class="exercise" id="q18-11"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.11 題</b><small>・講義 p.340・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #60] Determine which of the following statements about selecting the optimal number of clusters in \(K\)-means clustering is/are true:</p>
 <div class="items">
 <p>I. \(K\) should be set equal to \(n\), the number of observations.</p>
 <p>II. Choose \(K\) such that the total within-cluster variation is minimized.</p>
@@ -607,7 +620,9 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>重心：A \((0,1)\)、B \((2,-2)\)、C \((0,2)\)。（講義解答把 B 寫成 \((2,2)\)，是筆誤。）</p>
 <p>各點最近的重心：\((2,-1)\)→B；\((-1,2)\)→C；\((-2,1)\)→A；\((1,2)\)→C；B 的四點都→B；\((-1,0)\)→A；\((3,8)\)→C；\((-2,0)\)→A；\((0,0)\)→A。</p>
 <p>A 4 點、B 5 點、C 3 點，最少是 3。</p>
-<figure><img src="assets/fig/ch18-ex12.svg" alt="左：初始分群與三個重心。右：一次重新分配後（顏色是新群）。C 的重心  只吸引到上方的三個點。" loading="lazy"><figcaption>左：初始分群與三個重心。右：一次重新分配後（顏色是新群）。C 的重心 \((0,2)\) 只吸引到上方的三個點。</figcaption></figure></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\((-1,2)\) 與 \((1,2)\) 到 A \((0,1)\) 的距離平方 2、到 C \((0,2)\) 是 1，要算清楚；\((-2,1)\) 到 A 是 4、到 C 是 5，留在 A。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC18-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>The points 2, 4, 10, 12, 13 are clustered by \(K\)-means with \(K=2\). The initial clusters are \(\{2,4,10\}\) and \(\{12,13\}\).</p>
+<figure><img src="assets/fig/ch18-ex12.svg" alt="左：初始分群與三個重心。右：一次重新分配後（顏色是新群）。C 的重心  只吸引到上方的三個點。" loading="lazy"><figcaption>左：初始分群與三個重心。右：一次重新分配後（顏色是新群）。C 的重心 \((0,2)\) 只吸引到上方的三個點。</figcaption></figure></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(0, 1)、(2, −2)、(0, 2)</strong>：A、B、C 三群各 4 點的重心。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\((-1,2)\) 與 \((1,2)\) 到 A \((0,1)\) 的距離平方 2、到 C \((0,2)\) 是 1，要算清楚；\((-2,1)\) 到 A 是 4、到 C 是 5，留在 A。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC18-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>The points 2, 4, 10, 12, 13 are clustered by \(K\)-means with \(K=2\). The initial clusters are \(\{2,4,10\}\) and \(\{12,13\}\).</p>
 <p>Determine the final clusters.</p>
 <div class="opts">
 <p>(A) \(\{2,4\}\) and \(\{10,12,13\}\)</p>
@@ -644,7 +659,9 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>(C) Cluster A, squared distance 9</p>
 <p>(D) Cluster B, squared distance 13</p>
 <p>(E) It is equidistant from both centroids</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>目前重心 A \((0,0)\)、B \((6,2)\)。點 \((3,2)\) 會被指派到哪一群？到該重心的距離平方是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>到 A：\(9+4=13\)；到 B：\(9+0=9\)。指派到較近的 B。</p></div></div></article><article class="exercise concept-q" id="qC18-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the \(K\)-means algorithm is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>目前重心 A \((0,0)\)、B \((6,2)\)。點 \((3,2)\) 會被指派到哪一群？到該重心的距離平方是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>到 A：\(9+4=13\)；到 B：\(9+0=9\)。指派到較近的 B。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>13、9</strong>：(3,2) 到 A、B 的距離平方。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the \(K\)-means algorithm is/are true.</p>
 <div class="items">
 <p>I. The final cluster assignments may depend on the initial random assignment.</p>
 <p>II. The number of clusters changes from one iteration to the next.</p>
@@ -728,7 +745,9 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>(C) 3</p>
 <p>(D) 4</p>
 <p>(E) 5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>6 筆觀察的凝聚式群集在高度 1、2、4、7、9 融合。切在高度 5 會得到幾群？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>高度 5 以下有 3 次融合，每次融合減少一群：\(6-3=3\)。</p></div></div></article><article class="exercise concept-q" id="qC18-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Agglomerative hierarchical clustering is performed on 8 observations.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>6 筆觀察的凝聚式群集在高度 1、2、4、7、9 融合。切在高度 5 會得到幾群？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>高度 5 以下有 3 次融合，每次融合減少一群：\(6-3=3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：高度 5 以下的融合次數（1、2、4）；<strong>6</strong>：起始群數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Agglomerative hierarchical clustering is performed on 8 observations.</p>
 <p>Determine the number of fusions in the complete dendrogram.</p>
 <div class="opts">
 <p>(A) 8</p>
@@ -736,7 +755,9 @@ B：\((0,3)\)、\((1,5)\)、\((2,4)\)</p>
 <p>(C) 4</p>
 <p>(D) 7</p>
 <p>(E) 1</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>8 筆觀察做凝聚式階層群集，完整的樹狀圖有幾次融合？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>從 8 群到 1 群，每次融合少一群：7 次。(B) 是第一步要比較的配對數 \(8\cdot7/2\)。</p></div></div></article><article class="exercise concept-q" id="qC18-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine why hierarchical clustering typically uses Euclidean distance rather than squared Euclidean distance.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>8 筆觀察做凝聚式階層群集，完整的樹狀圖有幾次融合？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>從 8 群到 1 群，每次融合少一群：7 次。(B) 是第一步要比較的配對數 \(8\cdot7/2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8−1</strong>：從 8 群融合到 1 群。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine why hierarchical clustering typically uses Euclidean distance rather than squared Euclidean distance.</p>
 <div class="opts">
 <p>(A) Squared distance is not a valid dissimilarity</p>
 <p>(B) The dendrogram heights would be distorted, and average linkage results could change</p>
@@ -861,7 +882,9 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>階層式群集用完全連結與歐氏距離。求 \(\{x_1,x_2\}\) 與 \(\{x_4\}\) 的群間相異度。</p>
 <div class="opts">
 <p>(A) 2.2　(B) 3.2　(C) 9.9　(D) 10.8　(E) 11.7</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\lVert x_4-x_1\rVert=\sqrt{36+100}=11.66\)，\(\lVert x_4-x_2\rVert=\sqrt{16+81}=9.85\)。完全連結取最大：11.66。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(C) 9.9 是單一連結（最小）；(D) 10.8 是平均連結。</p></div></div></article><article class="exercise" id="q18-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.16 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:42] You are provided the following data set with a single variable \(X\):</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\lVert x_4-x_1\rVert=\sqrt{36+100}=11.66\)，\(\lVert x_4-x_2\rVert=\sqrt{16+81}=9.85\)。完全連結取最大：11.66。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>√136、√97</strong>：\(x_4\) 到 \(x_1\)、\(x_2\) 的距離；完全連結取較大。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(C) 9.9 是單一連結（最小）；(D) 10.8 是平均連結。</p></div></div></article><article class="exercise" id="q18-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.16 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:42] You are provided the following data set with a single variable \(X\):</p>
 <table>
 <thead>
 <tr>
@@ -896,13 +919,18 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>用凝聚式階層群集、完全連結、歐氏距離建立樹狀圖。求觀察 \(i=1\) 融合時的樹高。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>排序：2、4、9、15、18。最小距離是 2–4（2），融合 \(i=3,4\)。下一個是 15–18（3），融合 \(i=2,5\)。</p>
 <p>此時 9 到 \(\{2,4\}\) 的完全連結距離 \(=\max(7,5)=7\)，到 \(\{15,18\}\) 是 \(\max(6,9)=9\)；兩個雙點群之間是 \(18-2=16\)。最小是 7：\(i=1\) 在高度 7 併入 \(\{2,4\}\)。</p>
-<figure><img src="assets/fig/ch18-ex16.svg" alt="完全連結的樹狀圖。" loading="lazy"><figcaption>完全連結的樹狀圖。</figcaption></figure></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用單一連結時 9 到 \(\{15,18\}\) 是 6、到 \(\{2,4\}\) 是 5，答案會是 5；用平均連結是 6。完全連結要取最大值。</p></div></div></article><article class="exercise" id="q18-17"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.17 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following observations:</p>
+<figure><img src="assets/fig/ch18-ex16.svg" alt="完全連結的樹狀圖。" loading="lazy"><figcaption>完全連結的樹狀圖。</figcaption></figure></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、3</strong>：2–4 與 15–18 的距離，最先融合。</li>
+<li><strong>max(7, 5)、max(6, 9)</strong>：9 到兩個雙點群的完全連結距離。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用單一連結時 9 到 \(\{15,18\}\) 是 6、到 \(\{2,4\}\) 是 5，答案會是 5；用平均連結是 6。完全連結要取最大值。</p></div></div></article><article class="exercise" id="q18-17"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.17 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following observations:</p>
 <p>29　36　41　44　45　49　55　64　69</p>
 <p>A hierarchical clustering algorithm is used with single linkage and Euclidean distance. The observations are split into three clusters.</p>
 <p>Determine the three clusters.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>觀察值：29　36　41　44　45　49　55　64　69</p>
 <p>階層式群集用單一連結與歐氏距離，切成三群。求這三群。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\{29\}\)、\(\{36,41,44,45,49,55\}\)、\(\{64,69\}\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>相鄰點的差：7、5、3、1、4、6、9、5。單一連結時，群間距離就是相鄰兩點的差，所以依差由小到大融合：1（44–45）、3（41）、4（49）、5（36 與 64–69）、6（55）、7（29）、9。</p>
 <p>切成三群要拿掉最大的兩個差 9 與 7：\(\{29\}\)、\(\{36,\ldots,55\}\)、\(\{64,69\}\)。</p>
-<figure><img src="assets/fig/ch18-ex17.svg" alt="左：單一連結；右：完全連結（習題 18.18）。紅線是切成三群的位置。" loading="lazy"><figcaption>左：單一連結；右：完全連結（習題 18.18）。紅線是切成三群的位置。</figcaption></figure></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>一維資料的單一連結有捷徑：切成 \(k\) 群就是在 \(k-1\) 個最大的相鄰差處切開。</p></div></div></article><article class="exercise" id="q18-20"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.20 題</b><small>・講義 p.343・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F19:42] An actuary is using hierarchical clustering to group the following observations: 13, 40, 60, 71.</p>
+<figure><img src="assets/fig/ch18-ex17.svg" alt="左：單一連結；右：完全連結（習題 18.18）。紅線是切成三群的位置。" loading="lazy"><figcaption>左：單一連結；右：完全連結（習題 18.18）。紅線是切成三群的位置。</figcaption></figure></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7、5、3、1、4、6、9、5</strong>：相鄰兩點的差；單一連結依差由小到大融合，最大的兩個差是切開的位置。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>一維資料的單一連結有捷徑：切成 \(k\) 群就是在 \(k-1\) 個最大的相鄰差處切開。</p></div></div></article><article class="exercise" id="q18-20"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.20 題</b><small>・講義 p.343・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F19:42] An actuary is using hierarchical clustering to group the following observations: 13, 40, 60, 71.</p>
 <p>The actuary recalculates the clustering using two linkage methods: complete and average.</p>
 <div class="items">
 <p>(i) \(h_{\text{comp}}\) is the height of the final fuse using complete linkage.</p>
@@ -924,7 +952,10 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>完全連結</strong>：先融合 60–71（11）。40 到 \(\{60,71\}\) 是 \(\max(20,31)=31\)，到 13 是 27：融合 13–40（27）。最後 \(\{13,40\}\)–\(\{60,71\}\)：\(71-13=58\)。</p>
 <p><strong>平均連結</strong>：先 60–71（11）。40 到 \(\{60,71\}\) 是 \((20+31)/2=25.5\)，比 27 小：融合 \(\{40,60,71\}\)（25.5）。最後 13 到這群：\((27+47+58)/3=44\)。</p>
 <p>\(|58-44|=14\)。</p>
-<figure><img src="assets/fig/ch18-ex20.svg" alt="兩種連結的樹狀圖：融合順序不同，最後高度也不同。" loading="lazy"><figcaption>兩種連結的樹狀圖：融合順序不同，最後高度也不同。</figcaption></figure></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>平均連結時 40 先併入 \(\{60,71\}\) 而不是和 13 配對，這一步是關鍵。</p></div></div></article><article class="exercise" id="q18-27"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.27 題</b><small>・講義 p.344・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following observations of a variable:</p>
+<figure><img src="assets/fig/ch18-ex20.svg" alt="兩種連結的樹狀圖：融合順序不同，最後高度也不同。" loading="lazy"><figcaption>兩種連結的樹狀圖：融合順序不同，最後高度也不同。</figcaption></figure></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>11、27、31</strong>：兩兩距離；完全連結 40 到 {60, 71} 取 31、平均連結取 25.5。</li>
+<li><strong>58、44</strong>：兩種連結最後一次融合的高度。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>平均連結時 40 先併入 \(\{60,71\}\) 而不是和 13 配對，這一步是關鍵。</p></div></div></article><article class="exercise" id="q18-27"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 18.27 題</b><small>・講義 p.344・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following observations of a variable:</p>
 <p>21, 30, 40, 51, 63, 76</p>
 <p>Hierarchical clustering is performed using Euclidean distance. Single linkage is used. The points are then split into two clusters.</p>
 <p>Determine which of the following is one of the two clusters.</p>
@@ -946,7 +977,9 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>(C) 3.303</p>
 <p>(D) 3.500</p>
 <p>(E) 3.162</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>群 A \(\{(0,0),(0,2)\}\)、群 B \(\{(3,0)\}\)。用重心連結與歐氏距離，求群間相異度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>A 的重心 \((0,1)\)，到 \((3,0)\)：\(\sqrt{9+1}=3.162\)。(A) 單一連結；(B) 完全連結 \(\sqrt{13}\)；(C) 平均連結。</p></div></div></article><article class="exercise concept-q" id="qC18-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Determine which linkage tends to produce trailing clusters, in which single observations are fused one at a time to one large cluster.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>群 A \(\{(0,0),(0,2)\}\)、群 B \(\{(3,0)\}\)。用重心連結與歐氏距離，求群間相異度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>A 的重心 \((0,1)\)，到 \((3,0)\)：\(\sqrt{9+1}=3.162\)。(A) 單一連結；(B) 完全連結 \(\sqrt{13}\)；(C) 平均連結。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(0, 1)</strong>：A 兩點的重心；到 (3,0) 的距離 \(\sqrt{9+1}\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Determine which linkage tends to produce trailing clusters, in which single observations are fused one at a time to one large cluster.</p>
 <div class="opts">
 <p>(A) Single linkage</p>
 <p>(B) Complete linkage</p>
@@ -968,7 +1001,9 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>(C) 4.0</p>
 <p>(D) 5.5</p>
 <p>(E) 4.5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>觀察 1、2、6、10 用平均連結與歐氏距離做階層式群集。求最後一次融合的高度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>先 1–2（1）。6 到 \(\{1,2\}\) 平均 4.5，6–10 是 4：融合 \(\{6,10\}\)。最後 \(\{1,2\}\)–\(\{6,10\}\)：\((5+9+4+8)/4=6.5\)。(B) 是完全連結的答案。</p></div></div></article><article class="exercise concept-q" id="qC18-4-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.4-5</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For two fixed clusters, consider the dissimilarities given by the four linkages, all using Euclidean distance.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>觀察 1、2、6、10 用平均連結與歐氏距離做階層式群集。求最後一次融合的高度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>先 1–2（1）。6 到 \(\{1,2\}\) 平均 4.5，6–10 是 4：融合 \(\{6,10\}\)。最後 \(\{1,2\}\)–\(\{6,10\}\)：\((5+9+4+8)/4=6.5\)。(B) 是完全連結的答案。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1、4、4.5</strong>：1–2、6–10、6 到 {1,2} 的距離；<strong>5、9、4、8</strong>：最後兩群的四個跨群距離。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC18-4-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C18.4-5</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For two fixed clusters, consider the dissimilarities given by the four linkages, all using Euclidean distance.</p>
 <p>Determine which of the following statements is/are always true.</p>
 <div class="items">
 <p>I. The complete linkage dissimilarity is at least the average linkage dissimilarity.</p>
@@ -994,7 +1029,9 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>(C) 10.30</p>
 <p>(D) 9.50</p>
 <p>(E) 5.00</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三點 \(A=(0,0)\)、\(B=(10,0)\)、\(C=(5,9)\)，用重心連結。求第二次融合的高度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(AB=10\)，\(AC=BC=\sqrt{25+81}=10.30\)，先融合 \(A,B\)（10）。重心 \((5,0)\) 到 \(C\) 是 9，第二次融合高度 9 &lt; 10：倒置。</p></div></div></article></div></section><section class="unit" id="s5"><h2>18.5 實務議題與兩種方法的比較</h2><h3>一、要做的決定</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三點 \(A=(0,0)\)、\(B=(10,0)\)、\(C=(5,9)\)，用重心連結。求第二次融合的高度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(AB=10\)，\(AC=BC=\sqrt{25+81}=10.30\)，先融合 \(A,B\)（10）。重心 \((5,0)\) 到 \(C\) 是 9，第二次融合高度 9 &lt; 10：倒置。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、√106</strong>：AB 與 AC、BC 的距離；<strong>(5, 0)</strong>：AB 的重心，到 C 是 9。</li>
+</ul></div></div></article></div></section><section class="unit" id="s5"><h2>18.5 實務議題與兩種方法的比較</h2><h3>一、要做的決定</h3>
 <ol>
 <li>用哪一種方法（K 平均或階層式）？</li>
 <li>變數要不要標準化？</li>
@@ -1392,7 +1429,10 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <td>C</td>
 </tr>
 </tbody>
-</table></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\((1,4)\) 到 A 是 4、到 B 是 3.56，差距很小，要精確計算。</p></div></div></article><article class="exercise" id="q18-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.13 題</b><small>・講義 p.341・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>\(K\)-means clustering is performed on the following six observations:</p>
+</table></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1, 2)、(−1/3, 8/3)、(1, 0)</strong>：A、B、C 三群的重心。</li>
+<li><strong>距離平方</strong>：每點到三個重心比大小，例如 (0,0) 到 C 是 \(1^2+0^2=1\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\((1,4)\) 到 A 是 4、到 B 是 3.56，差距很小，要精確計算。</p></div></div></article><article class="exercise" id="q18-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.13 題</b><small>・講義 p.341・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>\(K\)-means clustering is performed on the following six observations:</p>
 <p>\((5,15)\)　\((6,12)\)　\((6,20)\)　\((9,12)\)　\((11,4)\)　\((11,16)\)</p>
 <p>The observations are to be grouped into two clusters. Initially, the first three points are grouped into one cluster and the last three points into the other cluster.</p>
 <p>Calculate the initial value of the objective function that is minimized by the clustering algorithm.</p>
@@ -1409,14 +1449,23 @@ A hierarchical clustering algorithm is used with complete linkage and Euclidean 
 <p>(A) 27　(B) 111　(C) 221　(D) 332　(E) 664</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一群三個無序配對的距離平方：10、26、64，合計 100。第二群：68、20、144，合計 232。</p>
 <p>兩群大小都是 3：目標函數 \(=\frac{2\times100}{3}+\frac{2\times232}{3}=\frac{664}{3}=221.3\)。</p>
-<p>驗算：第一群重心 \((17/3,47/3)\)，距離平方和 \(33.33\)；第二群重心 \((31/3,32/3)\)，\(77.33\)；\(2(110.67)=221.3\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(E) 664 是忘了除以群大小；(D) 332 是無序配對既沒乘 2 也沒除以群大小；(B) 111 是到重心的距離平方和忘了乘 2。</p></div></div></article><article class="exercise" id="q18-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.15 題</b><small>・講義 p.341・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Use the observations of 18.14.) A hierarchical clustering algorithm is used with average linkage and Euclidean distance.</p>
-<p>Calculate the intercluster dissimilarity between \(\{x_1,x_2\}\) and \(\{x_4\}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題的四筆觀察，改用平均連結與歐氏距離。求 \(\{x_1,x_2\}\) 與 \(\{x_4\}\) 的群間相異度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>10.7554</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac12(\sqrt{136}+\sqrt{97})=\frac12(11.6619+9.8489)=10.7554\)。</p></div></div></article><article class="exercise" id="q18-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.18 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Use the observations of 18.17.) A hierarchical clustering algorithm is used with complete linkage and Euclidean distance. The observations are split into three clusters.</p>
+<p>驗算：第一群重心 \((17/3,47/3)\)，距離平方和 \(33.33\)；第二群重心 \((31/3,32/3)\)，\(77.33\)；\(2(110.67)=221.3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、26、64</strong>：第一群三對點的距離平方；<strong>68、20、144</strong>：第二群。</li>
+<li><strong>3</strong>：兩群各 3 點，\(2\times\text{和}/3\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(E) 664 是忘了除以群大小；(D) 332 是無序配對既沒乘 2 也沒除以群大小；(B) 111 是到重心的距離平方和忘了乘 2。</p></div></div></article><article class="exercise" id="q18-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.15 題</b><small>・講義 p.341・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Use the observations of 18.14.) A hierarchical clustering algorithm is used with average linkage and Euclidean distance.</p>
+<p>Calculate the intercluster dissimilarity between \(\{x_1,x_2\}\) and \(\{x_4\}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題的四筆觀察，改用平均連結與歐氏距離。求 \(\{x_1,x_2\}\) 與 \(\{x_4\}\) 的群間相異度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>10.7554</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac12(\sqrt{136}+\sqrt{97})=\frac12(11.6619+9.8489)=10.7554\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>√136、√97</strong>：同上題的兩個距離；平均連結取平均。</li>
+</ul></div></div></article><article class="exercise" id="q18-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.18 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Use the observations of 18.17.) A hierarchical clustering algorithm is used with complete linkage and Euclidean distance. The observations are split into three clusters.</p>
 <p>Determine the three clusters.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題的觀察值，改用完全連結與歐氏距離，切成三群。求這三群。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\{29,36\}\)、\(\{41,44,45,49,55\}\)、\(\{64,69\}\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>44–45（1）；41 併入（4，到 45 的距離）；此時 \(\{41,44,45\}\) 到 49 是 8，而 64–69 是 5，先融合 \(\{64,69\}\)；接著 49–55（6）、29–36（7）。</p>
-<p>現在 \(\{29,36\}\)、\(\{41,44,45\}\)、\(\{49,55\}\)、\(\{64,69\}\)，相鄰群的完全連結距離：\(45-29=16\)、\(55-41=14\)、\(69-49=20\)。融合 \(\{41,\ldots,55\}\)（14），剩三群。</p></div></div></article><article class="exercise" id="q18-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.19 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following four pairs of observations:
+<p>現在 \(\{29,36\}\)、\(\{41,44,45\}\)、\(\{49,55\}\)、\(\{64,69\}\)，相鄰群的完全連結距離：\(45-29=16\)、\(55-41=14\)、\(69-49=20\)。融合 \(\{41,\ldots,55\}\)（14），剩三群。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1、4、5、6、7</strong>：依序融合時的完全連結距離；<strong>16、14、20</strong>：相鄰群最遠兩點的距離。</li>
+</ul></div></div></article><article class="exercise" id="q18-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.19 題</b><small>・講義 p.342・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following four pairs of observations:
 \[x_1=(1,0),\quad x_2=(2,1),\quad x_3=(3,1),\quad x_4=(3,-2)\]
 A hierarchical clustering algorithm is used with average linkage and Euclidean distance.</p>
 <p>Calculate the intercluster dissimilarity between \(\{x_1,x_2\}\) and \(\{x_3,x_4\}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四筆觀察：\(x_1=(1,0)\)、\(x_2=(2,1)\)、\(x_3=(3,1)\)、\(x_4=(3,-2)\)。</p>
-<p>階層式群集用平均連結與歐氏距離。求 \(\{x_1,x_2\}\) 與 \(\{x_3,x_4\}\) 的群間相異度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2.3067</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>四個距離：\(\lVert x_3-x_1\rVert=\sqrt5\)、\(\lVert x_3-x_2\rVert=1\)、\(\lVert x_4-x_1\rVert=\sqrt8\)、\(\lVert x_4-x_2\rVert=\sqrt{10}\)。平均 \(\frac14(2.2361+1+2.8284+3.1623)=2.3067\)。</p></div></div></article><article class="exercise" id="q18-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.26 題</b><small>・講義 p.344・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following two clusters:
+<p>階層式群集用平均連結與歐氏距離。求 \(\{x_1,x_2\}\) 與 \(\{x_3,x_4\}\) 的群間相異度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2.3067</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>四個距離：\(\lVert x_3-x_1\rVert=\sqrt5\)、\(\lVert x_3-x_2\rVert=1\)、\(\lVert x_4-x_1\rVert=\sqrt8\)、\(\lVert x_4-x_2\rVert=\sqrt{10}\)。平均 \(\frac14(2.2361+1+2.8284+3.1623)=2.3067\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>√5、1、√8、√10</strong>：跨群的四個距離，平均連結取平均。</li>
+</ul></div></div></article><article class="exercise" id="q18-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 18.26 題</b><small>・講義 p.344・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>You are given the following two clusters:
 \[\{(8,2),(9,7),(12,5)\}\quad\text{and}\quad\{(10,3),(11,1)\}\]
 Calculate the dissimilarity measure between the clusters using Euclidean distance and average linkage.</p>
 <div class="opts">
@@ -1429,4 +1478,6 @@ Calculate the dissimilarity measure between the clusters using Euclidean distanc
 <div class="opts">
 <p>(A) 3.6　(B) 3.7　(C) 3.8　(D) 3.9　(E) 4.0</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>六個距離：到 \((10,3)\)：\(\sqrt5\)、\(\sqrt{17}\)、\(\sqrt8\)；到 \((11,1)\)：\(\sqrt{10}\)、\(\sqrt{40}\)、\(\sqrt{17}\)。</p>
-<p>平均 \(\frac16(2.236+4.123+2.828+3.162+6.325+4.123)=\frac{22.798}6=3.7996\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>重心距離是 \((29/3,14/3)\) 到 \((10.5,2)\)：\(\sqrt{0.694+7.111}=2.79\)，不是平均連結。</p></div></div></article></section><div class="navfoot"><a href="ch17.html">← 第 17 章</a><a href="ch19.html">第 19 章 →</a></div></main></body></html>
+<p>平均 \(\frac16(2.236+4.123+2.828+3.162+6.325+4.123)=\frac{22.798}6=3.7996\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>六個距離</strong>：前一群三點各到後一群兩點，例如 (8,2) 到 (10,3) 是 \(\sqrt{4+1}\)；平均連結取平均。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>重心距離是 \((29/3,14/3)\) 到 \((10.5,2)\)：\(\sqrt{0.694+7.111}=2.79\)，不是平均連結。</p></div></div></article></section><div class="navfoot"><a href="ch17.html">← 第 17 章</a><a href="ch19.html">第 19 章 →</a></div></main></body></html>

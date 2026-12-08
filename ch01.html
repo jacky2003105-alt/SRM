@@ -292,7 +292,11 @@ Determine which of the following statements is/are true.</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>在 \(x_0\) 真值 \(f(x_0)=5\)，\(\mathrm{Var}(\varepsilon)=1\)。同一個方法在四組機率相等的訓練資料上估出 \(\hat f(x_0)=4,6,7,3\)。求 \(x_0\) 的期望測試 MSE。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：3.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>平均</strong>：\(\bar f=(4+6+7+3)/4=5\)，偏差 \(=5-5=0\)，偏差平方 0。</p>
 <p><strong>變異數</strong>：四組機率相等，是 4 個等機率值的分配，除以 4：\(\big[(4-5)^2+(6-5)^2+(7-5)^2+(3-5)^2\big]/4=(1+1+4+4)/4=2.5\)。</p>
 <p><strong>相加</strong>：\(2.5+0+1=3.5\)。</p>
-<p>(D) 4.3 是把變異數除以 3（樣本變異數 \(10/3\)）再加 1；(A) 2.5 漏了不可降低的誤差。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這裡的四組訓練資料就是全部可能的情況，算的是母體變異數，分母用 4。</p></div></div></article><article class="exercise concept-q" id="qC1-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>At a fixed point \(x_0\), \(f(x_0)=12\). Four equally likely training sets give \(\hat f(x_0)=10,\ 11,\ 13,\ 10\). The expected test MSE at \(x_0\) is 4.5.</p>
+<p>(D) 4.3 是把變異數除以 3（樣本變異數 \(10/3\)）再加 1；(A) 2.5 漏了不可降低的誤差。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5</strong>：真值 \(f(x_0)\)；<strong>4、6、7、3</strong>：四組訓練資料的估計，平均也是 5，所以偏差 0。</li>
+<li><strong>÷4</strong>：四組機率相等，變異數是母體變異數，除以 4，不是 3。</li>
+<li><strong>1</strong>：不可降低的誤差 \(\text{Var}(\varepsilon)\)，直接加上去。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這裡的四組訓練資料就是全部可能的情況，算的是母體變異數，分母用 4。</p></div></div></article><article class="exercise concept-q" id="qC1-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>At a fixed point \(x_0\), \(f(x_0)=12\). Four equally likely training sets give \(\hat f(x_0)=10,\ 11,\ 13,\ 10\). The expected test MSE at \(x_0\) is 4.5.</p>
 <p>Calculate \(\mathrm{Var}(\varepsilon)\).</p>
 <div class="opts">
 <p>(A) 0.5</p>
@@ -303,7 +307,10 @@ Determine which of the following statements is/are true.</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(f(x_0)=12\)，四組機率相等的訓練資料估出 \(\hat f(x_0)=10,11,13,10\)，期望測試 MSE 為 4.5。求不可降低的誤差 \(\mathrm{Var}(\varepsilon)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：2.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>平均與偏差</strong>：\(\bar f=44/4=11\)，偏差 \(=11-12=-1\)，偏差平方 \(1\)。</p>
 <p><strong>變異數</strong>：\(\big[(10-11)^2+(11-11)^2+(13-11)^2+(10-11)^2\big]/4=(1+0+4+1)/4=1.5\)。</p>
 <p><strong>反推</strong>：\(4.5=1.5+1+\mathrm{Var}(\varepsilon)\)，所以 \(\mathrm{Var}(\varepsilon)=2.0\)。</p>
-<p>(C) 1.5 是用分母 3 算變異數（\(6/3=2\)）；(E) 3.0 是忘了偏差平方。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>偏差是 \(-1\)，但分解式裡是偏差的<strong>平方</strong>，貢獻 \(+1\)，不是 \(-1\)。</p></div></div></article><article class="exercise concept-q" id="qC1-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.1-9</b><small>仿 SOA 樣題・跨章：第 8,16 章・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the flexibility of statistical learning methods is true.</p>
+<p>(C) 1.5 是用分母 3 算變異數（\(6/3=2\)）；(E) 3.0 是忘了偏差平方。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12</strong>：真值；<strong>10、11、13、10</strong>：四個估計，平均 11，偏差 −1。</li>
+<li><strong>4.5</strong>：題目給的期望測試 MSE，扣掉變異數 1.5 與偏差平方 1，剩下的就是 \(\text{Var}(\varepsilon)\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>偏差是 \(-1\)，但分解式裡是偏差的<strong>平方</strong>，貢獻 \(+1\)，不是 \(-1\)。</p></div></div></article><article class="exercise concept-q" id="qC1-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.1-9</b><small>仿 SOA 樣題・跨章：第 8,16 章・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the flexibility of statistical learning methods is true.</p>
 <div class="opts">
 <p>(A) The lasso is more flexible than least squares linear regression.</p>
 <p>(B) A regression tree is generally more flexible than least squares linear regression.</p>
@@ -475,7 +482,9 @@ Determine which of the following statements is/are true.</p>
 <p>(C) 5</p>
 <p>(D) 6</p>
 <p>(E) The correct answer is not given by (A), (B), (C), or (D).</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>有截距的模型以五個類別的地區變數 REGION 作為解釋變數，需要幾個指標變數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：4</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(c\) 類的類別變數在有截距的模型中用 \(c-1=4\) 個指標變數，剩下那一類是基準類別。若用 5 個，5 個指標變數的和恆等於 1，和截距那一欄完全相同，矩陣 \(\mathbf X^{\mathsf T}\mathbf X\) 不可逆，係數無法唯一決定（<a href="ch02.html#s3">第 2 章 2.3 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>沒有截距的模型才可以用 5 個指標變數。</p></div></div></article><article class="exercise concept-q" id="qC1-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.2-7</b><small>仿 SOA 樣題・跨章：第 2,13 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>有截距的模型以五個類別的地區變數 REGION 作為解釋變數，需要幾個指標變數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：4</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(c\) 類的類別變數在有截距的模型中用 \(c-1=4\) 個指標變數，剩下那一類是基準類別。若用 5 個，5 個指標變數的和恆等於 1，和截距那一欄完全相同，矩陣 \(\mathbf X^{\mathsf T}\mathbf X\) 不可逆，係數無法唯一決定（<a href="ch02.html#s3">第 2 章 2.3 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5−1</strong>：五個類別扣掉基準類別，基準類別的效果由截距代表。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>沒有截距的模型才可以用 5 個指標變數。</p></div></div></article><article class="exercise concept-q" id="qC1-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.2-7</b><small>仿 SOA 樣題・跨章：第 2,13 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Deductible level (250, 500, or 1000) can be treated as an ordinal categorical variable.</p>
 <p>II. A five-digit postal code is a quantitative variable because it is numeric.</p>
@@ -625,7 +634,11 @@ Determine which of the following statements is/are true.</p>
 <p>Determine the lower fence of a box plot using Tukey's method.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>樣本為 \(\{1,3,7,13,25,58,99\}\)。用 Tukey 的方法，求箱形圖的下圍欄。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(-79.5\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一步：找四分位數。</strong> 7 個觀察值已排序。這裡取第一四分位數為第 2 個觀察值、第三四分位數為第 6 個觀察值（以 \((n+1)p\) 定位：\(8\times0.25=2\)，\(8\times0.75=6\)），所以 \(Q_1=3\)、\(Q_3=58\)。</p>
 <p><strong>第二步：算圍欄寬度。</strong> \(h=1.5(Q_3-Q_1)=1.5\times(58-3)=82.5\)。</p>
 <p><strong>第三步：下圍欄。</strong> \(Q_1-h=3-82.5=-79.5\)。</p>
-<p>順便可得上圍欄 \(Q_3+h=58+82.5=140.5\)。所有觀察值都在 \([-79.5,\,140.5]\) 之內，所以這個樣本沒有可能的離群值；下方的鬚畫到 1，上方的鬚畫到 99。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>圍欄是用來判斷離群值的界線，不一定是某個觀察值；鬚才是畫到圍欄內最遠的觀察值。另外 \(h\) 要乘 1.5，不是 IQR 本身。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC1-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.3-1</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A normal probability plot (normal qq plot) of standardized residuals is examined. Determine which of the following statements is/are true.</p>
+<p>順便可得上圍欄 \(Q_3+h=58+82.5=140.5\)。所有觀察值都在 \([-79.5,\,140.5]\) 之內，所以這個樣本沒有可能的離群值；下方的鬚畫到 1，上方的鬚畫到 99。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8</strong>：\(n+1\)，7 個觀察值；<strong>0.25、0.75</strong>：第一、第三四分位數的機率，相乘得位置 2 與 6。</li>
+<li><strong>3、58</strong>：排序後的第 2 個與第 6 個觀察值。</li>
+<li><strong>1.5</strong>：Tukey 規定圍欄離箱子 1.5 倍 IQR。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>圍欄是用來判斷離群值的界線，不一定是某個觀察值；鬚才是畫到圍欄內最遠的觀察值。另外 \(h\) 要乘 1.5，不是 IQR 本身。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC1-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.3-1</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A normal probability plot (normal qq plot) of standardized residuals is examined. Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. If the points lie close to a straight line, the normality assumption appears reasonable.</p>
 <p>II. If the points at the upper right lie well above the line, the residual distribution has a heavier right tail than the normal distribution.</p>
@@ -726,7 +739,10 @@ Determine which of the following statements is/are true.</p>
 <p>(E) 31.0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>七筆理賠金額 \(2,4,5,8,9,13,40\)，四分位數以 \((n+1)p\) 定位，用 Tukey 方法求箱形圖的上圍欄。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：26.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>四分位數</strong>：\(8\times0.25=2\)，\(Q_1\) 是第 2 個觀察值 4；\(8\times0.75=6\)，\(Q_3\) 是第 6 個觀察值 13。</p>
 <p><strong>圍欄</strong>：IQR \(=13-4=9\)，\(h=1.5\times9=13.5\)，上圍欄 \(=13+13.5=26.5\)。</p>
-<p>40 在上圍欄之外，是唯一的可能離群值；上方的鬚畫到 13。(B) 22.0 是忘了乘 1.5（\(13+9\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>上圍欄是 \(Q_3+1.5\,\mathrm{IQR}\)，不是最大值，也不是鬚的端點。</p></div></div></article><article class="exercise concept-q" id="qC1-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Four observations are fitted by an exponential distribution with \(\hat\theta=10\). In the qq plot, the \(j\)-th order statistic is plotted against the fitted quantile at probability \(j/(n+1)\).</p>
+<p>40 在上圍欄之外，是唯一的可能離群值；上方的鬚畫到 13。(B) 22.0 是忘了乘 1.5（\(13+9\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8</strong>：\(n+1\)；<strong>2、6</strong>：\(8\times0.25\)、\(8\times0.75\)，四分位數的位置。</li>
+<li><strong>4、13</strong>：排序後的第 2、第 6 個值；<strong>1.5</strong>：Tukey 的圍欄倍數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>上圍欄是 \(Q_3+1.5\,\mathrm{IQR}\)，不是最大值，也不是鬚的端點。</p></div></div></article><article class="exercise concept-q" id="qC1-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Four observations are fitted by an exponential distribution with \(\hat\theta=10\). In the qq plot, the \(j\)-th order statistic is plotted against the fitted quantile at probability \(j/(n+1)\).</p>
 <p>Calculate the horizontal coordinate of the point for the third order statistic.</p>
 <div class="opts">
 <p>(A) 5.108</p>
@@ -735,7 +751,10 @@ Determine which of the following statements is/are true.</p>
 <p>(D) 13.863</p>
 <p>(E) 16.094</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四個觀察值配適 \(\hat\theta=10\) 的指數分配。qq 圖中第 \(j\) 個順序統計量對應機率 \(j/(n+1)\) 的配適分位數。求第三個點的橫座標。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：9.163</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(n=4\)，第三個點的機率位置 \(q=3/5=0.6\)。指數分配的分位數 \(\hat F^{-1}(q)=-\hat\theta\ln(1-q)=-10\ln(0.4)=9.163\)。</p>
-<p>(B) 6.931 是用 \(q=0.5\)；(D) 13.863 是用 \(q=3/4\)（分母誤用 \(n\)）；(A) 5.108 是把 \(\ln(1-q)\) 寫成 \(\ln q\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>機率位置的分母是 \(n+1=5\)，不是 \(n=4\)。</p></div></div></article><article class="exercise concept-q" id="qC1-3-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.3-8</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about quantile–quantile (qq) plots is/are true.</p>
+<p>(B) 6.931 是用 \(q=0.5\)；(D) 13.863 是用 \(q=3/4\)（分母誤用 \(n\)）；(A) 5.108 是把 \(\ln(1-q)\) 寫成 \(\ln q\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3/5</strong>：第三個順序統計量，\(j/(n+1)=3/(4+1)\)。</li>
+<li><strong>10</strong>：\(\hat\theta\)；指數分配的分位數 \(-\theta\ln(1-q)\)，\(1-0.6=0.4\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>機率位置的分母是 \(n+1=5\)，不是 \(n=4\)。</p></div></div></article><article class="exercise concept-q" id="qC1-3-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C1.3-8</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about quantile–quantile (qq) plots is/are true.</p>
 <div class="items">
 <p>I. If the points lie close to a straight line other than the 45-degree line, the data may come from the hypothesized family with a different location or scale.</p>
 <p>II. In a normal qq plot, points that bend upward in a convex curve indicate a left-skewed distribution.</p>

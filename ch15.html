@@ -180,7 +180,10 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>Calculate the Bayes error rate of the renewal prediction based on number of years the policyholder had the policy with the company.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>依保戶與公司往來的年數預測是否續保。根據經驗：</p>
 <p>求依年數預測續保的 Bayes 錯誤率。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.3635</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>1 年的預測不續保（0.6 &gt; 0.4），2 年以上預測續保。每組的錯誤機率是較小的機率：
-\[0.45(0.40)+0.24(0.40)+0.20(0.30)+0.11(0.25)=0.3635 .\]</p></div></div></article><article class="exercise" id="q15-2"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.2 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Joe is a chess player. The probability that a player wins or draws a chess game against Joe, given the class of that player, is as follows:</p>
+\[0.45(0.40)+0.24(0.40)+0.20(0.30)+0.11(0.25)=0.3635 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>450、240、200、110</strong>：各組保單數，總和 1000，比例 0.45、0.24、0.20、0.11 當權數。</li>
+<li><strong>0.40、0.40、0.30、0.25</strong>：每組較小的那個機率（1 年組是續保 40%，其他組是不續保）。</li>
+</ul></div></div></article><article class="exercise" id="q15-2"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.2 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Joe is a chess player. The probability that a player wins or draws a chess game against Joe, given the class of that player, is as follows:</p>
 <table>
 <thead>
 <tr>
@@ -245,10 +248,16 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <li>D：贏 0.15、和 0.36、輸 0.49，選輸，錯誤 0.51。</li>
 <li>E：輸 0.84，錯誤 0.16。</li>
 </ul>
-<p>\[0.01(0.01)+0.05(0.10)+0.10(0.21)+0.20(0.50)+0.30(0.63)+0.20(0.51)+0.14(0.16)=0.4395 .\]</p></div></div></article><article class="exercise" id="q15-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.3 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>The probability of passing Exam SRM is modeled as a function of the number of hours of study, \(h\). The probability of passing is \(h/(150+h)\). The Bayes classifier is used to predict whether a person passes.</p>
+<p>\[0.01(0.01)+0.05(0.10)+0.10(0.21)+0.20(0.50)+0.30(0.63)+0.20(0.51)+0.14(0.16)=0.4395 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>比例欄</strong>：各等級對手占的比例，當權數。</li>
+<li><strong>1 − 最大機率</strong>：每一級的錯誤率，例如 C 級和局最大 0.37，錯誤 0.63；輸＝1−贏−和。</li>
+</ul></div></div></article><article class="exercise" id="q15-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.3 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>The probability of passing Exam SRM is modeled as a function of the number of hours of study, \(h\). The probability of passing is \(h/(150+h)\). The Bayes classifier is used to predict whether a person passes.</p>
 <p>The number of hours that people study is uniformly distributed between 100 and 900.</p>
 <p>Calculate the Bayes error rate.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>通過 SRM 的機率是讀書時數 \(h\) 的函數 \(h/(150+h)\)，用 Bayes 分類器預測是否通過。讀書時數均勻分布在 100 到 900 之間。求 Bayes 錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.2632</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>邊界 \(h=150\)（機率 0.5）。\(h&lt;150\) 預測不通過，錯誤機率 \(\frac{h}{150+h}=1-\frac{150}{150+h}\)；\(h&gt;150\) 預測通過，錯誤機率 \(\frac{150}{150+h}\)。密度 \(1/800\)：
-\[\frac{1}{800}\left[\Big(50-150\ln\frac{300}{250}\Big)+150\ln\frac{1050}{300}\right]=\frac{1}{800}\big[50-27.348+187.915\big]=0.2632 .\]</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC15-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>At a point \(x_0\), the true conditional probabilities of three classes are \(\Pr(Y=1\mid x_0)=0.35\), \(\Pr(Y=2\mid x_0)=0.40\), and \(\Pr(Y=3\mid x_0)=0.25\).</p>
+\[\frac{1}{800}\left[\Big(50-150\ln\frac{300}{250}\Big)+150\ln\frac{1050}{300}\right]=\frac{1}{800}\big[50-27.348+187.915\big]=0.2632 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>150</strong>：\(h/(150+h)=0.5\) 的邊界；<strong>100、900</strong>：均勻分布的範圍，密度 1/800。</li>
+<li><strong>ln(300/250)、ln(1050/300)</strong>：分別積分 100～150 與 150～900 的錯誤機率。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC15-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>At a point \(x_0\), the true conditional probabilities of three classes are \(\Pr(Y=1\mid x_0)=0.35\), \(\Pr(Y=2\mid x_0)=0.40\), and \(\Pr(Y=3\mid x_0)=0.25\).</p>
 <p>Determine the Bayes classifier's prediction at \(x_0\), and the probability that it is wrong.</p>
 <div class="opts">
 <p>(A) Class 1; 0.65</p>
@@ -257,7 +266,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(D) No class, because no probability exceeds 0.5</p>
 <p>(E) Class 3; 0.75</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>在 \(x_0\)，三類的真實條件機率是 0.35、0.40、0.25。Bayes 分類器預測哪一類？猜錯的機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>選機率最大的類別 2；猜錯的機率 \(1-0.40=0.60\)。</p>
-<p>(D) 錯：三類以上時不需要超過 0.5，選最大的就好。(C) 把猜對的機率當成猜錯的。</p></div></div></article><article class="exercise concept-q" id="qC15-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a population, 60% of individuals have \(\Pr(Y=1\mid X)=0.7\) and 40% have \(\Pr(Y=1\mid X)=0.2\). \(Y\) takes the values 0 and 1.</p>
+<p>(D) 錯：三類以上時不需要超過 0.5，選最大的就好。(C) 把猜對的機率當成猜錯的。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.40</strong>：三類中最大的條件機率；猜錯是 1 減它。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a population, 60% of individuals have \(\Pr(Y=1\mid X)=0.7\) and 40% have \(\Pr(Y=1\mid X)=0.2\). \(Y\) takes the values 0 and 1.</p>
 <p>Calculate the Bayes error rate.</p>
 <div class="opts">
 <p>(A) 0.26</p>
@@ -266,7 +277,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(D) 0.30</p>
 <p>(E) 0.20</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>母體中 60% 的人 \(\Pr(Y=1\mid X)=0.7\)，40% 的人 \(\Pr(Y=1\mid X)=0.2\)。求 Bayes 錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一組預測 1，錯誤 0.3；第二組預測 0，錯誤 0.2。\(0.6(0.3)+0.4(0.2)=0.26\)。</p>
-<p>(B) 是兩組都預測 1（\(0.18+0.32\)）；(C) 是兩組都選了機率較小的類別；(D)、(E) 只是單一組的錯誤機率。</p></div></div></article><article class="exercise concept-q" id="qC15-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a two-class problem with one predictor \(x&gt;0\), \(\Pr(Y=1\mid x)=\dfrac{x}{x+2}\).</p>
+<p>(B) 是兩組都預測 1（\(0.18+0.32\)）；(C) 是兩組都選了機率較小的類別；(D)、(E) 只是單一組的錯誤機率。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6、0.4</strong>：兩組的比例；<strong>0.3、0.2</strong>：兩組較小的那個機率。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a two-class problem with one predictor \(x&gt;0\), \(\Pr(Y=1\mid x)=\dfrac{x}{x+2}\).</p>
 <p>Determine the Bayes decision boundary.</p>
 <div class="opts">
 <p>(A) \(x=1\)</p>
@@ -274,7 +287,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(C) \(x=2\)</p>
 <p>(D) \(x=4\)</p>
 <p>(E) There is no boundary; class 1 is always predicted</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩類問題，\(x&gt;0\)，\(\Pr(Y=1\mid x)=\frac{x}{x+2}\)。求 Bayes 決策邊界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{x}{x+2}=0.5\Rightarrow x=2\)。\(x&gt;2\) 預測類別 1，\(x&lt;2\) 預測另一類。</p></div></div></article><article class="exercise concept-q" id="qC15-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the Bayes classifier is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩類問題，\(x&gt;0\)，\(\Pr(Y=1\mid x)=\frac{x}{x+2}\)。求 Bayes 決策邊界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{x}{x+2}=0.5\Rightarrow x=2\)。\(x&gt;2\) 預測類別 1，\(x&lt;2\) 預測另一類。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5</strong>：兩類的決策邊界；\(x/(x+2)=0.5\) 解出 x＝2。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the Bayes classifier is/are true.</p>
 <div class="items">
 <p>I. No classifier can have a lower expected test error rate than the Bayes classifier.</p>
 <p>II. The Bayes error rate is 0 when every conditional probability equals 0 or 1.</p>
@@ -300,7 +315,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(D) 0.167</p>
 <p>(E) 0.25</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(X\) 在 \([0,1]\) 均勻分布，\(\Pr(Y=1\mid X=x)=x\)。求 Bayes 錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>每一點的錯誤機率是 \(\min(x,1-x)\)。\(\int_0^1\min(x,1-x)dx=2\int_0^{0.5}x\,dx=0.25\)。</p>
-<p>(A) 是隨便猜；(B) 只算了一半區間。</p></div></div></article><article class="exercise concept-q" id="qC15-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A classifier is applied to 8 test observations. It predicts the correct class for 6 of them.</p>
+<p>(A) 是隨便猜；(B) 只算了一半區間。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>min(x, 1−x)</strong>：每一點的錯誤機率；均勻分布密度 1，對 0 到 1 積分。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A classifier is applied to 8 test observations. It predicts the correct class for 6 of them.</p>
 <p>Calculate the test error rate.</p>
 <div class="opts">
 <p>(A) 0.75</p>
@@ -308,7 +325,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(C) 0.33</p>
 <p>(D) 0.20</p>
 <p>(E) 2.00</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類器套用在 8 筆測試資料上，猜對 6 筆。求測試錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{1}{8}\sum I(y_i\ne\hat y_i)=\frac28=0.25\)。(A) 是正確率；(C) 是錯誤數除以正確數。</p></div></div></article><article class="exercise concept-q" id="qC15-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a two-class problem, the true conditional probability \(\Pr(Y=1\mid x)\) at four test points is 0.9, 0.3, 0.6, and 0.2.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>分類器套用在 8 筆測試資料上，猜對 6 筆。求測試錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{1}{8}\sum I(y_i\ne\hat y_i)=\frac28=0.25\)。(A) 是正確率；(C) 是錯誤數除以正確數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8−6</strong>：猜錯的筆數；<strong>8</strong>：測試筆數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a two-class problem, the true conditional probability \(\Pr(Y=1\mid x)\) at four test points is 0.9, 0.3, 0.6, and 0.2.</p>
 <p>Calculate the expected error rate of the Bayes classifier at these four points (averaged).</p>
 <div class="opts">
 <p>(A) 0.25</p>
@@ -316,7 +335,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(C) 0.75</p>
 <p>(D) 0.15</p>
 <p>(E) 0.40</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二類問題，四個測試點的真實 \(\Pr(Y=1\mid x)\) 是 0.9、0.3、0.6、0.2。求 Bayes 分類器在這四點的平均期望錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Bayes 選機率大的類別，錯誤率是較小的那個機率：0.1、0.3、0.4、0.2，平均 0.25。(C) 是 \(1-0.25\)。</p></div></div></article></div></section><section class="unit" id="s2"><h2>15.2 KNN 分類</h2><h3>一、做法</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二類問題，四個測試點的真實 \(\Pr(Y=1\mid x)\) 是 0.9、0.3、0.6、0.2。求 Bayes 分類器在這四點的平均期望錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Bayes 選機率大的類別，錯誤率是較小的那個機率：0.1、0.3、0.4、0.2，平均 0.25。(C) 是 \(1-0.25\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.1、0.3、0.4、0.2</strong>：每點較小的那個機率；四點平均。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>15.2 KNN 分類</h2><h3>一、做法</h3>
 <p>Bayes 分類器需要真正的條件機率，實際上不知道。<strong>KNN 分類器</strong>用資料估計它：</p>
 <ol>
 <li>選一個正整數 \(K\)。</li>
@@ -436,7 +457,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <li>在 \(\frac{4+12}{2}=8\) 換成 7、11、12（0、1、0）→ 0。</li>
 <li>在 \(\frac{7+15}{2}=11\) 換成 11、12、15（1、0、1）→ 1。</li>
 </ul>
-<p>所以 \(X&lt;6.5\) 與 \(8&lt;X&lt;11\) 預測 0。</p></div></div></article><article class="exercise" id="q15-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.10 題</b><small>・講義 p.268・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:36] A training data set contains eight observations for two predictor variables, \(X_1\) and \(X_2\), and a response variable, \(Y\). The response \(Y\) has three possible classes: P, N, and U.</p>
+<p>所以 \(X&lt;6.5\) 與 \(8&lt;X&lt;11\) 預測 0。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>中點</strong>：最近三點換人的位置是兩個點的中間，例如 \((1+7)/2=4\)。</li>
+</ul></div></div></article><article class="exercise" id="q15-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.10 題</b><small>・講義 p.268・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:36] A training data set contains eight observations for two predictor variables, \(X_1\) and \(X_2\), and a response variable, \(Y\). The response \(Y\) has three possible classes: P, N, and U.</p>
 <table>
 <thead>
 <tr>
@@ -534,6 +557,8 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <li>\(K=1\)：U。</li>
 <li>\(K=3\)：U、P、P → P。</li>
 <li>\(K=7\)：除了 5 以外全部：U 三個、P 兩個、N 兩個 → U。</li>
+</ul></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>表中的距離</strong>：到 (3,2) 的歐氏距離，由小到大排序後取前 K 個。</li>
 </ul></div></div></article><article class="exercise" id="q15-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 15.12 題</b><small>・講義 p.269・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-S19:38] You are provided with training and test data samples consisting of a single variable \(X\), and an observation \(Y\) consisting of two possible classes, T and F.</p>
 <p>Training data:</p>
 <table>
@@ -608,7 +633,10 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 - −1.3：最近 −1.60 T、−1.50 F、−0.60 T → T，實際 F，錯。
 - 0.9：最近 0.70 T、1.20 T、1.30 T → T，實際 F，錯。
 - 1.2：同樣三點 → T，實際 T，對。</p>
-<p>錯誤率 \(2/3\)。差 \(0.6667-0.2888=0.3779\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC15-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A two-class response is observed at \(X\) = 1 (A), 3 (B), 4 (B), 8 (A), 9 (A).</p>
+<p>錯誤率 \(2/3\)。差 \(0.6667-0.2888=0.3779\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>√ln 2</strong>：\(e^{-x^2}=0.5\) 的邊界；<strong>e^{−1.69}…</strong>：測試點 \(|x|\) 平方後代入，就是 Bayes 猜錯的機率。</li>
+<li><strong>最近三點</strong>：一維直接比距離；KNN 錯誤率用測試點的實際 y。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC15-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A two-class response is observed at \(X\) = 1 (A), 3 (B), 4 (B), 8 (A), 9 (A).</p>
 <p>Using KNN with \(K=3\), determine the predicted class at \(X=5\).</p>
 <div class="opts">
 <p>(A) B</p>
@@ -617,7 +645,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(D) No prediction is possible</p>
 <p>(E) B, but only if \(K\) is changed to 5</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二類反應在 \(X\)＝1（A）、3（B）、4（B）、8（A）、9（A）。用 \(K=3\) 的 KNN 預測 \(X=5\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>距離：4、2、1、3、4。最近三點是 4（B）、3（B）、8（A），多數是 B。</p>
-<p>(E) 錯：\(K=5\) 時用全部資料，A 有三個，會預測 A。</p></div></div></article><article class="exercise concept-q" id="qC15-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Using KNN with \(K=4\), the four nearest training observations to \(x_0\) have responses Yes, Yes, No, Yes.</p>
+<p>(E) 錯：\(K=5\) 時用全部資料，A 有三個，會預測 A。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、2、1、3、4</strong>：五筆資料到 5 的距離。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Using KNN with \(K=4\), the four nearest training observations to \(x_0\) have responses Yes, Yes, No, Yes.</p>
 <p>Calculate the KNN estimate of \(\Pr(Y=\text{Yes}\mid x_0)\).</p>
 <div class="opts">
 <p>(A) 0.25</p>
@@ -625,7 +655,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(C) 0.75</p>
 <p>(D) 1.00</p>
 <p>(E) 0.60</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(K=4\) 的 KNN，離 \(x_0\) 最近的四筆訓練資料反應是 Yes、Yes、No、Yes。求 \(\Pr(Y=\text{Yes}\mid x_0)\) 的估計值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>四個中有三個 Yes，\(3/4=0.75\)。KNN 用比例估計條件機率，再用多數決分類。</p></div></div></article><article class="exercise concept-q" id="qC15-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about KNN classification is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(K=4\) 的 KNN，離 \(x_0\) 最近的四筆訓練資料反應是 Yes、Yes、No、Yes。求 \(\Pr(Y=\text{Yes}\mid x_0)\) 的估計值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>四個中有三個 Yes，\(3/4=0.75\)。KNN 用比例估計條件機率，再用多數決分類。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3/4</strong>：四個鄰居中 Yes 的比例。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about KNN classification is/are true.</p>
 <div class="items">
 <p>I. With \(K=1\), the training error rate is 0 (when all training points are distinct).</p>
 <p>II. Increasing \(K\) increases the bias of the classifier.</p>
@@ -659,7 +691,9 @@ Bayes 分類器在<strong>每一個</strong> \(x\) 都讓括號內最小，所�
 <p>(D) A, because A is the majority overall</p>
 <p>(E) B, because the nearest point is B and \(K\) does not matter</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二維訓練資料：(1,1) A、(2,0) B、(0,−1) B、(−2,2) A、(3,3) A。用 \(K=3\) 的 KNN 預測 (0,0)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>距離平方：2、4、1、8、18。最近三點：(0,−1) B、(1,1) A、(2,0) B，兩個 B。</p>
-<p>(D) 是 \(K=5\) 的答案。</p></div></div></article><article class="exercise concept-q" id="qC15-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A KNN classifier with \(K=1\) has training error rate 0 and test error rate 0.35, while \(K=15\) gives training error rate 0.22 and test error rate 0.25.</p>
+<p>(D) 是 \(K=5\) 的答案。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、4、1、8、18</strong>：五筆資料到 (0,0) 的平方距離。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A KNN classifier with \(K=1\) has training error rate 0 and test error rate 0.35, while \(K=15\) gives training error rate 0.22 and test error rate 0.25.</p>
 <p>Determine the best description of the \(K=1\) classifier.</p>
 <div class="opts">
 <p>(A) It underfits the data</p>
@@ -905,7 +939,10 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 </tr>
 </tbody>
 </table>
-<p>訓練 MSE \(=\frac{36+12.25+16+16+132.25}{5}=42.5\)；測試 MSE \(=\frac{1+2.25}{2}=1.625\)。KNN 不估計參數，直接除以觀察數。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC15-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>KNN regression with \(K=2\) is applied to the data \(X\): 1, 2, 4, 7, 10 and \(Y\): 5, 7, 6, 12, 20.</p>
+<p>訓練 MSE \(=\frac{36+12.25+16+16+132.25}{5}=42.5\)；測試 MSE \(=\frac{1+2.25}{2}=1.625\)。KNN 不估計參數，直接除以觀察數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、12、14、15、22</strong>：訓練集的 X；測試點 7、21 也只能用這五點找鄰居。</li>
+<li><strong>÷5、÷2</strong>：訓練 MSE 與測試 MSE 的筆數。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC15-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>KNN regression with \(K=2\) is applied to the data \(X\): 1, 2, 4, 7, 10 and \(Y\): 5, 7, 6, 12, 20.</p>
 <p>Calculate the fitted value at \(X=5\).</p>
 <div class="opts">
 <p>(A) 6.0</p>
@@ -914,7 +951,9 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 <p>(D) 10.0</p>
 <p>(E) 6.5</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(K=2\) 的 KNN 迴歸，資料 \(X\)：1、2、4、7、10，\(Y\)：5、7、6、12、20。求 \(X=5\) 的配適值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>距離：4、3、1、2、5。最近兩點 4、7，\(Y\) 為 6、12，平均 9。</p>
-<p>(E) 用了 2 與 4；(B) 用了 \(K=3\)（2、4、7）。</p></div></div></article><article class="exercise concept-q" id="qC15-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>KNN regression is fitted with \(K\) equal to the number of training observations.</p>
+<p>(E) 用了 2 與 4；(B) 用了 \(K=3\)（2、4、7）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、3、1、2、5</strong>：各點到 5 的距離；最近兩點的 Y 是 6、12。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>KNN regression is fitted with \(K\) equal to the number of training observations.</p>
 <p>Determine the fitted function.</p>
 <div class="opts">
 <p>(A) A constant equal to the mean of all training responses</p>
@@ -966,7 +1005,9 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 <p>(C) 15</p>
 <p>(D) 45</p>
 <p>(E) 10</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(K=3\) 的 KNN 迴歸，離 \(x_0\) 最近三筆的反應是 10、14、21。求預測值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平均 \(45/3=15\)。(A) 是中位數。</p></div></div></article><article class="exercise concept-q" id="qC15-3-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.3-9</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For KNN regression, determine how the bias and variance of the fitted function change as \(K\) increases.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(K=3\) 的 KNN 迴歸，離 \(x_0\) 最近三筆的反應是 10、14、21。求預測值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平均 \(45/3=15\)。(A) 是中位數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、14、21</strong>：三個鄰居的反應，KNN 迴歸取平均。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC15-3-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C15.3-9</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For KNN regression, determine how the bias and variance of the fitted function change as \(K\) increases.</p>
 <div class="opts">
 <p>(A) Bias decreases, variance increases</p>
 <p>(B) Both decrease</p>
@@ -975,7 +1016,9 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 <p>(E) Neither changes</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>KNN 迴歸中 \(K\) 增加時，配適函數的偏差與變異數如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(K\) 越大平均越多點：越平滑（變異數小），但會平均到較遠、真實值不同的點（偏差大）。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（7 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q15-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.4 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>\(Y\) is a classification variable with two classes, I and II. A model for \(Y\) has two explanatory variables, \(X_1\) and \(X_2\). The probability that \(Y\) is class I is \(X_1^2/(X_1^2+4X_2^2)\).</p>
 <p>Determine the Bayes decision boundary, and draw a graph with \(X_1\) and \(X_2\) as the axes, showing the regions in which class I and class II are predicted.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(Y\) 有 I、II 兩類，兩個解釋變數 \(X_1\)、\(X_2\)。\(Y\) 屬於 I 的機率是 \(X_1^2/(X_1^2+4X_2^2)\)。求 Bayes 決策邊界，並畫出預測 I 與 II 的區域。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(X_2=\pm0.5X_1\)；\(|X_2|&lt;0.5|X_1|\) 預測 I</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{X_1^2}{X_1^2+4X_2^2}=0.5\Rightarrow X_1^2=4X_2^2\Rightarrow X_2=\pm0.5X_1\)。</p>
-<p>兩條過原點的直線把平面分成四塊。\(|X_2|&lt;0.5|X_1|\)（靠近 \(X_1\) 軸的左右兩塊）時 I 的機率大於 0.5，預測 I；靠近 \(X_2\) 軸的上下兩塊預測 II。</p></div></div></article><article class="exercise" id="q15-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.5 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>There are 3 candidates running for mayor, Susan, Jack, and Mae. The probability that a voter will vote for a candidate is modeled as a function of the voter's income (in thousands). Income is always positive. Let \(x\) be the voter's income. The probability that a voter will vote for Susan is \(x/(100+x)\). The probability that a voter will vote for Jack is \((100x+3600)/(100+x)^2\). Otherwise the voter will vote for Mae.</p>
+<p>兩條過原點的直線把平面分成四塊。\(|X_2|&lt;0.5|X_1|\)（靠近 \(X_1\) 軸的左右兩塊）時 I 的機率大於 0.5，預測 I；靠近 \(X_2\) 軸的上下兩塊預測 II。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5</strong>：兩類時的邊界；\(X_1^2=4X_2^2\) 開根號得兩條直線。</li>
+</ul></div></div></article><article class="exercise" id="q15-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.5 題</b><small>・講義 p.266・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>There are 3 candidates running for mayor, Susan, Jack, and Mae. The probability that a voter will vote for a candidate is modeled as a function of the voter's income (in thousands). Income is always positive. Let \(x\) be the voter's income. The probability that a voter will vote for Susan is \(x/(100+x)\). The probability that a voter will vote for Jack is \((100x+3600)/(100+x)^2\). Otherwise the voter will vote for Mae.</p>
 <p>Assume \(x\) is positive.</p>
 <p>Determine the Bayes decision boundaries between the candidates a voter votes for.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>市長選舉三位候選人 Susan、Jack、Mae。選民收入（千）為 \(x&gt;0\)。投給 Susan 的機率 \(\frac{x}{100+x}\)，投給 Jack 的機率 \(\frac{100x+3600}{(100+x)^2}\)，其餘投給 Mae。求選民投票對象的 Bayes 決策邊界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(x&lt;28\) Mae；\(28&lt;x&lt;60\) Jack；\(x&gt;60\) Susan</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>Mae 的機率</strong>：\(1-\frac{x}{100+x}-\frac{100x+3600}{(100+x)^2}=\frac{(100+x)^2-x(100+x)-100x-3600}{(100+x)^2}=\frac{6400}{(100+x)^2}\)。</p>
 <p>三者通分後分子分別是 \(x(100+x)\)、\(100x+3600\)、\(6400\)。</p>
@@ -984,7 +1027,10 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 <li>Jack &gt; Mae：\(100x+3600&gt;6400\)，\(x&gt;28\)。</li>
 <li>Susan &gt; Mae：\(x^2+100x&gt;6400\)，\(x&gt;44.34\)。</li>
 </ul>
-<p>所以 \(x&lt;28\) 時 Mae 最大；\(28&lt;x&lt;60\) 時 Jack 最大（在 44.34 時 Susan 雖然超過 Mae，但仍不如 Jack）；\(x&gt;60\) 時 Susan 最大。</p></div></div></article><article class="exercise" id="q15-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.6 題</b><small>・講義 p.267・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Which of these statements are true regarding K-nearest neighbors?</p>
+<p>所以 \(x&lt;28\) 時 Mae 最大；\(28&lt;x&lt;60\) 時 Jack 最大（在 44.34 時 Susan 雖然超過 Mae，但仍不如 Jack）；\(x&gt;60\) 時 Susan 最大。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6400/(100＋x)²</strong>：1 減去另外兩人的機率；三者通分後只比分子。</li>
+<li><strong>60、28、44.34</strong>：兩兩比較的交界點。</li>
+</ul></div></div></article><article class="exercise" id="q15-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.6 題</b><small>・講義 p.267・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Which of these statements are true regarding K-nearest neighbors?</p>
 <div class="items">
 <p>I. As \(K\) increases, the method becomes more flexible.</p>
 <p>II. As \(K\) increases, the training error usually increases.</p>
@@ -994,7 +1040,9 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 <p>I. K 增加時方法變得更有彈性。</p>
 <p>II. K 增加時訓練誤差通常增加。</p>
 <p>III. K 增加時測試誤差通常減少。</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>只有 II</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 錯：K 越小越有彈性。II 對：\(K=1\) 時訓練誤差為 0，K 增加後通常上升。III 錯：測試誤差先降後升，不是一路下降。</p></div></div></article><article class="exercise" id="q15-9"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.9 題</b><small>・講義 p.267・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the observations of Exercise 15.8. Using KNN with \(K=7\), determine the classification error rate.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch15.html#q15-8">15.8</a> 的資料，用 \(K=7\) 的 KNN，求分類錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3/7</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(K=7\) 用到全部 7 點：四個 0、三個 1，永遠預測 0。三個 1 都猜錯，錯誤率 \(3/7\)。</p></div></div></article><article class="exercise" id="q15-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.11 題</b><small>・講義 p.269・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II Sample:11] You are given the following data to train a K-Nearest Neighbors classifier with \(K=5\):</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>只有 II</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>I 錯：K 越小越有彈性。II 對：\(K=1\) 時訓練誤差為 0，K 增加後通常上升。III 錯：測試誤差先降後升，不是一路下降。</p></div></div></article><article class="exercise" id="q15-9"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.9 題</b><small>・講義 p.267・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the observations of Exercise 15.8. Using KNN with \(K=7\), determine the classification error rate.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch15.html#q15-8">15.8</a> 的資料，用 \(K=7\) 的 KNN，求分類錯誤率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3/7</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(K=7\) 用到全部 7 點：四個 0、三個 1，永遠預測 0。三個 1 都猜錯，錯誤率 \(3/7\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、3</strong>：7 筆裡 0 有 4 個、1 有 3 個；K＝7 用全部資料，永遠預測 0。</li>
+</ul></div></div></article><article class="exercise" id="q15-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.11 題</b><small>・講義 p.269・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II Sample:11] You are given the following data to train a K-Nearest Neighbors classifier with \(K=5\):</p>
 <table>
 <thead>
 <tr>
@@ -1107,7 +1155,9 @@ KNN 是<strong>非參數</strong>方法：不假設 \(f\) 的函數形式。一�
 <p>(E) 至少 0.9</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>最近五點的距離 0.0、1.4、2.0、2.8、2.8，對應 Yes、No、No、Yes、Yes。Yes 占 \(3/5=0.6\)。</p>
-<p>（距離 0 的那筆就是同一點本身，仍要算進去。）</p></div></div></article><article class="exercise" id="q15-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.13 題</b><small>・講義 p.270・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:37] You are given a data set consisting of 150 data points. There are three possible classifications for each data point, with 50 data points falling into each classification.</p>
+<p>（距離 0 的那筆就是同一點本身，仍要算進去。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.0、1.4、2.0、2.8、2.8</strong>：最近五點的距離；Yes 有 3 個。</li>
+</ul></div></div></article><article class="exercise" id="q15-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 15.13 題</b><small>・講義 p.270・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F18:37] You are given a data set consisting of 150 data points. There are three possible classifications for each data point, with 50 data points falling into each classification.</p>
 <p>Based on this data, you train a K-Nearest Neighbors model using 95 of the data points. You evaluate \(k\) ranging from 1 to 95. For each \(k\), you calculate the test error rate on the remaining 55 data points. (The graph of test error rate against \(k\) stays near 0.2 up to about \(k=70\), then rises sharply to about 0.6–0.7 as \(k\) approaches 95.)</p>
 <p>Determine the cause of the rapid increase in error rate between \(k\) equals 70 and \(k\) equals 95.</p>
 <div class="opts">

@@ -234,7 +234,9 @@
 <p>(A) \(-35\)　(B) \(-5\)　(C) 5　(D) 35　(E) 46</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 46</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平方和不可能是負的，(A)、(B) 不用算就可以刪掉。逐筆算殘差 \(y_i-\hat f(x_i)\)：\(-2,\ 2,\ -3,\ 5,\ -2\)。
-\[\mathrm{SSE}=(-2)^2+2^2+(-3)^2+5^2+(-2)^2=4+4+9+25+4=46 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(B) 的 \(-5\) 是殘差直接相加，(D) 的 35 是殘差加總後的另一種錯誤組合。這組配適值的殘差總和不是 0，代表它不是含截距的最小平方配適（樣題只是要你練習定義）。</p></div></div></article><article class="exercise" id="q3-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.3 題</b><small>・講義 p.40・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[3-F85:10] You fit the regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) to 10 observations. You have determined:
+\[\mathrm{SSE}=(-2)^2+2^2+(-3)^2+5^2+(-2)^2=4+4+9+25+4=46 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、5、6、8、4</strong>：實際值 \(y_i\)；<strong>4、3、9、3、6</strong>：配適值，相減得殘差。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(B) 的 \(-5\) 是殘差直接相加，(D) 的 35 是殘差加總後的另一種錯誤組合。這組配適值的殘差總和不是 0，代表它不是含截距的最小平方配適（樣題只是要你練習定義）。</p></div></div></article><article class="exercise" id="q3-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.3 題</b><small>・講義 p.40・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[3-F85:10] You fit the regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) to 10 observations. You have determined:
 \[R^2=0.6\qquad\sum y_i=30\qquad\sum y_i^2=690\]
 Calculate \(s^2\).</p>
 <div class="opts">
@@ -248,7 +250,10 @@ Calculate \(s^2\).</p>
 <p>(A) 27　(B) 30　(C) 36　(D) 45　(E) 50</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 30</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一步：</strong> Total SS \(=\sum y_i^2-\dfrac{(\sum y_i)^2}{n}=690-\dfrac{900}{10}=600\)。
 <strong>第二步：</strong> Error SS \(=(1-R^2)\,\text{Total SS}=0.4\times600=240\)。
-<strong>第三步：</strong> 簡單迴歸的誤差自由度 \(n-2=8\)，\(s^2=240/8=30\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>除以 \(n=10\) 得 24、除以 \(n-1=9\) 得 26.7，都不在選項或是錯的。簡單迴歸估了兩個參數，要除以 \(n-2\)。</p></div></div></article><article class="exercise" id="q3-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.15 題</b><small>・講義 p.43・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model for claim sizes, the model output is</p>
+<strong>第三步：</strong> 簡單迴歸的誤差自由度 \(n-2=8\)，\(s^2=240/8=30\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>690、30、10</strong>：\(\sum y^2\)、\(\sum y\)、n；\(900/10\) 是 \(n\bar y^2\)。</li>
+<li><strong>0.4</strong>：\(1-R^2\)；<strong>8</strong>：簡單迴歸自由度 \(10-2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>除以 \(n=10\) 得 24、除以 \(n-1=9\) 得 26.7，都不在選項或是錯的。簡單迴歸估了兩個參數，要除以 \(n-2\)。</p></div></div></article><article class="exercise" id="q3-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.15 題</b><small>・講義 p.43・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model for claim sizes, the model output is</p>
 <table>
 <thead>
 <tr>
@@ -294,7 +299,11 @@ Calculate \(s^2\).</p>
 <p><strong>第二步：轉回原尺度。</strong> \(\lambda=1/2\) 的 Box–Cox：\(Y^*=\dfrac{Y^{1/2}-1}{1/2}=2(\sqrt Y-1)\)，所以 \(\sqrt Y=\dfrac{Y^*}{2}+1\)，
 \[Y=\Big(\frac{Y^*}{2}+1\Big)^2=\frac{(Y^*)^2}{4}+Y^*+1 .\]</p>
 <p><strong>第三步：取期望值。</strong> \(E[(Y^*)^2]=\mathrm{Var}(Y^*)+[E(Y^*)]^2=4+361=365\)，
-\[E(Y)=\frac{365}{4}+19+1=91.25+20=111.25 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>直接代平均 \((19/2+1)^2=110.25\) 少了 1，因為 \(E[(Y^*)^2]\ne[E(Y^*)]^2\)。轉換是非線性的，平均不能直接代進去（和 <a href="ch02.html#s3">2.3 節</a>對數轉換的 \(e^{\sigma^2/2}\) 同一個道理）。這也是殘差標準誤在題目裡的用途。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a linear regression with \(k\) explanatory variables, an intercept, and \(n\) observations, determine which of the following statements is/are true.</p>
+\[E(Y)=\frac{365}{4}+19+1=91.25+20=111.25 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>22、0、−3</strong>：截距、25–64 歲（基準）、年收 100,000 以上的係數，相加是轉換後尺度的平均 19。</li>
+<li><strong>2</strong>：殘差標準誤，平方 4 是轉換後尺度的變異數。</li>
+<li><strong>λ＝1/2</strong>：\(Y^*=2(\sqrt Y-1)\)，反解得 \(Y=(Y^*/2+1)^2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>直接代平均 \((19/2+1)^2=110.25\) 少了 1，因為 \(E[(Y^*)^2]\ne[E(Y^*)]^2\)。轉換是非線性的，平均不能直接代進去（和 <a href="ch02.html#s3">2.3 節</a>對數轉換的 \(e^{\sigma^2/2}\) 同一個道理）。這也是殘差標準誤在題目裡的用途。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a linear regression with \(k\) explanatory variables, an intercept, and \(n\) observations, determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Total SS \(=\) Regression SS \(+\) Error SS.</p>
 <p>II. The degrees of freedom satisfy \(n-1=k+(n-k-1)\).</p>
@@ -392,7 +401,10 @@ Calculate \(s^2\).</p>
 <p>(C) 900</p>
 <p>(D) 870</p>
 <p>(E) 630</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>30 筆觀察、3 個解釋變數加截距，Regression SS \(=600\)、MSE \(=10\)。求 Total SS。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=10(30-3-1)=260\)，Total SS \(=600+260=860\)。(D) 用了自由度 27；(C) 用了 30。</p></div></div></article></div></section><section class="unit" id="s2"><h2>3.2 決定係數 \(R^2\)</h2><h3>一、定義</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>30 筆觀察、3 個解釋變數加截距，Regression SS \(=600\)、MSE \(=10\)。求 Total SS。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=10(30-3-1)=260\)，Total SS \(=600+260=860\)。(D) 用了自由度 27；(C) 用了 30。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10</strong>：MSE 就是 \(s^2=\text{Error SS}/(n-k-1)\)；<strong>30−3−1</strong>：自由度 26，乘回去得 Error SS。</li>
+<li><strong>600</strong>：Regression SS，加上 Error SS 是 Total SS。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>3.2 決定係數 \(R^2\)</h2><h3>一、定義</h3>
 <p><strong>決定係數</strong>（coefficient of determination）是總離差中被迴歸解釋的比例：</p>
 <p>\[R^2=\frac{\mathrm{Regression\ SS}}{\mathrm{Total\ SS}}=1-\frac{\mathrm{Error\ SS}}{\mathrm{Total\ SS}} .\]</p>
 <p>因為三個平方和都非負且 Total SS \(=\) Regression SS \(+\) Error SS，\(0\le R^2\le1\)。\(R^2=0\) 表示迴歸比「猜平均」一點都沒有改善；\(R^2=1\) 表示所有點都在迴歸線上。</p>
@@ -460,7 +472,9 @@ Total SS \(=\sum y_i^2-n\bar y^2=1056-18(16)=768\)。
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(R^2=0.7145\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>均方＝平方和／自由度，反過來乘回去：
 - Regression SS \(=1058.32\times4=4233.28\)
 - Error SS \(=84.58\times20=1691.6\)</p>
-<p>\[R^2=\frac{4233.28}{4233.28+1691.6}=\frac{4233.28}{5924.88}=0.7145 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不能直接拿兩個均方相比：\(1058.32/(1058.32+84.58)\) 沒有意義，必須先乘回自由度。</p></div></div></article><article class="exercise" id="q3-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.12 題</b><small>・講義 p.42・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-96:3] You fit a simple regression model to five pairs of observations. The residuals for the first four observations are 0.4, \(-0.3\), 0.0, \(-0.7\), and the estimated variance of the dependent variable \(y\) is 1.5.</p>
+<p>\[R^2=\frac{4233.28}{4233.28+1691.6}=\frac{4233.28}{5924.88}=0.7145 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1058.32×4、84.58×20</strong>：均方乘自由度還原成平方和。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不能直接拿兩個均方相比：\(1058.32/(1058.32+84.58)\) 沒有意義，必須先乘回自由度。</p></div></div></article><article class="exercise" id="q3-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.12 題</b><small>・講義 p.42・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-96:3] You fit a simple regression model to five pairs of observations. The residuals for the first four observations are 0.4, \(-0.3\), 0.0, \(-0.7\), and the estimated variance of the dependent variable \(y\) is 1.5.</p>
 <p>Calculate \(R^2\).</p>
 <div class="opts">
 <p>(A) 0.82</p>
@@ -474,7 +488,10 @@ Total SS \(=\sum y_i^2-n\bar y^2=1056-18(16)=768\)。
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)，\(R^2=0.817\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一步：補第五個殘差。</strong> 含截距的最小平方迴歸，殘差總和為 0：\(0.4-0.3+0-0.7+e_5=0\)，\(e_5=0.6\)。
 <strong>第二步：</strong> Error SS \(=0.16+0.09+0+0.49+0.36=1.10\)。
 <strong>第三步：</strong> 「\(y\) 的樣本變異數」是 Total SS\(/(n-1)\)，所以 Total SS \(=4\times1.5=6\)。
-<strong>第四步：</strong> \(R^2=1-1.10/6=0.817\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「\(y\) 的變異數」不是 \(s^2\)（那是給定 \(x\) 時的誤差變異數）。混淆兩者就會把 1.5 當成 Error SS\(/(n-2)\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.2-1</b><small>仿 SOA 樣題・跨章：第 7 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about \(R^2\) is/are true.</p>
+<strong>第四步：</strong> \(R^2=1-1.10/6=0.817\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4、−0.3、0、−0.7</strong>：前四個殘差；殘差和為 0，所以第五個是 0.6。</li>
+<li><strong>1.5、4</strong>：y 的樣本變異數與 \(n-1\)，相乘得 Total SS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「\(y\) 的變異數」不是 \(s^2\)（那是給定 \(x\) 時的誤差變異數）。混淆兩者就會把 1.5 當成 Error SS\(/(n-2)\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.2-1</b><small>仿 SOA 樣題・跨章：第 7 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about \(R^2\) is/are true.</p>
 <div class="items">
 <p>I. \(R^2\) never decreases when an explanatory variable is added to the model.</p>
 <p>II. A high \(R^2\) implies that the model is correctly specified.</p>
@@ -575,7 +592,10 @@ Total SS \(=\sum y_i^2-n\bar y^2=1056-18(16)=768\)。
 <p>(C) 0.78</p>
 <p>(D) 0.76</p>
 <p>(E) 0.22</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>25 筆觀察、2 個解釋變數加截距，\(s^2=4\)、Total SS \(=400\)。求 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=4(25-3)=88\)，\(R^2=1-88/400=0.78\)。(A) 用了 \(n=25\)；(E) 是 \(1-R^2\)。</p></div></div></article></div></section><section class="unit" id="s3"><h2>3.3 係數的標準誤、\(t\) 檢定與信賴區間</h2><h3>一、\(\mathbf b\) 的抽樣分配</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>25 筆觀察、2 個解釋變數加截距，\(s^2=4\)、Total SS \(=400\)。求 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=4(25-3)=88\)，\(R^2=1-88/400=0.78\)。(A) 用了 \(n=25\)；(E) 是 \(1-R^2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：\(s^2\)；<strong>25−3</strong>：自由度，2 個解釋變數加截距共 3 個參數。</li>
+<li><strong>400</strong>：Total SS。</li>
+</ul></div></div></article></div></section><section class="unit" id="s3"><h2>3.3 係數的標準誤、\(t\) 檢定與信賴區間</h2><h3>一、\(\mathbf b\) 的抽樣分配</h3>
 <p>估計值 \(\mathbf b\) 是由觀察值算出來的，觀察值帶有隨機的誤差，所以換一組資料 \(\mathbf b\) 就會不同：\(\mathbf b\) 是一個隨機向量，有自己的平均與變異數，叫做它的<strong>抽樣分配</strong>（sampling distribution）。</p>
 <div class="box derive">
 <div class="box-t">推導：\(\mathbf b\) 不偏，共變異矩陣為 \(\sigma^2(X&#x27;X)^{-1}\)</div>
@@ -697,7 +717,10 @@ Total SS \(=\sum y_i^2-n\bar y^2=1056-18(16)=768\)。
 <p>(A) 9.0　(B) 9.1　(C) 9.2　(D) 9.3　(E) 9.4</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 9.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一步：</strong> \(s^2=4296/9=477.33\)。
 <strong>第二步：</strong> \(s_{b_1}=\sqrt{s^2/S_{xx}}=\sqrt{477.33/120}=1.9944\)。
-<strong>第三步：</strong> 自由度 9，\(t_{0.025,9}=2.262\)。長度 \(=2\times2.262\times1.9944=9.02\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>長度是 \(2t\,s_{b_1}\)，不是 \(t\,s_{b_1}\)。</p></div></div></article><article class="exercise" id="q3-21"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.21 題</b><small>・講義 p.45・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a regression model \(\mathbf y=X\boldsymbol\beta+\boldsymbol\varepsilon\) you are given</p>
+<strong>第三步：</strong> 自由度 9，\(t_{0.025,9}=2.262\)。長度 \(=2\times2.262\times1.9944=9.02\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4,296、9</strong>：Error SS 與誤差自由度；<strong>120</strong>：\(S_{xx}\)。</li>
+<li><strong>2.262</strong>：\(t_9\) 的 97.5% 分位數；<strong>2×</strong>：區間長度是兩倍的半寬。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>長度是 \(2t\,s_{b_1}\)，不是 \(t\,s_{b_1}\)。</p></div></div></article><article class="exercise" id="q3-21"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.21 題</b><small>・講義 p.45・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a regression model \(\mathbf y=X\boldsymbol\beta+\boldsymbol\varepsilon\) you are given</p>
 <div class="items">
 <p>(i) \(\sigma^2=4\)</p>
 <p>(ii) \[(X&#x27;X)^{-1}=\begin{pmatrix}0.2&amp;0.1&amp;0.5\\0.1&amp;0.7&amp;0.4\\0.5&amp;0.4&amp;0.2\end{pmatrix}.\]</p>
@@ -708,7 +731,9 @@ Total SS \(=\sum y_i^2-n\bar y^2=1056-18(16)=768\)。
 - \(\mathrm{Var}(b_1)=4\times0.7=2.8\)
 - \(\mathrm{Var}(b_2)=4\times0.2=0.8\)
 - \(\mathrm{Cov}(b_1,b_2)=4\times0.4=1.6\)</p>
-<p>\[\mathrm{Var}(b_1-b_2)=2.8+0.8-2(1.6)=0.4 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這題給的是真正的 \(\sigma^2\)，直接用。若把左上角的 0.2 當成 \(b_1\) 的元素，就會把截距算進來。</p></div></div></article><article class="exercise" id="q3-29"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.29 題</b><small>・講義 p.48・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-S14:20] The model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) was fit using 6 observations. The estimated parameters are as follows:
+<p>\[\mathrm{Var}(b_1-b_2)=2.8+0.8-2(1.6)=0.4 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：\(\sigma^2\)；<strong>0.7、0.2、0.4</strong>：\((X&#x27;X)^{-1}\) 的 (2,2)、(3,3)、(2,3) 元素，因為第一列是 \(b_0\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這題給的是真正的 \(\sigma^2\)，直接用。若把左上角的 0.2 當成 \(b_1\) 的元素，就會把截距算進來。</p></div></div></article><article class="exercise" id="q3-29"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.29 題</b><small>・講義 p.48・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-S14:20] The model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) was fit using 6 observations. The estimated parameters are as follows:
 \[b_0=2.31\qquad b_1=1.15\qquad\mathrm{se}(b_0)=0.057\qquad\mathrm{se}(b_1)=0.043\]
 The following hypothesis test is performed: \(H_0:\beta_1=1\), \(H_1:\beta_1\ne1\).</p>
 <p>Determine the minimum significance level at which the null hypothesis would be rejected.</p>
@@ -721,7 +746,10 @@ The following hypothesis test is performed: \(H_0:\beta_1=1\), \(H_1:\beta_1\ne1
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（ST-S14:20）以 6 筆觀察配適 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\)：\(b_0=2.31\)、\(b_1=1.15\)、\(\mathrm{se}(b_0)=0.057\)、\(\mathrm{se}(b_1)=0.043\)。檢定 \(H_0:\beta_1=1\) 對 \(H_1:\beta_1\ne1\)，求會拒絕 \(H_0\) 的最小顯著水準。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>「會拒絕的最小顯著水準」就是 \(p\) 值。
 \(t=\dfrac{1.15-1}{0.043}=3.488\)，自由度 \(6-2=4\)。
-\(t_{0.975,4}=2.776&lt;3.488&lt;t_{0.99,4}=3.747\)，所以雙尾 \(p\) 值介於 0.02 與 0.05（精確 0.025）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>虛無假設的值是 1，不是 0；用 \(1.15/0.043=26.7\) 就會選 (A)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.3-1</b><small>仿 SOA 樣題・跨章：第 9 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For the simple linear regression \(y=\beta_0+\beta_1x+\varepsilon\), determine which of the following statements is/are true.</p>
+\(t_{0.975,4}=2.776&lt;3.488&lt;t_{0.99,4}=3.747\)，所以雙尾 \(p\) 值介於 0.02 與 0.05（精確 0.025）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.15、1</strong>：\(b_1\) 與虛無假設的值；<strong>0.043</strong>：\(\text{se}(b_1)\)；<strong>4</strong>：\(6-2\)。</li>
+<li><strong>2.776、3.747</strong>：\(t_4\) 的 97.5% 與 99% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>虛無假設的值是 1，不是 0；用 \(1.15/0.043=26.7\) 就會選 (A)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.3-1</b><small>仿 SOA 樣題・跨章：第 9 章・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For the simple linear regression \(y=\beta_0+\beta_1x+\varepsilon\), determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Spreading the \(x\) values more widely reduces the standard error of \(b_1\).</p>
 <p>II. Doubling the sample size while keeping the same pattern of \(x\) values reduces the standard error of \(b_1\) by a factor of about \(\sqrt2\).</p>
@@ -821,7 +849,9 @@ The following hypothesis test is performed: \(H_0:\beta_1=1\), \(H_1:\beta_1\ne1
 <p>(C) 1.8</p>
 <p>(D) 2.0</p>
 <p>(E) 0.8</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(s^2=2\)，\((X&#x27;X)^{-1}\) 中 \(c_{11}=0.5\)、\(c_{22}=0.3\)、\(c_{12}=-0.1\)。求 \(b_1-b_2\) 的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2(c_{11}+c_{22}-2c_{12})=2(0.5+0.3+0.2)=2.0\)。(A) 是 \(b_1+b_2\)；(B) 交叉項沒乘 2 且符號錯。</p></div></div></article><article class="exercise concept-q" id="qC3-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression has residual standard error \(s=4\) and \(\sum(x_i-\bar x)^2=64\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(s^2=2\)，\((X&#x27;X)^{-1}\) 中 \(c_{11}=0.5\)、\(c_{22}=0.3\)、\(c_{12}=-0.1\)。求 \(b_1-b_2\) 的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2(c_{11}+c_{22}-2c_{12})=2(0.5+0.3+0.2)=2.0\)。(A) 是 \(b_1+b_2\)；(B) 交叉項沒乘 2 且符號錯。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2</strong>：\(s^2\)；<strong>0.5、0.3、−0.1</strong>：\(c_{11}\)、\(c_{22}\)、\(c_{12}\)；交叉項 \(-2c_{12}=+0.2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC3-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression has residual standard error \(s=4\) and \(\sum(x_i-\bar x)^2=64\).</p>
 <p>Calculate the standard error of the estimated slope.</p>
 <div class="opts">
 <p>(A) 0.0625</p>
@@ -829,7 +859,9 @@ The following hypothesis test is performed: \(H_0:\beta_1=1\), \(H_1:\beta_1\ne1
 <p>(C) 0.25</p>
 <p>(D) 2</p>
 <p>(E) 1</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單迴歸 \(s=4\)、\(S_{xx}=64\)，求斜率的標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_1}=s/\sqrt{S_{xx}}=4/8=0.5\)。(C) 是 \(s^2/S_{xx}\)，那是變異數。</p></div></div></article></div></section><section class="unit" id="s4"><h2>3.4 新增變數圖與偏相關係數</h2><h3>一、為什麼需要新增變數圖</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單迴歸 \(s=4\)、\(S_{xx}=64\)，求斜率的標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_1}=s/\sqrt{S_{xx}}=4/8=0.5\)。(C) 是 \(s^2/S_{xx}\)，那是變異數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：殘差標準誤 s；<strong>64</strong>：\(S_{xx}\)，開根號 8。</li>
+</ul></div></div></article></div></section><section class="unit" id="s4"><h2>3.4 新增變數圖與偏相關係數</h2><h3>一、為什麼需要新增變數圖</h3>
 <p>散布圖可以看 \(y\) 和某一個解釋變數的關係，但在多元迴歸裡，這個關係可能被其他變數扭曲。冰箱的例子：其他條件相同時，越省電（能源成本越低）的冰箱應該越貴，迴歸也確實顯示能源成本的係數是負的；但價格對能源成本的散布圖卻是正斜率。原因是大容量、多功能的冰箱比較耗電，也比較貴，「容量」同時推高了兩者。要看能源成本真正的效果，必須先把其他變數的影響拿掉。</p>
 <p><strong>新增變數圖</strong>（added variable plot，又稱偏迴歸圖 partial regression plot）的做法：</p>
 <ol>
@@ -876,10 +908,14 @@ The following hypothesis test is performed: \(H_0:\beta_1=1\), \(H_1:\beta_1\ne1
 <li>偏相關 \(r=t(b_j)/\sqrt{t(b_j)^2+n-k-1}\)。</li>
 </ul>
 </div><div class="sec-ex"><div class="sec-ex-t">這一節的精選習題</div><article class="exercise" id="q3-39"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.39 題</b><small>・講義 p.51・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 3.38) Calculate the partial correlation coefficient of the price of gasoline.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>接續上題，求汽油價格的偏相關係數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(-0.885\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t(b_2)=-2.682\)，\(n-(k+1)=5-3=2\)：
-\[r(y,x_2\mid x_1)=\frac{-2.682}{\sqrt{2.682^2+2}}=\frac{-2.682}{\sqrt{9.194}}=\frac{-2.682}{3.032}=-0.885 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>偏相關係數和 \(t\) 比同號，這裡是負的。自由度很小時，即使 \(t\) 不顯著，偏相關也可能很大。</p></div></div></article><article class="exercise" id="q3-42"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.42 題</b><small>・講義 p.52・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>A regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\) is fitted to 48 observations. The partial correlation coefficient of \(b_1\) is 0.6540.</p>
+\[r(y,x_2\mid x_1)=\frac{-2.682}{\sqrt{2.682^2+2}}=\frac{-2.682}{\sqrt{9.194}}=\frac{-2.682}{3.032}=-0.885 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−2.682</strong>：上一題的 t；<strong>2</strong>：殘差自由度 \(5-3\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>偏相關係數和 \(t\) 比同號，這裡是負的。自由度很小時，即使 \(t\) 不顯著，偏相關也可能很大。</p></div></div></article><article class="exercise" id="q3-42"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 3.42 題</b><small>・講義 p.52・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>A regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\) is fitted to 48 observations. The partial correlation coefficient of \(b_1\) is 0.6540.</p>
 <p>Calculate the \(t\) ratio for \(b_1\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 48 筆觀察配適 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\)，\(b_1\) 的偏相關係數為 0.6540。求 \(b_1\) 的 \(t\) 比。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(t=5.735\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>把偏相關公式反解。令 \(d=n-(k+1)=48-4=44\)。
 \[r=\frac{t}{\sqrt{t^2+d}}\ \Rightarrow\ r^2(t^2+d)=t^2\ \Rightarrow\ t^2=\frac{r^2d}{1-r^2}\ \Rightarrow\ t=r\sqrt{\frac{d}{1-r^2}} .\]
-\[t=0.654\sqrt{\frac{44}{1-0.654^2}}=0.654\sqrt{\frac{44}{0.57228}}=0.654\times8.768=5.735 .\]</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-4-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.4-1</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For the added variable plot of \(x_j\) (residuals of \(y\) regressed on the other explanatory variables against residuals of \(x_j\) regressed on the other explanatory variables), determine which of the following statements is/are true.</p>
+\[t=0.654\sqrt{\frac{44}{1-0.654^2}}=0.654\sqrt{\frac{44}{0.57228}}=0.654\times8.768=5.735 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6540</strong>：偏相關；<strong>44</strong>：\(48-4\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC3-4-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C3.4-1</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For the added variable plot of \(x_j\) (residuals of \(y\) regressed on the other explanatory variables against residuals of \(x_j\) regressed on the other explanatory variables), determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. The least squares slope in the plot equals \(b_j\) from the full regression.</p>
 <p>II. The correlation of the two sets of residuals is the partial correlation coefficient of \(x_j\).</p>
@@ -975,10 +1011,14 @@ The following hypothesis test is performed: \(H_0:\beta_1=1\), \(H_1:\beta_1\ne1
 <p>(C) 0.5</p>
 <p>(D) 0.2</p>
 <p>(E) 0.447</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆觀察、3 個解釋變數加截距，\(b_2\) 的 \(t\) 比是 2。求控制其他變數後 \(y\) 與 \(x_2\) 的偏相關。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{2}{\sqrt{4+16}}=0.447\)，自由度 \(20-4=16\)。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（32 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q3-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.2 題</b><small>・講義 p.40・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are fitting the linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) to 20 observations. You are given:
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆觀察、3 個解釋變數加截距，\(b_2\) 的 \(t\) 比是 2。求控制其他變數後 \(y\) 與 \(x_2\) 的偏相關。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{2}{\sqrt{4+16}}=0.447\)，自由度 \(20-4=16\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2</strong>：\(b_2\) 的 t 比，平方 4；<strong>16</strong>：\(20-4\)，3 個解釋變數加截距。</li>
+</ul></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（32 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q3-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.2 題</b><small>・講義 p.40・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are fitting the linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) to 20 observations. You are given:
 \[\sum(y_i-\hat y_i)^2=12\qquad\bar y=10\qquad\sum(\hat y_i-\bar y)^2=108\]
 Determine \(R^2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\)，20 筆觀察。已知 \(\sum(y_i-\hat y_i)^2=12\)、\(\bar y=10\)、\(\sum(\hat y_i-\bar y)^2=108\)。求 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(R^2=0.9\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sum(y_i-\hat y_i)^2\) 是 Error SS \(=12\)，\(\sum(\hat y_i-\bar y)^2\) 是 Regression SS \(=108\)。
-Total SS \(=108+12=120\)，\(R^2=108/120=0.9\)。\(\bar y=10\) 用不到。</p></div></div></article><article class="exercise" id="q3-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.5 題</b><small>・講義 p.41・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-F89:8] You are given:</p>
+Total SS \(=108+12=120\)，\(R^2=108/120=0.9\)。\(\bar y=10\) 用不到。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12</strong>：\(\sum(y-\hat y)^2\) 是 Error SS；<strong>108</strong>：\(\sum(\hat y-\bar y)^2\) 是 Regression SS；兩者相加是 Total SS。</li>
+</ul></div></div></article><article class="exercise" id="q3-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.5 題</b><small>・講義 p.41・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-F89:8] You are given:</p>
 <table>
 <thead>
 <tr>
@@ -1015,7 +1055,9 @@ Total SS \(=108+12=120\)，\(R^2=108/120=0.9\)。\(\bar y=10\) 用不到。</p><
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)，\(R^2=0.488\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>這是第 2.14 題的同一組資料。簡單迴歸 \(R^2=S_{xy}^2/(S_{xx}S_{yy})\)。</p>
 <p>已知 \(S_{xx}=0.20\)、\(S_{xy}=0.18\)。再算 \(S_{yy}\)：\(\bar y=1.06\)，離差 \(-0.26,0.14,-0.16,-0.16,0.44\)，
 \(S_{yy}=0.0676+0.0196+0.0256+0.0256+0.1936=0.332\)。
-\[R^2=\frac{0.18^2}{0.20\times0.332}=\frac{0.0324}{0.0664}=0.488 .\]</p></div></div></article><article class="exercise" id="q3-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.6 題</b><small>・講義 p.41・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-S89:7] You are interested in the relationship between the price movements of XYZ Corporation and the "market" during the fourth quarter of 1987. You have used the least squares criterion to fit the following line to 14 weekly closing values of XYZ stock (\(y_t\)) and the Dow Jones Industrial Average (\(x_t\)) during the period of interest:
+\[R^2=\frac{0.18^2}{0.20\times0.332}=\frac{0.0324}{0.0664}=0.488 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.20、0.18</strong>：第 2.14 題算過的 \(S_{xx}\)、\(S_{xy}\)；<strong>0.332</strong>：\(S_{yy}\)，用同一組資料的 y 離差。</li>
+</ul></div></div></article><article class="exercise" id="q3-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.6 題</b><small>・講義 p.41・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-S89:7] You are interested in the relationship between the price movements of XYZ Corporation and the "market" during the fourth quarter of 1987. You have used the least squares criterion to fit the following line to 14 weekly closing values of XYZ stock (\(y_t\)) and the Dow Jones Industrial Average (\(x_t\)) during the period of interest:
 \[\hat y_t=-116.607+0.19524x_t\]
 You are given:
 \[\sum_{t=1}^{14}(\hat y_t-\bar y)^2=677.1142\qquad\sum_{t=1}^{14}(y_t-\bar y)^2=949.388\]
@@ -1029,7 +1071,9 @@ Determine the percentage of variation in the value of XYZ stock that was "explai
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（舊考題 120-S89:7）以最小平方法將 XYZ 公司 14 週的收盤價 \(y_t\) 對道瓊指數 \(x_t\) 配適：\(\hat y_t=-116.607+0.19524x_t\)。已知 \(\sum(\hat y_t-\bar y)^2=677.1142\)、\(\sum(y_t-\bar y)^2=949.388\)。XYZ 股價的變動有百分之多少被道瓊的變動「解釋」？</p>
 <div class="opts">
 <p>(A) 50　(B) 60　(C) 70　(D) 80　(E) 90</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 約 71%</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(R^2=\dfrac{\text{Regression SS}}{\text{Total SS}}=\dfrac{677.1142}{949.388}=0.713\)。迴歸方程式的係數用不到。</p></div></div></article><article class="exercise" id="q3-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.7 題</b><small>・講義 p.41・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #18] For a simple linear regression model the sum of squares of the residuals is \(\sum_{i=1}^{25}e_i^2=230\) and the \(R^2\) statistic is 0.64.</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 約 71%</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(R^2=\dfrac{\text{Regression SS}}{\text{Total SS}}=\dfrac{677.1142}{949.388}=0.713\)。迴歸方程式的係數用不到。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>677.1142</strong>：\(\sum(\hat y-\bar y)^2\) 是 Regression SS；<strong>949.388</strong>：\(\sum(y-\bar y)^2\) 是 Total SS。</li>
+</ul></div></div></article><article class="exercise" id="q3-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.7 題</b><small>・講義 p.41・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #18] For a simple linear regression model the sum of squares of the residuals is \(\sum_{i=1}^{25}e_i^2=230\) and the \(R^2\) statistic is 0.64.</p>
 <p>Calculate the total sum of squares (TSS) for this model.</p>
 <div class="opts">
 <p>(A) 605.94</p>
@@ -1040,7 +1084,9 @@ Determine the percentage of variation in the value of XYZ stock that was "explai
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（SRM 樣題 #18）簡單線性迴歸的殘差平方和 \(\sum e_i^2=230\)，\(R^2=0.64\)。求總平方和（TSS）。</p>
 <div class="opts">
 <p>(A) 605.94　(B) 638.89　(C) 690.77　(D) 701.59　(E) 750.87</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 638.89</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(R^2=1-\dfrac{\mathrm{RSS}}{\mathrm{TSS}}\)，所以 \(\mathrm{TSS}=\dfrac{\mathrm{RSS}}{1-R^2}=\dfrac{230}{0.36}=638.89\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這裡的 RSS 是「殘差平方和」。用 \(230/0.64\) 得 359.4，是把 RSS 誤當成迴歸平方和。</p></div></div></article><article class="exercise" id="q3-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.8 題</b><small>・講義 p.41・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-S90:14] Which of the following statements are true for a two-variable linear regression?</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 638.89</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(R^2=1-\dfrac{\mathrm{RSS}}{\mathrm{TSS}}\)，所以 \(\mathrm{TSS}=\dfrac{\mathrm{RSS}}{1-R^2}=\dfrac{230}{0.36}=638.89\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>230</strong>：RSS；<strong>0.36</strong>：\(1-0.64\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這裡的 RSS 是「殘差平方和」。用 \(230/0.64\) 得 359.4，是把 RSS 誤當成迴歸平方和。</p></div></div></article><article class="exercise" id="q3-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.8 題</b><small>・講義 p.41・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-S90:14] Which of the following statements are true for a two-variable linear regression?</p>
 <div class="items">
 <p>I. \(R^2\) is the fraction of the variation in \(Y\) about \(\bar Y\) that is explained by the linear relationship of \(Y\) with \(X\).</p>
 <p>II. \(R^2\) is the ratio of the regression sum of squares to the total sum of squares.</p>
@@ -1075,7 +1121,9 @@ Determine \(R^2\).</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（舊考題 120-S91:6）銀行研究所得 \(x\) 與儲蓄 \(y\) 的關係。隨機抽 6 位存款人：\(\bar x=27.5\)、\(\bar y=3.0\)、\(s_x^2=87.5\)、\(s_y^2=3.5\)、\(s_{xy}=17.0\)。求 \(R^2\)。</p>
 <div class="opts">
 <p>(A) 0.1　(B) 0.2　(C) 0.3　(D) 0.7　(E) 0.9</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)，\(R^2=0.944\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>簡單迴歸 \(R^2=r^2=\dfrac{s_{xy}^2}{s_x^2s_y^2}=\dfrac{17^2}{87.5\times3.5}=\dfrac{289}{306.25}=0.944\)。樣本變異數與共變異數的分母 \(n-1\) 會互相消掉，所以可以直接用。</p></div></div></article><article class="exercise" id="q3-10"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.10 題</b><small>・講義 p.42・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a simple linear regression of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\), you are given</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)，\(R^2=0.944\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>簡單迴歸 \(R^2=r^2=\dfrac{s_{xy}^2}{s_x^2s_y^2}=\dfrac{17^2}{87.5\times3.5}=\dfrac{289}{306.25}=0.944\)。樣本變異數與共變異數的分母 \(n-1\) 會互相消掉，所以可以直接用。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>17、87.5、3.5</strong>：樣本共變異數與 x、y 的樣本變異數；三者的分母 \(n-1\) 相消。</li>
+</ul></div></div></article><article class="exercise" id="q3-10"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.10 題</b><small>・講義 p.42・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a simple linear regression of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\), you are given</p>
 <div class="items">
 <p>(i) \(\bar y=100\)</p>
 <p>(ii) \(\sum_{i=1}^8y_i^2=81{,}004\)</p>
@@ -1093,7 +1141,9 @@ Determine \(R^2\).</p>
 <p>(A) 0.46　(B) 0.48　(C) 0.50　(D) 0.52　(E) 0.54</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 0.52</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>Total SS：</strong> \(\sum y_i^2-n\bar y^2=81{,}004-8(100^2)=1{,}004\)。
 <strong>Regression SS：</strong> 因為 \(\sum\hat y_i=\sum y_i\)，配適值的平均也是 \(\bar y\)，所以 \(\sum(\hat y_i-\bar y)^2=\sum\hat y_i^2-n\bar y^2=80{,}525-80{,}000=525\)。
-\(R^2=525/1004=0.523\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用 \(1-\sum\hat y_i^2/\sum y_i^2\) 之類的原始平方和比值沒有意義，一定要先減掉 \(n\bar y^2\)。</p></div></div></article><article class="exercise" id="q3-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.11 題</b><small>・講義 p.42・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-95:1] You fit a simple regression model with the dependent variable \(y_i=i\) for \(i=1,\dots,5\). You determine that \(s^2=1\).</p>
+\(R^2=525/1004=0.523\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>81,004、8、100</strong>：\(\sum y^2\)、n、\(\bar y\)；<strong>80,525</strong>：\(\sum\hat y^2\)，配適值的平均也是 100。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用 \(1-\sum\hat y_i^2/\sum y_i^2\) 之類的原始平方和比值沒有意義，一定要先減掉 \(n\bar y^2\)。</p></div></div></article><article class="exercise" id="q3-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.11 題</b><small>・講義 p.42・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-95:1] You fit a simple regression model with the dependent variable \(y_i=i\) for \(i=1,\dots,5\). You determine that \(s^2=1\).</p>
 <p>Calculate \(R^2\).</p>
 <div class="opts">
 <p>(A) 0.1</p>
@@ -1106,7 +1156,9 @@ Determine \(R^2\).</p>
 <p>(A) 0.1　(B) 0.3　(C) 0.5　(D) 0.6　(E) 0.7</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 0.7</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\bar y=3\)，Total SS \(=(1-3)^2+(2-3)^2+0+(4-3)^2+(5-3)^2=10\)。
 Error SS \(=s^2(n-2)=1\times3=3\)。
-\(R^2=1-3/10=0.7\)。不需要知道 \(x\)。</p></div></div></article><article class="exercise" id="q3-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.13 題</b><small>・講義 p.42・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-F17:34] For an ordinary linear regression with 5 parameters and 50 observations, you are given:</p>
+\(R^2=1-3/10=0.7\)。不需要知道 \(x\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1～5</strong>：\(y_i=i\)，平均 3；<strong>1、3</strong>：\(s^2\) 與自由度 \(5-2\)，相乘得 Error SS。</li>
+</ul></div></div></article><article class="exercise" id="q3-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.13 題</b><small>・講義 p.42・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-F17:34] For an ordinary linear regression with 5 parameters and 50 observations, you are given:</p>
 <ul>
 <li>The total sum of squares, TSS \(=996\).</li>
 <li>The unbiased estimate for the constant variance \(\sigma^2\) is \(s^2=2.47\).</li>
@@ -1120,7 +1172,10 @@ Error SS \(=s^2(n-2)=1\times3=3\)。
 <p>(E) At least 0.95</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（S-F17:34）普通線性迴歸有 5 個參數、50 筆觀察，總平方和 TSS \(=996\)，常數變異數 \(\sigma^2\) 的不偏估計 \(s^2=2.47\)。求決定係數。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)，\(R^2=0.888\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>5 個參數（含截距），誤差自由度 \(50-5=45\)。Error SS \(=2.47\times45=111.15\)。
-\(R^2=1-111.15/996=0.888\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「5 個參數」已經把截距算進去，\(k+1=5\)。若誤以為有 5 個斜率，自由度會變成 44。</p></div></div></article><article class="exercise" id="q3-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.14 題</b><small>・講義 p.43・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:30] You are given the following information about a linear model:
+\(R^2=1-111.15/996=0.888\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>45</strong>：\(50-5\)，5 個參數含截距；<strong>2.47</strong>：\(s^2\)，乘 45 得 Error SS。</li>
+<li><strong>996</strong>：TSS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「5 個參數」已經把截距算進去，\(k+1=5\)。若誤以為有 5 個斜率，自由度會變成 44。</p></div></div></article><article class="exercise" id="q3-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.14 題</b><small>・講義 p.43・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:30] You are given the following information about a linear model:
 \[Y=\beta_0+\beta_1X_1+\beta_2X_2+\varepsilon\]</p>
 <table>
 <thead>
@@ -1156,7 +1211,9 @@ Error SS \(=s^2(n-2)=1\times3=3\)。
 <p>（題目另外列出五個估計的 \(Y\)，本題用不到。）</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)，\(R^2=0.957\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>只需要 Total SS，由觀察的 \(Y\) 算：\(\bar Y=29.03/5=5.806\)。
 離差 \(-3.365,-2.179,-0.680,1.460,4.764\)，平方和 \(=11.324+4.748+0.462+2.132+22.696=41.361\)（也就是 4 倍的樣本變異數 10.340）。
-\(R^2=1-1.772/41.361=0.957\)。</p></div></div></article><article class="exercise" id="q3-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.17 題</b><small>・講義 p.44・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-S01:40] For a classical linear model of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) based on seven observations, you are given:</p>
+\(R^2=1-1.772/41.361=0.957\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>29.03</strong>：五個觀察的 Y 相加；<strong>1.772</strong>：題目給的殘差平方和。</li>
+</ul></div></div></article><article class="exercise" id="q3-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.17 題</b><small>・講義 p.44・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-S01:40] For a classical linear model of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) based on seven observations, you are given:</p>
 <div class="items">
 <p>(i) \(\sum(x_i-\bar x)^2=2000\)</p>
 <p>(ii) \(\sum\hat\varepsilon_i^2=967\)</p>
@@ -1171,7 +1228,9 @@ Error SS \(=s^2(n-2)=1\times3=3\)。
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（舊考題 4-S01:40）古典線性模型 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\)，7 筆觀察，\(\sum(x_i-\bar x)^2=2000\)、\(\sum\hat\varepsilon_i^2=967\)。求 \(b_1\) 的標準誤 \(s_{b_1}\)。</p>
 <div class="opts">
 <p>(A) 0.26　(B) 0.28　(C) 0.31　(D) 0.33　(E) 0.35</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 0.31</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=967/(7-2)=193.4\)，\(s_{b_1}=\sqrt{193.4/2000}=\sqrt{0.0967}=0.311\)。</p></div></div></article><article class="exercise" id="q3-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.18 題</b><small>・講義 p.44・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given the following excerpt from regression output:</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 0.31</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=967/(7-2)=193.4\)，\(s_{b_1}=\sqrt{193.4/2000}=\sqrt{0.0967}=0.311\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>967、7−2</strong>：殘差平方和與自由度；<strong>2000</strong>：\(S_{xx}\)。</li>
+</ul></div></div></article><article class="exercise" id="q3-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.18 題</b><small>・講義 p.44・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given the following excerpt from regression output:</p>
 <p>Regression of LOSS on AGE + MALE + MARRIED</p>
 <table>
 <thead>
@@ -1220,7 +1279,10 @@ Error SS \(=s^2(n-2)=1\times3=3\)。
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t=-2.503/1.042=-2.402\)，自由度 15（題目已給）。雙尾檢定的臨界值：
 - 5%：\(t_{0.975,15}=2.131\)
 - 2%：\(t_{0.99,15}=2.602\)</p>
-<p>\(2.131&lt;|{-2.402}|&lt;2.602\)，所以 5% 下拒絕、2% 下不拒絕（精確 \(p\) 值 0.030）。</p></div></div></article><article class="exercise" id="q3-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.19 題</b><small>・講義 p.45・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-F15:21] You wish to explain \(Y\) using the following multiple regression model and 32 observations:
+<p>\(2.131&lt;|{-2.402}|&lt;2.602\)，所以 5% 下拒絕、2% 下不拒絕（精確 \(p\) 值 0.030）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−2.503、1.042</strong>：AGE 的估計值與標準誤；<strong>15</strong>：表中給的自由度。</li>
+<li><strong>2.131、2.602</strong>：\(t_{15}\) 的 97.5% 與 99% 分位數（雙尾 5%、2%）。</li>
+</ul></div></div></article><article class="exercise" id="q3-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.19 題</b><small>・講義 p.45・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-F15:21] You wish to explain \(Y\) using the following multiple regression model and 32 observations:
 \[Y=\beta_0+\beta_1X_1+\beta_2X_2+\beta_3X_3+\varepsilon\]
 A linear regression package generates the following table of summary statistics:</p>
 <table>
@@ -1298,7 +1360,9 @@ A linear regression package generates the following table of summary statistics:
 <td>是</td>
 </tr>
 </tbody>
-</table></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(X_2\) 的係數 9.11 絕對值最大，但標準誤也大，\(t\) 比反而最小。顯著與否看 \(t\) 比，不看係數大小。</p></div></div></article><article class="exercise" id="q3-20"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.20 題</b><small>・講義 p.45・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-S16:20] You are given:</p>
+</table></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>28</strong>：\(32-4\)；<strong>1.701</strong>：\(t_{28}\) 的 95% 分位數（雙尾 10%）。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(X_2\) 的係數 9.11 絕對值最大，但標準誤也大，\(t\) 比反而最小。顯著與否看 \(t\) 比，不看係數大小。</p></div></div></article><article class="exercise" id="q3-20"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.20 題</b><small>・講義 p.45・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-S16:20] You are given:</p>
 <div class="items">
 <p>(i) A multiple linear regression model was fit to 20 observations.</p>
 <p>(ii) There are five explanatory variables with fitted values for \(\beta_1\) through \(\beta_5\).</p>
@@ -1358,7 +1422,9 @@ A linear regression package generates the following table of summary statistics:
 <div class="opts">
 <p>(A) 1　(B) 2　(C) 3　(D) 4　(E) 5</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 3</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度 \(20-6=14\)（5 個斜率加截距），\(t_{0.95,14}=1.761\)。\(|t|&lt;1.761\) 的有 \(\beta_1\)（1.667）、\(\beta_2\)（0.565）、\(\beta_4\)（0.301），共 3 個；\(\beta_3\)（5.000）與 \(\beta_5\)（2.090）顯著。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\beta_1\) 很接近門檻，用錯自由度（例如 \(n-1=19\)，臨界值 1.729）結果一樣，但若誤用常態的 1.645 就會判成顯著。</p></div></div></article><article class="exercise" id="q3-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.22 題</b><small>・講義 p.46・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:4] You fit the regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\) to a set of data. You determine:
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 3</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度 \(20-6=14\)（5 個斜率加截距），\(t_{0.95,14}=1.761\)。\(|t|&lt;1.761\) 的有 \(\beta_1\)（1.667）、\(\beta_2\)（0.565）、\(\beta_4\)（0.301），共 3 個；\(\beta_3\)（5.000）與 \(\beta_5\)（2.090）顯著。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>14</strong>：\(20-6\)，5 個解釋變數加截距；<strong>1.761</strong>：\(t_{14}\) 的 95% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\beta_1\) 很接近門檻，用錯自由度（例如 \(n-1=19\)，臨界值 1.729）結果一樣，但若誤用常態的 1.645 就會判成顯著。</p></div></div></article><article class="exercise" id="q3-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.22 題</b><small>・講義 p.46・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:4] You fit the regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\) to a set of data. You determine:
 \[(X&#x27;X)^{-1}=\begin{pmatrix}6.1333&amp;-0.0733&amp;-0.1933\\-0.0733&amp;0.0087&amp;-0.0020\\-0.1933&amp;-0.0020&amp;0.0087\end{pmatrix},\qquad s^2=280.1167 .\]
 Determine the estimated standard error of \(b_1-b_2\).</p>
 <div class="opts">
@@ -1374,7 +1440,9 @@ Determine the estimated standard error of \(b_1-b_2\).</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 2.45</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[\widehat{\mathrm{Var}}(b_1-b_2)=s^2(c_{11}+c_{22}-2c_{12})=280.1167\,[0.0087+0.0087-2(-0.0020)]\]
 \[=280.1167\times0.0214=5.9945 .\]
-標準誤 \(=\sqrt{5.9945}=2.448\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>共變異數是負的，\(-2c_{12}\) 變成加 0.004。</p></div></div></article><article class="exercise" id="q3-23"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.23 題</b><small>・講義 p.46・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:6] You fit the multiple regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\) to 30 observations. You are given: \(\mathbf y&#x27;\mathbf y=7995\),
+標準誤 \(=\sqrt{5.9945}=2.448\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>280.1167</strong>：\(s^2\)；<strong>0.0087、0.0087、−0.0020</strong>：\(c_{11}\)、\(c_{22}\)、\(c_{12}\)（從 0 開始編號）。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>共變異數是負的，\(-2c_{12}\) 變成加 0.004。</p></div></div></article><article class="exercise" id="q3-23"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.23 題</b><small>・講義 p.46・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:6] You fit the multiple regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\) to 30 observations. You are given: \(\mathbf y&#x27;\mathbf y=7995\),
 \[(X&#x27;X)^{-1}=\begin{pmatrix}2.8195&amp;-0.0286&amp;-0.0755&amp;-0.0263\\-0.0286&amp;0.0027&amp;0.0010&amp;-0.0014\\-0.0755&amp;0.0010&amp;0.0035&amp;-0.0010\\-0.0263&amp;-0.0014&amp;-0.0010&amp;0.0032\end{pmatrix},\quad X&#x27;\mathbf y=\begin{pmatrix}261.5\\4041.5\\6177.5\\5707.0\end{pmatrix},\quad \mathbf b=\begin{pmatrix}5.22\\1.62\\0.21\\-0.45\end{pmatrix}.\]
 Determine the length of the symmetric 95% confidence interval for \(\beta_2\).</p>
 <div class="opts">
@@ -1393,7 +1461,10 @@ Determine the length of the symmetric 95% confidence interval for \(\beta_2\).</
 Error SS \(=7995-6641.385=1353.615\)。
 <strong>第二步：</strong> \(s=\sqrt{1353.615/26}=7.2154\)。
 <strong>第三步：</strong> \(s_{b_2}=7.2154\sqrt{0.0035}=0.4269\)。
-<strong>第四步：</strong> \(t_{0.025,26}=2.056\)，長度 \(=2(2.056)(0.4269)=1.755\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\mathbf e&#x27;\mathbf e=\mathbf y&#x27;\mathbf y-\mathbf b&#x27;X&#x27;\mathbf y\) 的推導：\(\mathbf e&#x27;\mathbf e=(\mathbf y-X\mathbf b)&#x27;\mathbf e=\mathbf y&#x27;\mathbf e=\mathbf y&#x27;\mathbf y-\mathbf y&#x27;X\mathbf b\)，而 \(\mathbf y&#x27;X\mathbf b=\mathbf b&#x27;X&#x27;\mathbf y\)。\(b_2\) 對應的是第 3 個對角線元素 0.0035。</p></div></div></article><article class="exercise" id="q3-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.24 題</b><small>・講義 p.46・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F03:36] For the model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\), you are given:</p>
+<strong>第四步：</strong> \(t_{0.025,26}=2.056\)，長度 \(=2(2.056)(0.4269)=1.755\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7995</strong>：\(\mathbf y&#x27;\mathbf y\)；<strong>\(\mathbf b&#x27;X&#x27;\mathbf y\)</strong>：係數與 \(X&#x27;\mathbf y\) 逐項相乘相加。</li>
+<li><strong>26</strong>：\(30-4\)；<strong>0.0035</strong>：\((X&#x27;X)^{-1}\) 中 \(b_2\) 的對角元素；<strong>2.056</strong>：\(t_{26}\) 的 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\mathbf e&#x27;\mathbf e=\mathbf y&#x27;\mathbf y-\mathbf b&#x27;X&#x27;\mathbf y\) 的推導：\(\mathbf e&#x27;\mathbf e=(\mathbf y-X\mathbf b)&#x27;\mathbf e=\mathbf y&#x27;\mathbf e=\mathbf y&#x27;\mathbf y-\mathbf y&#x27;X\mathbf b\)，而 \(\mathbf y&#x27;X\mathbf b=\mathbf b&#x27;X&#x27;\mathbf y\)。\(b_2\) 對應的是第 3 個對角線元素 0.0035。</p></div></div></article><article class="exercise" id="q3-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.24 題</b><small>・講義 p.46・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F03:36] For the model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\), you are given:</p>
 <div class="items">
 <p>(i) There are 15 observations.</p>
 <p>(ii) \[(X&#x27;X)^{-1}=\begin{pmatrix}13.66&amp;-0.33&amp;2.05&amp;-6.31\\-0.33&amp;0.03&amp;0.11&amp;0.00\\2.05&amp;0.11&amp;2.14&amp;-2.52\\-6.31&amp;0.00&amp;-2.52&amp;4.32\end{pmatrix},\qquad \text{Error SS}=282.82 .\]</p>
@@ -1412,7 +1483,9 @@ Error SS \(=7995-6641.385=1353.615\)。
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 7.08</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=282.82/(15-4)=25.711\)。
 \(\widehat{\mathrm{Var}}(b_1-b_2)=25.711\,(0.03+2.14-2\times0.11)=25.711\times1.95=50.137\)。
-標準誤 \(=\sqrt{50.137}=7.081\)。</p></div></div></article><article class="exercise" id="q3-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.25 題</b><small>・講義 p.47・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F00:5] You are investigating the relationship between per capita consumption of natural gas and the price of natural gas. You gathered data from 20 cities and constructed the following model:
+標準誤 \(=\sqrt{50.137}=7.081\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>282.82、15−4</strong>：Error SS 與自由度；<strong>0.03、2.14、0.11</strong>：\(c_{11}\)、\(c_{22}\)、\(c_{12}\)。</li>
+</ul></div></div></article><article class="exercise" id="q3-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.25 題</b><small>・講義 p.47・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F00:5] You are investigating the relationship between per capita consumption of natural gas and the price of natural gas. You gathered data from 20 cities and constructed the following model:
 \[y=\beta_0+\beta_1x+\varepsilon\]
 where \(y\) is per capita consumption, \(x\) is the price, and \(\varepsilon\) is a normal random error term. You have determined:
 \[b_0=138.561\qquad b_1=-1.104\qquad\sum x_i^2=90{,}048\qquad\sum y_i^2=116{,}058\]
@@ -1428,7 +1501,10 @@ Determine the shortest 95% confidence interval for \(\beta_1\).</p>
 <div class="opts">
 <p>(A) \((-2.1,-0.1)\)　(B) \((-1.9,-0.3)\)　(C) \((-1.7,-0.5)\)　(D) \((-1.5,-0.7)\)　(E) \((-1.3,-0.9)\)</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=7832/18=435.11\)；\(s_{b_1}=\sqrt{435.11/10668}=0.2020\)；\(t_{0.025,18}=2.101\)。
-區間 \(-1.104\pm2.101\times0.2020=-1.104\pm0.424=(-1.528,\,-0.680)\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「最短」的區間就是對稱的那一個（\(t\) 分配對稱且單峰）。大部分給的平方和是干擾資訊，只需要 \(S_{xx}\) 與 Error SS。</p></div></div></article><article class="exercise" id="q3-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.26 題</b><small>・講義 p.47・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F01:5] You fit the following model to eight observations:
+區間 \(-1.104\pm2.101\times0.2020=-1.104\pm0.424=(-1.528,\,-0.680)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7,832、18</strong>：殘差平方和與自由度 \(20-2\)；<strong>10,668</strong>：\(S_{xx}\)。</li>
+<li><strong>−1.104</strong>：\(b_1\)；<strong>2.101</strong>：\(t_{18}\) 的 97.5% 分位數。其他摘要統計用不到。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「最短」的區間就是對稱的那一個（\(t\) 分配對稱且單峰）。大部分給的平方和是干擾資訊，只需要 \(S_{xx}\) 與 Error SS。</p></div></div></article><article class="exercise" id="q3-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.26 題</b><small>・講義 p.47・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F01:5] You fit the following model to eight observations:
 \[y=\beta_0+\beta_1x+\varepsilon\]
 You are given:
 \[b_1=-35.69\qquad\sum(x_i-\bar x)^2=1.62\qquad\sum(y_i-\hat y_i)^2=2394\]
@@ -1443,7 +1519,10 @@ Determine the symmetric 90-percent confidence interval for \(\beta_1\).</p>
 <div class="opts">
 <p>(A) \((-74.1,2.7)\)　(B) \((-66.2,-5.2)\)　(C) \((-63.2,-8.2)\)　(D) \((-61.5,-9.9)\)　(E) \((-61.0,-10.4)\)</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=2394/6=399\)；\(s_{b_1}=\sqrt{399/1.62}=15.694\)。90% 雙尾用 \(t_{0.05,6}=1.943\)。
-\(-35.69\pm1.943\times15.694=-35.69\pm30.50=(-66.2,\,-5.2)\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>90% 區間要查 \(t_{0.95}\)（每邊 5%），不是 \(t_{0.90}\)。</p></div></div></article><article class="exercise" id="q3-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.27 題</b><small>・講義 p.47・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F03:5] For the model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\), where \(i=1,2,\dots,10\), you are given:</p>
+\(-35.69\pm1.943\times15.694=-35.69\pm30.50=(-66.2,\,-5.2)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2394、6</strong>：殘差平方和與自由度 \(8-2\)；<strong>1.62</strong>：\(S_{xx}\)。</li>
+<li><strong>1.943</strong>：\(t_6\) 的 95% 分位數（雙尾 90%）。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>90% 區間要查 \(t_{0.95}\)（每邊 5%），不是 \(t_{0.90}\)。</p></div></div></article><article class="exercise" id="q3-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.27 題</b><small>・講義 p.47・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F03:5] For the model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\), where \(i=1,2,\dots,10\), you are given:</p>
 <div class="items">
 <p>(i) \(x_i=1\) if the \(i\)th individual belongs to a specific group, and 0 otherwise</p>
 <p>(ii) 40 percent of the individuals belong to the specified group</p>
@@ -1463,7 +1542,10 @@ Determine the symmetric 90-percent confidence interval for \(\beta_1\).</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 1.83</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一步：\(S_{xx}\)。</strong> 10 人中 4 人 \(x=1\)、6 人 \(x=0\)，\(\bar x=0.4\)。
 \(S_{xx}=4(1-0.4)^2+6(0-0.4)^2=1.44+0.96=2.4\)（也等於 \(n\bar x(1-\bar x)=10(0.4)(0.6)\)）。
 <strong>第二步：</strong> \(s^2=92/8=11.5\)，\(s_{b_1}=\sqrt{11.5/2.4}=2.189\)。
-<strong>第三步：</strong> \(t=4/2.189=1.827\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>指標變數的 \(b_1\) 就是兩組平均的差，\(t\) 檢定等同於兩樣本（等變異）的平均數差檢定。</p></div></div></article><article class="exercise" id="q3-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.28 題</b><small>・講義 p.48・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-S15:22] You are given the following linear regression model fitted to 12 observations:
+<strong>第三步：</strong> \(t=4/2.189=1.827\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、40%</strong>：10 人中 4 人 \(x=1\)，\(\bar x=0.4\)。</li>
+<li><strong>92、8</strong>：殘差平方和與自由度 \(10-2\)；<strong>4</strong>：\(b_1\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>指標變數的 \(b_1\) 就是兩組平均的差，\(t\) 檢定等同於兩樣本（等變異）的平均數差檢定。</p></div></div></article><article class="exercise" id="q3-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.28 題</b><small>・講義 p.48・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-S15:22] You are given the following linear regression model fitted to 12 observations:
 \[Y=\beta_0+\beta_1X+\varepsilon\]
 The results of the regression are as follows:</p>
 <table>
@@ -1497,7 +1579,10 @@ The results of the regression are as follows:</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（ST-S15:22）以 12 筆觀察配適 \(Y=\beta_0+\beta_1X+\varepsilon\)：\(b_0=15.52\)（標準誤 3.242）、\(b_1=0.40\)（標準誤 0.181）。檢定 \(H_0:\beta_1=0\) 對 \(H_1:\beta_1\ne0\) 的結果為何？</p>
 <div class="opts">
 <p>(A) \(\alpha=0.01\) 拒絕　(B) 0.02 拒絕、0.01 不拒絕　(C) 0.05 拒絕、0.02 不拒絕　(D) 0.10 拒絕、0.05 不拒絕　(E) 0.10 不拒絕</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t=0.40/0.181=2.210\)，自由度 10。\(t_{0.95,10}=1.812&lt;2.210&lt;t_{0.975,10}=2.228\)，所以 10% 拒絕、5% 不拒絕（\(p=0.052\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>2.210 和 5% 臨界值 2.228 非常接近，查表一定要用自由度 10，不能用常態的 1.96。</p></div></div></article><article class="exercise" id="q3-30"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.30 題</b><small>・講義 p.48・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F02:38] You fit a simple linear regression model to 20 pairs of observations. You are given:</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t=0.40/0.181=2.210\)，自由度 10。\(t_{0.95,10}=1.812&lt;2.210&lt;t_{0.975,10}=2.228\)，所以 10% 拒絕、5% 不拒絕（\(p=0.052\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.40、0.181</strong>：\(b_1\) 與標準誤；<strong>10</strong>：\(12-2\)。</li>
+<li><strong>1.812、2.228</strong>：\(t_{10}\) 的 95% 與 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>2.210 和 5% 臨界值 2.228 非常接近，查表一定要用自由度 10，不能用常態的 1.96。</p></div></div></article><article class="exercise" id="q3-30"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.30 題</b><small>・講義 p.48・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[4-F02:38] You fit a simple linear regression model to 20 pairs of observations. You are given:</p>
 <div class="items">
 <p>(i) The sample mean of the independent variable is 100.</p>
 <p>(ii) The sum of squared deviations from the mean of the independent variable is 2266.</p>
@@ -1516,7 +1601,10 @@ The results of the regression are as follows:</p>
 <p>(A) \(-273\)　(B) \(-132\)　(C) \(-70\)　(D) \(-8\)　(E) \(-3\)</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 約 \(-7.8\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=5348/18=297.11\)。
 \(s_{b_0}^2=s^2\Big(\dfrac1n+\dfrac{\bar x^2}{S_{xx}}\Big)=297.11\Big(0.05+\dfrac{10000}{2266}\Big)=297.11\times4.4631=1326.0\)，\(s_{b_0}=36.41\)。
-\(t_{0.025,18}=2.101\)，下限 \(=68.73-2.101\times36.41=68.73-76.51=-7.8\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\bar x=100\) 離 0 很遠，截距是嚴重外插，所以標準誤很大。忘了 \(\bar x^2/S_{xx}\) 那一項，標準誤只剩 \(\sqrt{297.11/20}=3.85\)。</p></div></div></article><article class="exercise" id="q3-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.31 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #62] In a simple linear regression model based on over 100 observations, you are given the following estimates.</p>
+\(t_{0.025,18}=2.101\)，下限 \(=68.73-2.101\times36.41=68.73-76.51=-7.8\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5348、18</strong>：Error SS 與 \(20-2\)；<strong>100、2266</strong>：\(\bar x\) 與 \(S_{xx}\)。</li>
+<li><strong>0.05</strong>：\(1/n\)；截距的變異數比斜率多一項 \(1/n\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\bar x=100\) 離 0 很遠，截距是嚴重外插，所以標準誤很大。忘了 \(\bar x^2/S_{xx}\) 那一項，標準誤只剩 \(\sqrt{297.11/20}=3.85\)。</p></div></div></article><article class="exercise" id="q3-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.31 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #62] In a simple linear regression model based on over 100 observations, you are given the following estimates.</p>
 <div class="items">
 <p>(i) The estimated slope is \(-1.03\).</p>
 <p>(ii) The standard error of the estimated slope is 0.06.</p>
@@ -1532,7 +1620,9 @@ The results of the regression are as follows:</p>
 <div class="opts">
 <p>(A) \((-1.15,-0.91)\)　(B) \((-1.15,-0.93)\)　(C) \((-1.11,-0.95)\)　(D) \((-1.09,-0.97)\)　(E) \((-1.07,-0.99)\)</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>觀察數超過 100，\(t\) 分配和常態幾乎相同，臨界值用 1.96（粗略計算時也常用 2）。
-\(-1.03\pm1.96\times0.06=-1.03\pm0.1176=(-1.148,\,-0.912)\)。</p></div></div></article><article class="exercise" id="q3-32"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.32 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-F14:20] For the linear model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\), you are given:
+\(-1.03\pm1.96\times0.06=-1.03\pm0.1176=(-1.148,\,-0.912)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.03、0.06</strong>：斜率估計與標準誤；<strong>1.96</strong>：大樣本用常態的 97.5% 分位數。</li>
+</ul></div></div></article><article class="exercise" id="q3-32"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.32 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[ST-F14:20] For the linear model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\), you are given:
 \[n=6\qquad b_1=4\qquad\sum(x_i-\bar x)^2=50\qquad\text{Error SS}=25\]
 Calculate the upper bound of the 95% confidence interval for \(\beta_1\).</p>
 <div class="opts">
@@ -1543,7 +1633,9 @@ Calculate the upper bound of the 95% confidence interval for \(\beta_1\).</p>
 <p>(E) At least 5.7</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（ST-F14:20）模型 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\)：\(n=6\)、\(b_1=4\)、\(\sum(x_i-\bar x)^2=50\)、Error SS \(=25\)。求 \(\beta_1\) 的 95% 信賴區間上限。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 4.98</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=25/4=6.25\)；\(s_{b_1}=\sqrt{6.25/50}=0.3536\)；\(t_{0.025,4}=2.776\)。
-上限 \(=4+2.776\times0.3536=4.98\)。</p></div></div></article><article class="exercise" id="q3-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.33 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:3] You fit the model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) to 10 observed values \((x_i,y_i)\). You determine:
+上限 \(=4+2.776\times0.3536=4.98\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>25、4</strong>：Error SS 與 \(6-2\)；<strong>50</strong>：\(S_{xx}\)；<strong>2.776</strong>：\(t_4\) 的 97.5% 分位數。</li>
+</ul></div></div></article><article class="exercise" id="q3-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.33 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:3] You fit the model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) to 10 observed values \((x_i,y_i)\). You determine:
 \[\sum(y_i-\hat y_i)^2=2.79\qquad\sum(x_i-\bar x)^2=180\qquad\sum(y_i-\bar y)^2=152.40\qquad\bar x=6\qquad\bar y=7.78\]
 Determine the width of the shortest symmetric 95% confidence interval for \(\beta_0\).</p>
 <div class="opts">
@@ -1557,7 +1649,10 @@ Determine the width of the shortest symmetric 95% confidence interval for \(\bet
 <p>(A) 1.1　(B) 1.2　(C) 1.3　(D) 1.4　(E) 1.5</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 1.49</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=2.79/8=0.34875\)。
 \(s_{b_0}^2=0.34875\Big(\dfrac1{10}+\dfrac{36}{180}\Big)=0.34875\times0.3=0.104625\)，\(s_{b_0}=0.3235\)。
-寬度 \(=2\,t_{0.025,8}\,s_{b_0}=2(2.306)(0.3235)=1.492\)。</p></div></div></article><article class="exercise" id="q3-34"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.34 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-81-95:5] Performing a regression of \(y\) on \(x_1\) and \(x_2\) with 12 observations, you determine that the regression equation is
+寬度 \(=2\,t_{0.025,8}\,s_{b_0}=2(2.306)(0.3235)=1.492\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2.79、8</strong>：殘差平方和與 \(10-2\)；<strong>6、180</strong>：\(\bar x\) 與 \(S_{xx}\)，\(36/180\) 是 \(\bar x^2/S_{xx}\)。</li>
+<li><strong>2.306</strong>：\(t_8\) 的 97.5% 分位數。</li>
+</ul></div></div></article><article class="exercise" id="q3-34"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.34 題</b><small>・講義 p.49・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-81-95:5] Performing a regression of \(y\) on \(x_1\) and \(x_2\) with 12 observations, you determine that the regression equation is
 \[\hat y_i=1.2360+0.8683x_{i1}+0.8517x_{i2}\]
 You are given:</p>
 <div class="items">
@@ -1578,7 +1673,10 @@ You are given:</p>
 <p>(A) 0.16　(B) 0.18　(C) 0.33　(D) 0.37　(E) 0.40</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 0.40</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=1.8739/(12-3)=0.20821\)；\(s_{b_2}=\sqrt{0.20821\times0.15284}=0.17839\)；\(t_{0.025,9}=2.262\)。
-\(k=2.262\times0.17839=0.4035\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(B) 0.18 是標準誤本身，忘了乘 \(t\) 值。</p></div></div></article><article class="exercise" id="q3-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.35 題</b><small>・講義 p.50・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-82-97:5] You perform a regression of \(y\) on \(x_1\) and \(x_2\) with 6 observations. You determine:</p>
+\(k=2.262\times0.17839=0.4035\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.8739、9</strong>：Error SS 與 \(12-3\)；<strong>0.15284</strong>：\((X&#x27;X)^{-1}\) 中 \(b_2\) 的對角元素。</li>
+<li><strong>2.262</strong>：\(t_9\) 的 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(B) 0.18 是標準誤本身，忘了乘 \(t\) 值。</p></div></div></article><article class="exercise" id="q3-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.35 題</b><small>・講義 p.50・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[120-82-97:5] You perform a regression of \(y\) on \(x_1\) and \(x_2\) with 6 observations. You determine:</p>
 <div class="items">
 <p>(i) \(\hat y_i=20.0-1.5x_{i1}-2.0x_{i2}\)</p>
 <p>(ii) Regression SS \(=42\)</p>
@@ -1598,11 +1696,16 @@ You are given:</p>
 <p>(A) \(-0.9\)　(B) \(-1.2\)　(C) \(-1.8\)　(D) \(-3.0\)　(E) \(-5.0\)</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) \(-1.84\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2=12/(6-3)=4\)；\(s_{b_2}=\sqrt{4\times\tfrac23}=1.633\)。
-\(t=\dfrac{b_2-1}{s_{b_2}}=\dfrac{-2-1}{1.633}=-1.837\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用 \(b_2/s_{b_2}=-1.22\) 會選 (B)，那是檢定 \(\beta_2=0\)。</p></div></div></article><article class="exercise" id="q3-36"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.36 題</b><small>・講義 p.50・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You perform a multiple-regression analysis on \(Y\)'s relationship to three explanatory variables
+\(t=\dfrac{b_2-1}{s_{b_2}}=\dfrac{-2-1}{1.633}=-1.837\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12、3</strong>：Error SS 與 \(6-3\)；<strong>2/3</strong>：\(b_2\) 的對角元素。</li>
+<li><strong>−2、1</strong>：\(b_2\) 與虛無假設的值。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>用 \(b_2/s_{b_2}=-1.22\) 會選 (B)，那是檢定 \(\beta_2=0\)。</p></div></div></article><article class="exercise" id="q3-36"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.36 題</b><small>・講義 p.50・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You perform a multiple-regression analysis on \(Y\)'s relationship to three explanatory variables
 \[y=\beta_0+\sum_{i=1}^3\beta_ix_i+\varepsilon\]
 You have 15 data points. The fitted value of \(\beta_1\) is 1.372, with a standard error 0.258.</p>
 <p>Construct a 95% confidence interval for \(\beta_1\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>對 \(Y\) 與三個解釋變數做多元迴歸 \(y=\beta_0+\sum_{i=1}^3\beta_ix_i+\varepsilon\)，共 15 筆資料。\(\beta_1\) 的配適值為 1.372，標準誤 0.258。建立 \(\beta_1\) 的 95% 信賴區間。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\((0.804,\ 1.940)\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度 \(15-4=11\)，\(t_{0.025,11}=2.201\)。
-\(1.372\pm2.201\times0.258=1.372\pm0.568=(0.804,\,1.940)\)。</p></div></div></article><article class="exercise" id="q3-37"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.37 題</b><small>・講義 p.50・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #27] Trevor is modeling monthly incurred dental claims. Trevor has 48 monthly claims observations and three potential predictors:</p>
+\(1.372\pm2.201\times0.258=1.372\pm0.568=(0.804,\,1.940)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>11</strong>：\(15-4\)；<strong>2.201</strong>：\(t_{11}\) 的 97.5% 分位數；<strong>1.372、0.258</strong>：\(b_1\) 與標準誤。</li>
+</ul></div></div></article><article class="exercise" id="q3-37"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.37 題</b><small>・講義 p.50・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #27] Trevor is modeling monthly incurred dental claims. Trevor has 48 monthly claims observations and three potential predictors:</p>
 <ul>
 <li>Number of weekdays in the month</li>
 <li>Number of weekend days in the month</li>
@@ -1712,7 +1815,10 @@ The results of the regression model, using 5 years of annual data, are</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(t=-40.50/15.10=-2.682\)，自由度 \(5-3=2\)。這是<strong>左尾</strong>單尾檢定，臨界值是 \(-t_{\alpha,2}\)：
 - \(\alpha=0.10\)：\(t_{0.90,2}=1.886\)，\(-2.682&lt;-1.886\)，拒絕。
 - \(\alpha=0.05\)：\(t_{0.95,2}=2.920\)，\(-2.682&gt;-2.920\)，不拒絕。</p>
-<p>精確的單尾 \(p\) 值 0.058。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>單尾檢定不要再除以 2：5% 的單尾檢定查 \(t_{0.95}\)。自由度只有 2，臨界值比常態大很多。</p></div></div></article><article class="exercise" id="q3-40"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.40 題</b><small>・講義 p.51・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the following information for questions <a href="ch03.html#q3-40">3.40</a> and <a href="ch03.html#q3-41">3.41</a>: You are given:</p>
+<p>精確的單尾 \(p\) 值 0.058。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−40.50、15.10</strong>：汽油價格的係數與標準誤；<strong>2</strong>：\(5-3\)。</li>
+<li><strong>1.886、2.920</strong>：\(t_2\) 的 90% 與 95% 分位數；左尾檢定，臨界值取負號。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>單尾檢定不要再除以 2：5% 的單尾檢定查 \(t_{0.95}\)。自由度只有 2，臨界值比常態大很多。</p></div></div></article><article class="exercise" id="q3-40"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.40 題</b><small>・講義 p.51・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the following information for questions <a href="ch03.html#q3-40">3.40</a> and <a href="ch03.html#q3-41">3.41</a>: You are given:</p>
 <div class="items">
 <p>(i) \(y\) is the annual number of discharges from a hospital.</p>
 <p>(ii) \(x\) is the number of beds in the hospital.</p>
@@ -1735,5 +1841,11 @@ The results of the regression model, using 5 years of annual data, are</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 1.06</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[\mathrm{Var}(b_0+600b_1)=\mathrm{Var}(b_0)+600^2\mathrm{Var}(b_1)+2(600)\mathrm{Cov}(b_0,b_1)\]
 \[=1.89952+360{,}000(0.00001)+1200(-0.00364)=1.89952+3.6-4.368=1.13152 .\]
-標準誤 \(=\sqrt{1.13152}=1.0637\)。\(b_0+600b_1\) 就是「600 張病床的公立醫院」的平均出院人次估計。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(B) 1.13 是變異數，忘了開根號。這裡給的已經是估計的共變異矩陣（\(s^2(X&#x27;X)^{-1}\)），不必再乘 \(s^2\)。</p></div></div></article><article class="exercise" id="q3-41"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.41 題</b><small>・講義 p.51・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 3.40) \(b_2=-12\) and \(n=88\). Calculate the partial correlation coefficient of \(d\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>接續上題，已知 \(b_2=-12\)、\(n=88\)。求 \(d\)（私立指標）的偏相關係數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(-0.614\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_2}=\sqrt{2.79655}=1.6723\)，\(t(b_2)=-12/1.6723=-7.176\)。\(n-(k+1)=88-3=85\)。
-\[r=\frac{-7.176}{\sqrt{7.176^2+85}}=\frac{-7.176}{\sqrt{136.49}}=-0.614 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>原題寫「\(x\) 的偏相關」，但給的是 \(b_2\) 與第三個對角線元素，算的其實是第二個解釋變數 \(d\) 的偏相關。</p></div></div></article></section><div class="navfoot"><a href="ch02.html">← 第 2 章</a><a href="ch04.html">第 4 章 →</a></div></main></body></html>
+標準誤 \(=\sqrt{1.13152}=1.0637\)。\(b_0+600b_1\) 就是「600 張病床的公立醫院」的平均出院人次估計。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.89952、0.00001、−0.00364</strong>：\(\text{Var}(b_0)\)、\(\text{Var}(b_1)\)、\(\text{Cov}(b_0,b_1)\)。</li>
+<li><strong>600²、2×600</strong>：線性組合 \(b_0+600b_1\) 的係數平方與交叉項。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(B) 1.13 是變異數，忘了開根號。這裡給的已經是估計的共變異矩陣（\(s^2(X&#x27;X)^{-1}\)），不必再乘 \(s^2\)。</p></div></div></article><article class="exercise" id="q3-41"><div class="ex-head"><span class="ex-tag">練習</span><b>第 3.41 題</b><small>・講義 p.51・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 3.40) \(b_2=-12\) and \(n=88\). Calculate the partial correlation coefficient of \(d\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>接續上題，已知 \(b_2=-12\)、\(n=88\)。求 \(d\)（私立指標）的偏相關係數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(-0.614\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s_{b_2}=\sqrt{2.79655}=1.6723\)，\(t(b_2)=-12/1.6723=-7.176\)。\(n-(k+1)=88-3=85\)。
+\[r=\frac{-7.176}{\sqrt{7.176^2+85}}=\frac{-7.176}{\sqrt{136.49}}=-0.614 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−12</strong>：\(b_2\)；<strong>2.79655</strong>：\(\text{Var}(b_2)\)，開根號是標準誤。</li>
+<li><strong>85</strong>：\(88-3\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>原題寫「\(x\) 的偏相關」，但給的是 \(b_2\) 與第三個對角線元素，算的其實是第二個解釋變數 \(d\) 的偏相關。</p></div></div></article></section><div class="navfoot"><a href="ch02.html">← 第 2 章</a><a href="ch04.html">第 4 章 →</a></div></main></body></html>

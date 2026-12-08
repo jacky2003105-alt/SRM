@@ -158,7 +158,10 @@
 </table>
 <p>The loadings of the first principal component are −0.8297 and 0.5583.</p>
 <p>Calculate the first principal component's score for the first observation.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個變數的 5 筆觀察：\((1,5)\)、\((2,7)\)、\((4,4)\)、\((6,3)\)、\((9,1)\)。第一主成分的載荷是 \(-0.8297\) 與 \(0.5583\)。求第一筆觀察在第一主成分的分數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3.3793</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>先置中：\(\bar x_1=4.4\)、\(\bar x_2=4\)。
-\[z_{11}=-0.8297(1-4.4)+0.5583(5-4)=2.8210+0.5583=3.3793 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>沒有置中直接算會得到 \(-0.8297+2.7915=1.96\)。</p></div></div></article><article class="exercise" id="q17-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.5 題</b><small>・講義 p.316・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:26 fixed] You are given the following daily temperature readings, which are modeled as a function of two independent variables:</p>
+\[z_{11}=-0.8297(1-4.4)+0.5583(5-4)=2.8210+0.5583=3.3793 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4.4、4</strong>：兩個變數的平均，先置中；<strong>(1,5)</strong>：第一筆觀察。</li>
+<li><strong>−0.8297、0.5583</strong>：第一主成分的載荷，乘上置中後的值。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>沒有置中直接算會得到 \(-0.8297+2.7915=1.96\)。</p></div></div></article><article class="exercise" id="q17-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.5 題</b><small>・講義 p.316・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:26 fixed] You are given the following daily temperature readings, which are modeled as a function of two independent variables:</p>
 <table>
 <thead>
 <tr>
@@ -192,7 +195,10 @@
 <p>資料只有這兩筆。第一主成分在 \(X_1\) 的載荷 \(\phi_{11}=1/\sqrt2\)，在 \(X_2\) 的載荷 \(\phi_{21}\) 為負。求觀察 1 的主成分分數。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>−2.828</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\phi_{21}=-\sqrt{1-1/2}=-1/\sqrt2\)。PCA 只用解釋變數，溫度不用。</p>
 <p>置中：\(\bar x_1=6\)、\(\bar x_2=4\)，觀察 1 變成 \((-2,2)\)。
-\[z_{11}=\frac{1}{\sqrt2}(-2)-\frac{1}{\sqrt2}(2)=-\frac{4}{\sqrt2}=-2.828 .\]</p></div></div></article><article class="exercise" id="q17-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.7 題</b><small>・講義 p.316・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A set of 100 observations of 4 variables is analyzed using principal components analysis. The loadings of the first three variables on the first principal component are 0.68, 0.65, and 0.32. The fourth loading is negative.</p>
+\[z_{11}=\frac{1}{\sqrt2}(-2)-\frac{1}{\sqrt2}(2)=-\frac{4}{\sqrt2}=-2.828 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6、4</strong>：\(X_1\)、\(X_2\) 的平均，觀察 1 置中後是 (−2, 2)。</li>
+<li><strong>1/√2</strong>：\(\phi_{11}\)；\(\phi_{21}\) 為負，所以是 \(-1/\sqrt2\)。溫度不參與 PCA。</li>
+</ul></div></div></article><article class="exercise" id="q17-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.7 題</b><small>・講義 p.316・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A set of 100 observations of 4 variables is analyzed using principal components analysis. The loadings of the first three variables on the first principal component are 0.68, 0.65, and 0.32. The fourth loading is negative.</p>
 <p>Calculate the first principal component score of the observation \((2,-1,3,5)\).</p>
 <div class="opts">
 <p>(A) 0.3</p>
@@ -205,7 +211,10 @@
 <p>(A) 0.3　(B) 0.7　(C) 1.1　(D) 1.3　(E) 1.7</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第四個載荷 \(-\sqrt{1-0.68^2-0.65^2-0.32^2}=-\sqrt{0.0127}=-0.1127\)。</p>
 <p>分數 \(=0.68(2)+0.65(-1)+0.32(3)-0.1127(5)=1.36-0.65+0.96-0.5635=1.107\)。</p>
-<p>（題目的觀察值視為已置中。）</p></div></div></article><article class="exercise" id="q17-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.8 題</b><small>・講義 p.317・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:38] You are given a series of plots of a single data set containing two variables:</p>
+<p>（題目的觀察值視為已置中。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.68、0.65、0.32</strong>：前三個載荷；平方和 0.9873，第四個是 \(-\sqrt{1-0.9873}\)。</li>
+<li><strong>(2,−1,3,5)</strong>：觀察值（視為已置中）。</li>
+</ul></div></div></article><article class="exercise" id="q17-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.8 題</b><small>・講義 p.317・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:38] You are given a series of plots of a single data set containing two variables:</p>
 <figure><img src="assets/fig/ch17-ex8.svg" alt="依題目原圖重畫的示意。圖 I：實線沿著資料的走向、虛線與它垂直；圖 II：兩者互換；圖 III：實線沿資料走向、虛線是垂直線（與實線不垂直）；圖 IV：實線水平、虛線垂直；圖 V：兩條都是曲線。" loading="lazy"><figcaption>依題目原圖重畫的示意。圖 I：實線沿著資料的走向、虛線與它垂直；圖 II：兩者互換；圖 III：實線沿資料走向、虛線是垂直線（與實線不垂直）；圖 IV：實線水平、虛線垂直；圖 V：兩條都是曲線。</figcaption></figure>
 
 <p>Determine which of the above plots accurately represent the first and second principal components (PC1 and PC2, respectively) of this dataset.</p>
@@ -230,7 +239,9 @@
 <p>(D) 0.6</p>
 <p>(E) 1.6</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個已置中的變數，第一主成分在 \(X_1\) 的載荷是 0.8，在 \(X_2\) 的載荷為負。求觀察 \((2,1)\) 的第一主成分分數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\phi_{21}=-\sqrt{1-0.64}=-0.6\)。分數 \(=0.8(2)-0.6(1)=1.0\)。</p>
-<p>(B) 用了 \(+0.6\)；(C) 是 \(0.8+0.6\)；(E) 只算了 \(0.8\times2\)。</p></div></div></article><article class="exercise concept-q" id="qC17-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following correctly describes the first principal component loading vector of a centered data matrix.</p>
+<p>(B) 用了 \(+0.6\)；(C) 是 \(0.8+0.6\)；(E) 只算了 \(0.8\times2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.8</strong>：\(\phi_{11}\)；\(\phi_{21}=-\sqrt{1-0.64}=-0.6\)；<strong>(2,1)</strong>：觀察值。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following correctly describes the first principal component loading vector of a centered data matrix.</p>
 <div class="opts">
 <p>(A) The eigenvector of the sample covariance matrix with the largest eigenvalue</p>
 <p>(B) The vector of variable means</p>
@@ -270,7 +281,9 @@
 <p>(C) −1.2</p>
 <p>(D) 1.2</p>
 <p>(E) −3.6</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>資料尚未置中，平均 \(\bar x_1=10\)、\(\bar x_2=20\)。第一主成分載荷 0.6、0.8。求觀察 \((12,17)\) 的分數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>置中後 \((2,-3)\)：\(0.6(2)+0.8(-3)=-1.2\)。(A) 沒置中；(D) 正負號錯。</p></div></div></article><article class="exercise concept-q" id="qC17-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A data set has \(n=10\) observations of \(p=25\) variables.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>資料尚未置中，平均 \(\bar x_1=10\)、\(\bar x_2=20\)。第一主成分載荷 0.6、0.8。求觀察 \((12,17)\) 的分數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>置中後 \((2,-3)\)：\(0.6(2)+0.8(-3)=-1.2\)。(A) 沒置中；(D) 正負號錯。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、20</strong>：平均，置中後 (2, −3)；<strong>0.6、0.8</strong>：載荷。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A data set has \(n=10\) observations of \(p=25\) variables.</p>
 <p>Determine the maximum number of distinct (non-trivial) principal components.</p>
 <div class="opts">
 <p>(A) 25</p>
@@ -278,7 +291,9 @@
 <p>(C) 9</p>
 <p>(D) 24</p>
 <p>(E) 35</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 筆觀察、25 個變數，最多有幾個有意義的主成分？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\min(n-1,p)=\min(9,25)=9\)。置中後資料只在 \(n-1\) 維的空間中變動。</p></div></div></article><article class="exercise concept-q" id="qC17-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>The first principal component loading vector for three variables has \(\phi_{11}=0.6\), \(\phi_{31}=0\), and \(\phi_{21}&lt;0\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 筆觀察、25 個變數，最多有幾個有意義的主成分？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\min(n-1,p)=\min(9,25)=9\)。置中後資料只在 \(n-1\) 維的空間中變動。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>n−1＝9</strong>：置中後資料只占 9 維；<strong>25</strong>：變數數 p，取較小者。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>The first principal component loading vector for three variables has \(\phi_{11}=0.6\), \(\phi_{31}=0\), and \(\phi_{21}&lt;0\).</p>
 <p>Determine \(\phi_{21}\).</p>
 <div class="opts">
 <p>(A) −0.8</p>
@@ -286,7 +301,9 @@
 <p>(C) −0.6</p>
 <p>(D) 0.8</p>
 <p>(E) −0.64</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個變數的第一主成分載荷 \(\phi_{11}=0.6\)、\(\phi_{31}=0\)、\(\phi_{21}&lt;0\)，求 \(\phi_{21}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平方和為 1：\(\phi_{21}^2=1-0.36=0.64\)，取負號 \(-0.8\)。(B) 是用「總和為 1」的錯誤條件。</p></div></div></article></div></section><section class="unit" id="s2"><h2>17.2 雙標圖</h2><p><strong>雙標圖</strong>（biplot）把兩樣東西畫在同一張圖上：</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個變數的第一主成分載荷 \(\phi_{11}=0.6\)、\(\phi_{31}=0\)、\(\phi_{21}&lt;0\)，求 \(\phi_{21}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平方和為 1：\(\phi_{21}^2=1-0.36=0.64\)，取負號 \(-0.8\)。(B) 是用「總和為 1」的錯誤條件。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6、0</strong>：已知的兩個載荷；平方和為 1，剩 0.64。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>17.2 雙標圖</h2><p><strong>雙標圖</strong>（biplot）把兩樣東西畫在同一張圖上：</p>
 <ul>
 <li><strong>點</strong>：每筆觀察在前兩個主成分的分數 \((z_{i1},z_{i2})\)（下方與左方的刻度）。</li>
 <li><strong>箭頭</strong>：每個變數在前兩個主成分的載荷 \((\phi_{j1},\phi_{j2})\)（上方與右方的刻度）。</li>
@@ -432,7 +449,10 @@
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>42.00</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>三個主成分全部用上，近似是精確的：\(x_{i1}=\sum_mz_{im}\phi_{1m}\)。</p>
 <p><strong>反推 \(\phi_{13}\)</strong>：\((-0.97932)(-37.1131)+(0.03669)(15.4973)+\phi_{13}(14.6442)=34\)，即 \(36.9142+14.6442\phi_{13}=34\)，\(\phi_{13}=-0.19900\)。</p>
 <p><strong>算 \(x_{51}\)</strong>：\((-0.97932)(-46.5435)+(0.03669)(-14.2271)+(-0.19900)(15.3719)=45.581-0.522-3.059=42.00\)。</p>
-<p>（題目的載荷表中，每一列是一個主成分，所以 \(X_1\) 在三個主成分的載荷是第一欄。）</p></div></div></article><article class="exercise" id="q17-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.13 題</b><small>・講義 p.320・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #37] Analysts W, X, Y, and Z are each performing principal components analysis on the same data set with three variables. They use different programs with their default settings and discover that they have different factor loadings for the first principal component. Their loadings are:</p>
+<p>（題目的載荷表中，每一列是一個主成分，所以 \(X_1\) 在三個主成分的載荷是第一欄。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>34</strong>：\(x_{41}\)，用來反推 \(\phi_{13}\)；<strong>−37.1131、15.4973、14.6442</strong>：第四筆的分數。</li>
+<li><strong>−0.97932、0.03669</strong>：\(X_1\) 在 \(Z_1\)、\(Z_2\) 的載荷。</li>
+</ul></div></div></article><article class="exercise" id="q17-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.13 題</b><small>・講義 p.320・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #37] Analysts W, X, Y, and Z are each performing principal components analysis on the same data set with three variables. They use different programs with their default settings and discover that they have different factor loadings for the first principal component. Their loadings are:</p>
 <table>
 <thead>
 <tr>
@@ -499,7 +519,9 @@
 <p>(C) 1.5</p>
 <p>(D) −0.7</p>
 <p>(E) 3.5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>用兩個主成分，某觀察分數 \(z_1=3\)、\(z_2=-1\)。\(X_2\) 的載荷 \(\phi_{21}=0.5\)、\(\phi_{22}=0.7\)。求該觀察 \(X_2\)（已置中）的近似值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x\approx z_1\phi_{21}+z_2\phi_{22}=1.5-0.7=0.8\)。(A) 正負號錯；(C) 只用了第一個主成分。</p></div></div></article><article class="exercise concept-q" id="qC17-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine when the principal component approximation \(x_{ij}\approx\sum_{m=1}^Mz_{im}\phi_{jm}\) is exact for every observation.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>用兩個主成分，某觀察分數 \(z_1=3\)、\(z_2=-1\)。\(X_2\) 的載荷 \(\phi_{21}=0.5\)、\(\phi_{22}=0.7\)。求該觀察 \(X_2\)（已置中）的近似值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x\approx z_1\phi_{21}+z_2\phi_{22}=1.5-0.7=0.8\)。(A) 正負號錯；(C) 只用了第一個主成分。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3、−1</strong>：兩個分數；<strong>0.5、0.7</strong>：\(X_2\) 在兩個主成分的載荷。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine when the principal component approximation \(x_{ij}\approx\sum_{m=1}^Mz_{im}\phi_{jm}\) is exact for every observation.</p>
 <div class="opts">
 <p>(A) When \(M=1\)</p>
 <p>(B) When the variables are standardized</p>
@@ -529,7 +551,9 @@
 <p>(C) \((4,3)\)</p>
 <p>(D) \((3,4)\)</p>
 <p>(E) \((6.25,8.33)\)</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>只用第一主成分（載荷 \((0.8,0.6)\)），某觀察分數 5。這筆（已置中）觀察的近似值是？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x_j\approx z_1\phi_{j1}\)：\((5\times0.8,5\times0.6)=(4,3)\)。(E) 是除以載荷。</p></div></div></article></div></section><section class="unit" id="s4"><h2>17.4 標準化</h2><p>線性迴歸中，變數乘上常數只會讓係數除以同一個常數，預測不變。<strong>PCA 不是這樣</strong>：變數放大，變異數變大，PCA 為了最大化變異數，會把載荷集中在它身上。</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>只用第一主成分（載荷 \((0.8,0.6)\)），某觀察分數 5。這筆（已置中）觀察的近似值是？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x_j\approx z_1\phi_{j1}\)：\((5\times0.8,5\times0.6)=(4,3)\)。(E) 是除以載荷。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5</strong>：分數；<strong>0.8、0.6</strong>：載荷，分數乘載荷還原。</li>
+</ul></div></div></article></div></section><section class="unit" id="s4"><h2>17.4 標準化</h2><p>線性迴歸中，變數乘上常數只會讓係數除以同一個常數，預測不變。<strong>PCA 不是這樣</strong>：變數放大，變異數變大，PCA 為了最大化變異數，會把載荷集中在它身上。</p>
 <ul>
 <li>變數單位不同（例如金額與年齡）時，通常把每個變數<strong>標準化</strong>（除以標準差，變異數變成 1）。</li>
 <li>如果所有變數單位相同、而且變異數的差別本身有意義，可以不標準化。</li>
@@ -592,7 +616,9 @@
 <p>(C) 35</p>
 <p>(D) 3</p>
 <p>(E) 100</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個變數變異數 100、4、1，做 PCA 前先標準化。PVE 分母的總變異數是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>標準化後每個變數變異數 1，總和 \(=p=3\)。(A) 是未標準化的總變異數。</p></div></div></article><article class="exercise concept-q" id="qC17-4-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.4-4</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Two centered, uncorrelated variables have variances 9 and 1. PCA is performed without scaling.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個變數變異數 100、4、1，做 PCA 前先標準化。PVE 分母的總變異數是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>標準化後每個變數變異數 1，總和 \(=p=3\)。(A) 是未標準化的總變異數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：標準化後每個變數變異數 1，共 3 個。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-4-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.4-4</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>Two centered, uncorrelated variables have variances 9 and 1. PCA is performed without scaling.</p>
 <p>Determine the proportion of variance explained by the first principal component.</p>
 <div class="opts">
 <p>(A) 0.5</p>
@@ -600,7 +626,9 @@
 <p>(C) 1.0</p>
 <p>(D) 0.1</p>
 <p>(E) 0.9</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個已置中、不相關的變數，變異數 9 與 1，不標準化做 PCA。第一主成分的 PVE 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>不相關時主成分就是原變數本身，第一主成分是變異數 9 的 \(X_1\)，PVE \(=9/10\)。標準化後兩者變異數都是 1，PVE 變成 0.5（(A)）。</p></div></div></article></div></section><section class="unit" id="s5"><h2>17.5 解釋變異比例與陡坡圖</h2><h3>一、公式</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個已置中、不相關的變數，變異數 9 與 1，不標準化做 PCA。第一主成分的 PVE 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>不相關時主成分就是原變數本身，第一主成分是變異數 9 的 \(X_1\)，PVE \(=9/10\)。標準化後兩者變異數都是 1，PVE 變成 0.5（(A)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9、1</strong>：兩個變數的變異數；不相關時主成分就是原變數。</li>
+</ul></div></div></article></div></section><section class="unit" id="s5"><h2>17.5 解釋變異比例與陡坡圖</h2><h3>一、公式</h3>
 <p>總變異數（已置中）：
 \[\sum_{j=1}^p\mathrm{Var}(X_j)=\sum_{j=1}^p\frac1n\sum_{i=1}^nx_{ij}^2 .\tag{17.2}\]
 標準化時每個變數變異數 1，總變異數 \(=p\)。</p>
@@ -701,7 +729,10 @@
 \(z_1=-0.4079-0.5+0.5=-0.4079\)；\(z_2=-0.4079-0.5-0.5=-1.4079\)；\(z_3=-0.4079+0.5-0.5=-0.4079\)；\(z_4=1.2245+0.5+0.5=2.2245\)。</p>
 <p><strong>變異數</strong>：\(\frac{0.1664+1.9823+0.1664+4.9485}{4}=1.8159\)。</p>
 <p><strong>總變異數</strong>：已標準化，三個變數各 1，共 3。</p>
-<p>PVE \(=1.8159/3=60.5\%\)。</p></div></div></article><article class="exercise" id="q17-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.15 題</b><small>・講義 p.321・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #6] Consider the following statements:</p>
+<p>PVE \(=1.8159/3=60.5\%\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.707、−0.500、−0.500</strong>：載荷，乘上每筆標準化後的三個值得分數。</li>
+<li><strong>÷4</strong>：4 筆資料的平均平方；<strong>3</strong>：三個標準化變數的總變異數。</li>
+</ul></div></div></article><article class="exercise" id="q17-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 17.15 題</b><small>・講義 p.321・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #6] Consider the following statements:</p>
 <div class="items">
 <p>I. The proportion of variance explained by an additional principal component never decreases as more principal components are added.</p>
 <p>II. The cumulative proportion of variance explained never decreases as more principal components are added.</p>
@@ -764,7 +795,9 @@ Determine which of the following plots of cumulative proportional variance is pr
 <p>(C) 0.15</p>
 <p>(D) 1.33</p>
 <p>(E) 0.60</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 筆已置中的資料，所有元素的平方和 40，第一主成分分數的平方和 30。求第一主成分的 PVE。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{30/5}{40/5}=0.75\)，\(1/n\) 相消。(D) 分子分母顛倒。</p></div></div></article><article class="exercise concept-q" id="qC17-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>The PVEs of the first four principal components are 0.45, 0.30, 0.15, and 0.10.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 筆已置中的資料，所有元素的平方和 40，第一主成分分數的平方和 30。求第一主成分的 PVE。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{30/5}{40/5}=0.75\)，\(1/n\) 相消。(D) 分子分母顛倒。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>30、40</strong>：分數平方和與資料平方和；<strong>5</strong>：筆數，分子分母相消。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>The PVEs of the first four principal components are 0.45, 0.30, 0.15, and 0.10.</p>
 <p>Determine the minimum number of components needed to explain at least 85% of the variance.</p>
 <div class="opts">
 <p>(A) 1</p>
@@ -804,7 +837,9 @@ Determine which of the following plots of cumulative proportional variance is pr
 <p>(C) 2/3, 1/3, 0</p>
 <p>(D) 1/2, 1/2, 0</p>
 <p>(E) 2/3, 0, 1/3</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個標準化變數，\(X_1\) 與 \(X_2\) 完全相關（\(r=1\)），\(X_3\) 與兩者都不相關。三個主成分的 PVE 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X_1+X_2\) 的方向變異數 2（載荷 \((0.707,0.707,0)\)），\(X_3\) 方向變異數 1，\(X_1-X_2\) 方向變異數 0。總變異數 3，PVE 為 2/3、1/3、0。(E) 的順序錯：PVE 必須遞減。</p></div></div></article><article class="exercise concept-q" id="qC17-5-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.5-6</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>PCA on four standardized variables gives eigenvalues 2.4, 1.0, 0.4, and 0.2.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個標準化變數，\(X_1\) 與 \(X_2\) 完全相關（\(r=1\)），\(X_3\) 與兩者都不相關。三個主成分的 PVE 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(X_1+X_2\) 的方向變異數 2（載荷 \((0.707,0.707,0)\)），\(X_3\) 方向變異數 1，\(X_1-X_2\) 方向變異數 0。總變異數 3，PVE 為 2/3、1/3、0。(E) 的順序錯：PVE 必須遞減。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、1、0</strong>：三個方向的變異數（兩個完全相關的變數合成一個方向）；<strong>3</strong>：總變異數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-5-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.5-6</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>PCA on four standardized variables gives eigenvalues 2.4, 1.0, 0.4, and 0.2.</p>
 <p>Calculate the cumulative PVE of the first two principal components.</p>
 <div class="opts">
 <p>(A) 0.60</p>
@@ -812,7 +847,9 @@ Determine which of the following plots of cumulative proportional variance is pr
 <p>(C) 0.25</p>
 <p>(D) 3.4</p>
 <p>(E) 0.90</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四個標準化變數的 PCA，特徵值 2.4、1.0、0.4、0.2。求前兩個主成分的累積 PVE。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>總變異數 \(p=4\)；\((2.4+1.0)/4=0.85\)。(A) 只有第一個。</p></div></div></article><article class="exercise concept-q" id="qC17-5-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.5-7</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Two standardized variables have correlation 0.6.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四個標準化變數的 PCA，特徵值 2.4、1.0、0.4、0.2。求前兩個主成分的累積 PVE。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>總變異數 \(p=4\)；\((2.4+1.0)/4=0.85\)。(A) 只有第一個。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2.4、1.0</strong>：前兩個特徵值；<strong>4</strong>：四個標準化變數的總變異數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC17-5-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C17.5-7</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Two standardized variables have correlation 0.6.</p>
 <p>Calculate the PVE of the first principal component.</p>
 <div class="opts">
 <p>(A) 0.6</p>
@@ -820,7 +857,9 @@ Determine which of the following plots of cumulative proportional variance is pr
 <p>(C) 0.36</p>
 <p>(D) 0.8</p>
 <p>(E) 0.64</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個標準化變數的相關係數 0.6，第一主成分的 PVE 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>相關矩陣 \(\begin{pmatrix}1&amp;0.6\\0.6&amp;1\end{pmatrix}\) 的特徵值 \(1\pm0.6\)，即 1.6 與 0.4，載荷 \((0.707,\pm0.707)\)。PVE \(=1.6/2=0.8\)。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（7 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q17-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.2 題</b><small>・講義 p.315・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-S19:41] You are reviewing a dataset with 100 observations in four variables: \(X_1\), \(X_2\), \(X_3\), and \(X_4\). You analyze this data using two principal components:
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個標準化變數的相關係數 0.6，第一主成分的 PVE 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>相關矩陣 \(\begin{pmatrix}1&amp;0.6\\0.6&amp;1\end{pmatrix}\) 的特徵值 \(1\pm0.6\)，即 1.6 與 0.4，載荷 \((0.707,\pm0.707)\)。PVE \(=1.6/2=0.8\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1±0.6</strong>：相關矩陣的特徵值；<strong>2</strong>：總變異數。</li>
+</ul></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（7 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q17-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.2 題</b><small>・講義 p.315・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-S19:41] You are reviewing a dataset with 100 observations in four variables: \(X_1\), \(X_2\), \(X_3\), and \(X_4\). You analyze this data using two principal components:
 \[Z_1=\phi_{11}X_1+\phi_{21}X_2+\phi_{31}X_3+\phi_{41}X_4,\qquad Z_2=\phi_{12}X_1+\phi_{22}X_2+\phi_{32}X_3+\phi_{42}X_4\]
 You are given the following statements:</p>
 <div class="items">
@@ -847,7 +886,9 @@ You are given the following statements:</p>
 <p>Calculate the first principal component's loading on the first variable, assuming that it is positive.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個變數的 PCA，平均都是 0。某觀察 \(X_1=4\)、\(X_2=10\)，第一主成分分數 8。假設第一主成分在第一個變數的載荷為正，求它。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.8975</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\phi_2=\pm\sqrt{1-\phi_1^2}\)。\(4\phi_1+10\phi_2=8\)，所以 \(10\phi_2=8-4\phi_1\)，兩邊平方：
 \[100(1-\phi_1^2)=64-64\phi_1+16\phi_1^2\ \Longrightarrow\ 116\phi_1^2-64\phi_1-36=0 .\]
 \(\phi_1=\frac{64\pm\sqrt{64^2+4(116)(36)}}{232}=\frac{64\pm144.22}{232}\)，取正根 0.8975。</p>
-<p>檢查：\(\phi_2=\sqrt{1-0.8055}=0.4410\)，\(4(0.8975)+10(0.4410)=8.0\)。</p></div></div></article><article class="exercise" id="q17-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.6 題</b><small>・講義 p.316・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>In a principal components analysis, there are 2 variables. The loading of the first principal component on the first variable is −0.6 and the loading of the first principal component on the second variable is positive. The variables have been centered at 0.</p>
+<p>檢查：\(\phi_2=\sqrt{1-0.8055}=0.4410\)，\(4(0.8975)+10(0.4410)=8.0\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、10</strong>：觀察值；<strong>8</strong>：分數；<strong>\(\sqrt{1-\phi_1^2}\)</strong>：另一個載荷，平方和為 1。</li>
+</ul></div></div></article><article class="exercise" id="q17-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.6 題</b><small>・講義 p.316・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>In a principal components analysis, there are 2 variables. The loading of the first principal component on the first variable is −0.6 and the loading of the first principal component on the second variable is positive. The variables have been centered at 0.</p>
 <p>For the observation \((0.4,x_2)\), the first principal component score is 0.12.</p>
 <p>Determine \(x_2\).</p>
 <div class="opts">
@@ -859,7 +900,9 @@ You are given the following statements:</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個變數的 PCA，第一主成分在第一個變數的載荷是 \(-0.6\)，在第二個變數的載荷為正，變數已置中。觀察 \((0.4,x_2)\) 的第一主成分分數是 0.12。求 \(x_2\)。</p>
 <div class="opts">
 <p>(A) 0.25　(B) 0.30　(C) 0.35　(D) 0.40　(E) 0.45</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第二個載荷 \(\sqrt{1-0.36}=0.8\)。\(-0.6(0.4)+0.8x_2=0.12\)，\(x_2=0.36/0.8=0.45\)。</p></div></div></article><article class="exercise" id="q17-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.11 題</b><small>・講義 p.319・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are performing a principal components analysis of three variables, \(X_1\), \(X_2\), and \(X_3\). Their loadings on two principal components \(Z_1\) and \(Z_2\) are</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第二個載荷 \(\sqrt{1-0.36}=0.8\)。\(-0.6(0.4)+0.8x_2=0.12\)，\(x_2=0.36/0.8=0.45\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.6、0.8</strong>：兩個載荷（\(\sqrt{1-0.36}\)）；<strong>0.4、0.12</strong>：\(x_1\) 與分數。</li>
+</ul></div></div></article><article class="exercise" id="q17-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.11 題</b><small>・講義 p.319・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are performing a principal components analysis of three variables, \(X_1\), \(X_2\), and \(X_3\). Their loadings on two principal components \(Z_1\) and \(Z_2\) are</p>
 <table>
 <thead>
 <tr>
@@ -887,7 +930,9 @@ You are given the following statements:</p>
 <p>The scores of the third observation on the two components are, in order, −22.5603 and −45.9338.</p>
 <p>Calculate an approximation of the third observation of \(X_1\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三個變數 X1、X2、X3 的 PCA，兩個主成分的載荷：</p>
 <p>第三筆觀察在兩個主成分的分數依序是 −22.5603、−45.9338。求第三筆觀察 \(X_1\) 的近似值。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>7.50</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x_{31}\approx(-22.5603)(-0.85956)+(-45.9338)(0.25890)=19.392-11.892=7.50\)。</p></div></div></article><article class="exercise" id="q17-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.16 題</b><small>・講義 p.321・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F19:41] You are given:</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>7.50</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x_{31}\approx(-22.5603)(-0.85956)+(-45.9338)(0.25890)=19.392-11.892=7.50\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−22.5603、−45.9338</strong>：第三筆的兩個分數；<strong>−0.85956、0.25890</strong>：\(X_1\) 在兩個主成分的載荷。</li>
+</ul></div></div></article><article class="exercise" id="q17-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.16 題</b><small>・講義 p.321・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F19:41] You are given:</p>
 <div class="items">
 <p>(i) A data set contains 500 observations for five predictor variables \(\{X_1,X_2,X_3,X_4,X_5\}\).</p>
 <p>(ii) Each predictor has been standardized to have mean 0 and standard deviation 1.</p>
@@ -911,7 +956,9 @@ You are given the following statements:</p>
 <p>(E) 至少 0.50</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一主成分的變異數 \(=750/500=1.5\)。PVE \(=1.5/4=0.375\)。</p>
-<p>（題目說標準化的 5 個變數總變異數是 4，其實應該是 5；若用 5，PVE 是 0.30，仍落在 (C)。照題目給的數字作答。）</p></div></div></article><article class="exercise" id="q17-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.18 題</b><small>・講義 p.323・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>You are given the following four observations for two variables:</p>
+<p>（題目說標準化的 5 個變數總變異數是 4，其實應該是 5；若用 5，PVE 是 0.30，仍落在 (C)。照題目給的數字作答。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>750、500</strong>：分數平方和與筆數，第一主成分的變異數 1.5；<strong>4</strong>：題目給的總變異數。</li>
+</ul></div></div></article><article class="exercise" id="q17-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.18 題</b><small>・講義 p.323・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>You are given the following four observations for two variables:</p>
 <table>
 <thead>
 <tr>
@@ -935,7 +982,9 @@ You are given the following statements:</p>
 <p>The first principal component has loadings of 0.973402 on \(X_1\) and 0.229106 on \(X_2\).</p>
 <p>Calculate the proportion of variance explained by the first principal component.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四筆觀察、兩個變數：\((-2,1)\)、\((-1,-2)\)、\((-1,0)\)、\((4,1)\)。第一主成分載荷 \(X_1\) 0.973402、\(X_2\) 0.229106。求第一主成分的解釋變異比例。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.8194</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩個變數的平均都是 0，已置中。</p>
 <p>分數：\(-1.717698\)、\(-1.431614\)、\(-0.973402\)、\(4.122714\)，平方和 22.9443。資料的平方和 \(4+1+1+16+1+4+0+1=28\)。</p>
-<p>PVE \(=22.9443/28=0.8194\)。</p></div></div></article><article class="exercise" id="q17-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.19 題</b><small>・講義 p.323・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #30] Sarah is applying principal component analysis to a large data set with four variables. Loadings for the first four principal components are estimated.</p>
+<p>PVE \(=22.9443/28=0.8194\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.973402、0.229106</strong>：載荷；<strong>28</strong>：四筆資料所有座標的平方和（已置中）。</li>
+</ul></div></div></article><article class="exercise" id="q17-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 17.19 題</b><small>・講義 p.323・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #30] Sarah is applying principal component analysis to a large data set with four variables. Loadings for the first four principal components are estimated.</p>
 <p>Determine which of the following statements is/are true with respect to the loadings.</p>
 <div class="items">
 <p>I. The loadings are unique.</p>

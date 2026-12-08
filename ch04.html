@@ -158,17 +158,26 @@
 <p>(iii) \(\sum_{i=1}^{25}(y_i-\bar y)^2=40\)</p>
 </div>
 <p>Calculate the \(F\) statistic for the model.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>線性迴歸 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\)，已知 25 筆觀察、\(\sum(y_i-\hat y_i)^2=30\)、\(\sum(y_i-\bar y)^2=40\)。求模型的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{3,21}=2.333\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=30\)、Total SS \(=40\)，所以 Regression SS \(=10\)。\(k=3\)，誤差自由度 \(25-3-1=21\)。
-\[F_{3,21}=\frac{10/3}{30/21}=\frac{3.333}{1.4286}=2.333 .\]</p></div></div></article><article class="exercise" id="q4-2"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.2 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-82-94:10] A sample of size 20 is fitted to a linear regression model of the form
+\[F_{3,21}=\frac{10/3}{30/21}=\frac{3.333}{1.4286}=2.333 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>30</strong>：Error SS；<strong>40</strong>：Total SS，相減得 Regression SS 10。</li>
+<li><strong>3、21</strong>：分子自由度 k，分母自由度 \(25-3-1\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-2"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.2 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-82-94:10] A sample of size 20 is fitted to a linear regression model of the form
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\beta_5x_{i5}+\varepsilon_i\]
 The resulting \(F\) ratio used to test the hypothesis \(H_0:\beta_1=\beta_2=\beta_3=\beta_4=\beta_5=0\) is equal to 21.</p>
 <p>Determine \(R^2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（舊考題 120-82-94:10）以 20 筆樣本配適 \(y_i=\beta_0+\beta_1x_{i1}+\cdots+\beta_5x_{i5}+\varepsilon_i\)，檢定 \(H_0:\beta_1=\cdots=\beta_5=0\) 的 \(F\) 比為 21。求 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(R^2=15/17=0.882\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k=5\)，誤差自由度 \(20-6=14\)。由 \(F=\dfrac{n-k-1}{k}\cdot\dfrac{R^2}{1-R^2}\)：
 \[21=\frac{14}{5}\cdot\frac{R^2}{1-R^2}\ \Rightarrow\ \frac{R^2}{1-R^2}=7.5\ \Rightarrow\ R^2=\frac{7.5}{8.5}=\frac{15}{17}=0.882 .\]
-也可以直接用 \(R^2=\dfrac{kF}{kF+n-k-1}=\dfrac{105}{105+14}=\dfrac{15}{17}\)。</p></div></div></article><article class="exercise" id="q4-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.8 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A linear regression model with 22 observations is fitted as \(\hat y_i=-2+2.5x_i\). You are given \(R^2=0.9\).</p>
+也可以直接用 \(R^2=\dfrac{kF}{kF+n-k-1}=\dfrac{105}{105+14}=\dfrac{15}{17}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>21</strong>：整體 F；<strong>14、5</strong>：\(n-k-1=20-6\) 與 k。</li>
+</ul></div></div></article><article class="exercise" id="q4-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.8 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A linear regression model with 22 observations is fitted as \(\hat y_i=-2+2.5x_i\). You are given \(R^2=0.9\).</p>
 <p>Determine the width of the shortest symmetric 90% confidence interval for \(\beta_1\), the coefficient of \(X\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 22 筆觀察配適 \(\hat y_i=-2+2.5x_i\)，\(R^2=0.9\)。求 \(X\) 的係數 \(\beta_1\) 最短對稱 90% 信賴區間的寬度。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(0.643\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>題目沒有給標準誤，要從 \(R^2\) 經過 \(F\) 再到 \(t\) 反推。</p>
 <p><strong>第一步：\(F\)。</strong> \(F_{1,20}=\dfrac{20}{1}\cdot\dfrac{0.9}{0.1}=180\)。
 <strong>第二步：\(t\)。</strong> 簡單迴歸 \(F=t^2\)，\(|t|=\sqrt{180}=13.416\)。
 <strong>第三步：標準誤。</strong> \(t=b_1/s_{b_1}\)，所以 \(s_{b_1}=2.5/13.416=0.18634\)。
-<strong>第四步：區間寬度。</strong> 90% 雙尾用 \(t_{0.05,20}=1.725\)，寬度 \(=2\times1.725\times0.18634=0.643\)。</p></div></div></article><article class="exercise" id="q4-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.10 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-F89:4] You are studying the average return on sales as a function of the number of firms in an industry. You have collected data for 1969–88 (20 years) and performed a two-variable regression of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\). You have obtained the following summary statistics from these data:
+<strong>第四步：區間寬度。</strong> 90% 雙尾用 \(t_{0.05,20}=1.725\)，寬度 \(=2\times1.725\times0.18634=0.643\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20</strong>：\(22-2\)；<strong>0.9</strong>：\(R^2\)，先換成 F 再開根號得 |t|。</li>
+<li><strong>2.5</strong>：配適式的斜率 \(b_1\)，除以 |t| 得標準誤。</li>
+<li><strong>1.725</strong>：\(t_{20}\) 的 95% 分位數（雙尾 90%）。</li>
+</ul></div></div></article><article class="exercise" id="q4-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.10 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-F89:4] You are studying the average return on sales as a function of the number of firms in an industry. You have collected data for 1969–88 (20 years) and performed a two-variable regression of the form \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\). You have obtained the following summary statistics from these data:
 \[\sum x_i=4860\qquad\sum y_i=2.452\qquad\sum x_iy_i=539.309\]
 \[\sum x_i^2=1{,}330{,}224\qquad\sum y_i^2=0.341804\]
 The \(F\) ratio is 19.45. Determine the upper bound of the shortest 95-percent confidence interval for the regression coefficient \(\beta_1\).</p>
@@ -186,7 +195,11 @@ The \(F\) ratio is 19.45. Determine the upper bound of the shortest 95-percent c
 \[S_{xx}=1{,}330{,}224-\frac{4860^2}{20}=149{,}244 .\]
 \(b_1=-56.527/149{,}244=-0.00037876\)。</p>
 <p><strong>第二步：由 \(F\) 得標準誤。</strong> \(|t|=\sqrt{19.45}=4.410\)，\(s_{b_1}=|b_1|/4.410=0.00008588\)。</p>
-<p><strong>第三步：區間。</strong> \(t_{0.025,18}=2.101\)，上限 \(=-0.00037876+2.101\times0.00008588=-0.000198\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>也可以用 \(\sum y_i^2\) 算 Error SS 再算標準誤，結果相同；用 \(F\) 反推比較快。</p></div></div></article><article class="exercise" id="q4-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.15 題</b><small>・講義 p.65・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following excerpt from an ANOVA table for a regression:</p>
+<p><strong>第三步：區間。</strong> \(t_{0.025,18}=2.101\)，上限 \(=-0.00037876+2.101\times0.00008588=-0.000198\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4860、2.452、20</strong>：\(\sum x\)、\(\sum y\)、n；<strong>539.309、1,330,224</strong>：\(\sum xy\)、\(\sum x^2\)。</li>
+<li><strong>19.45</strong>：題目給的 F；簡單迴歸 \(|t|=\sqrt F\)。</li>
+<li><strong>2.101</strong>：\(t_{18}\) 的 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>也可以用 \(\sum y_i^2\) 算 Error SS 再算標準誤，結果相同；用 \(F\) 反推比較快。</p></div></div></article><article class="exercise" id="q4-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.15 題</b><small>・講義 p.65・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following excerpt from an ANOVA table for a regression:</p>
 <table>
 <thead>
 <tr>
@@ -224,7 +237,10 @@ The \(F\) ratio is 19.45. Determine the upper bound of the shortest 95-percent c
 <p>Determine the regression sum of squares.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>迴歸的 ANOVA 表節錄：迴歸自由度 4，\(F\) 值 20.79；總和自由度 22、平方和 14,230。求迴歸平方和。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(11{,}698\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>誤差自由度 \(=22-4=18\)。用 \(R^2=\dfrac{kF}{kF+(n-k-1)}\)：
 \[R^2=\frac{4\times20.79}{4\times20.79+18}=\frac{83.16}{101.16}=0.82206 .\]
 Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p>
-<p>驗算：Error SS \(=14{,}230-11{,}698=2{,}532\)，\(F=\dfrac{11{,}698/4}{2{,}532/18}=\dfrac{2924.5}{140.67}=20.79\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>總和的自由度是 \(n-1=22\)，所以 \(n=23\)；誤差自由度用 \(22-4\)，不是 \(23-4\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（13 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC4-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a linear regression with \(k\) explanatory variables, an intercept, \(n\) observations and normal errors, determine which of the following statements about the overall \(F\) test is/are true.</p>
+<p>驗算：Error SS \(=14{,}230-11{,}698=2{,}532\)，\(F=\dfrac{11{,}698/4}{2{,}532/18}=\dfrac{2924.5}{140.67}=20.79\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4、20.79</strong>：迴歸自由度與 F；<strong>22−4</strong>：誤差自由度 18。</li>
+<li><strong>14,230</strong>：Total SS，乘 \(R^2\) 得 Regression SS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>總和的自由度是 \(n-1=22\)，所以 \(n=23\)；誤差自由度用 \(22-4\)，不是 \(23-4\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（13 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC4-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a linear regression with \(k\) explanatory variables, an intercept, \(n\) observations and normal errors, determine which of the following statements about the overall \(F\) test is/are true.</p>
 <div class="items">
 <p>I. It tests \(H_0:\beta_1=\beta_2=\cdots=\beta_k=0\).</p>
 <p>II. \(H_0\) is rejected when \(F\) is either very small or very large.</p>
@@ -342,7 +358,9 @@ Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p
 <p>(C) 11.0</p>
 <p>(D) 7.5</p>
 <p>(E) 3.33</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>44 筆觀察、3 個解釋變數加截距，Regression SS \(=300\)、Error SS \(=400\)。求整體 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\frac{300/3}{400/40}=10\)。(B) 是平方和直接相除；(C) 用了自由度 44。</p></div></div></article><article class="exercise concept-q" id="qC4-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A regression with 2 predictors and an intercept is fitted to 33 observations, and \(R^2=0.6\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>44 筆觀察、3 個解釋變數加截距，Regression SS \(=300\)、Error SS \(=400\)。求整體 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\frac{300/3}{400/40}=10\)。(B) 是平方和直接相除；(C) 用了自由度 44。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>300、3</strong>：Regression SS 與 k；<strong>400、40</strong>：Error SS 與 \(44-3-1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A regression with 2 predictors and an intercept is fitted to 33 observations, and \(R^2=0.6\).</p>
 <p>Calculate the \(F\) statistic for testing that all slopes are 0.</p>
 <div class="opts">
 <p>(A) 1.5</p>
@@ -350,7 +368,9 @@ Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p
 <p>(C) 22.5</p>
 <p>(D) 21.75</p>
 <p>(E) 15.0</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>33 筆觀察、2 個解釋變數加截距，\(R^2=0.6\)。求整體 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{n-k-1}{k}\cdot\frac{R^2}{1-R^2}=\frac{30}{2}(1.5)=22.5\)。(B) 漏除 \(k\)。</p></div></div></article><article class="exercise concept-q" id="qC4-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-9</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A regression with 4 predictors and an intercept is fitted to 45 observations. The overall \(F\) statistic is 5.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>33 筆觀察、2 個解釋變數加截距，\(R^2=0.6\)。求整體 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{n-k-1}{k}\cdot\frac{R^2}{1-R^2}=\frac{30}{2}(1.5)=22.5\)。(B) 漏除 \(k\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>30</strong>：\(33-2-1\)；<strong>2</strong>：k；<strong>1.5</strong>：\(0.6/0.4\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-9</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A regression with 4 predictors and an intercept is fitted to 45 observations. The overall \(F\) statistic is 5.</p>
 <p>Calculate \(R^2\).</p>
 <div class="opts">
 <p>(A) 0.111</p>
@@ -358,7 +378,9 @@ Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p
 <p>(C) 0.2</p>
 <p>(D) 0.333</p>
 <p>(E) 0.308</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>45 筆觀察、4 個解釋變數加截距，整體 \(F=5\)。求 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(R^2=\frac{kF}{kF+n-k-1}=\frac{20}{20+40}=0.333\)。</p></div></div></article><article class="exercise concept-q" id="qC4-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a simple linear regression, the \(t\) statistic for the slope is 3.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>45 筆觀察、4 個解釋變數加截距，整體 \(F=5\)。求 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(R^2=\frac{kF}{kF+n-k-1}=\frac{20}{20+40}=0.333\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20</strong>：\(kF=4\times5\)；<strong>40</strong>：\(45-4-1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a simple linear regression, the \(t\) statistic for the slope is 3.</p>
 <p>Determine the overall \(F\) statistic.</p>
 <div class="opts">
 <p>(A) 3</p>
@@ -366,7 +388,9 @@ Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p
 <p>(C) 1.73</p>
 <p>(D) 6</p>
 <p>(E) It depends on \(n\)</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單迴歸斜率的 \(t\) 統計量是 3，整體 \(F\) 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k=1\) 時 \(F=t^2=9\)，與 \(n\) 無關。</p></div></div></article><article class="exercise concept-q" id="qC4-1-11"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-11</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>The 97.5th percentile of the \(t\) distribution with 20 degrees of freedom is 2.086.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單迴歸斜率的 \(t\) 統計量是 3，整體 \(F\) 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k=1\) 時 \(F=t^2=9\)，與 \(n\) 無關。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：斜率的 t；簡單迴歸只有一個斜率，所以 \(F=t^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-1-11"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-11</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>The 97.5th percentile of the \(t\) distribution with 20 degrees of freedom is 2.086.</p>
 <p>Determine the 5% critical value of the \(F\) distribution with 1 and 20 degrees of freedom.</p>
 <div class="opts">
 <p>(A) 2.086</p>
@@ -374,7 +398,9 @@ Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p
 <p>(C) 4.172</p>
 <p>(D) 2.976</p>
 <p>(E) 4.351</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(t_{20}\) 的第 97.5 百分位數是 2.086。求 \(F_{1,20}\) 的 5% 臨界值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F_{1,20}=t_{20}^2\)，\(F\) 的單尾 5% 對應 \(t\) 的雙尾 5%：\(2.086^2=4.351\)。(D) 是用單尾 5% 的 \(t\)（1.725）平方。</p></div></div></article><article class="exercise concept-q" id="qC4-1-12"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-12</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Ten unrelated predictors are each tested separately at the 5% level. Assume the tests are independent.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(t_{20}\) 的第 97.5 百分位數是 2.086。求 \(F_{1,20}\) 的 5% 臨界值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F_{1,20}=t_{20}^2\)，\(F\) 的單尾 5% 對應 \(t\) 的雙尾 5%：\(2.086^2=4.351\)。(D) 是用單尾 5% 的 \(t\)（1.725）平方。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2.086</strong>：\(t_{20}\) 的 97.5% 分位數；F 的單尾 5% 對應 t 的雙尾 5%（兩邊各 2.5%）。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-1-12"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-12</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Ten unrelated predictors are each tested separately at the 5% level. Assume the tests are independent.</p>
 <p>Calculate the probability that at least one of them appears significant.</p>
 <div class="opts">
 <p>(A) 0.401</p>
@@ -382,7 +408,9 @@ Regression SS \(=R^2\times\text{Total SS}=0.82206\times14{,}230=11{,}698\)。</p
 <p>(C) 0.5</p>
 <p>(D) 0.599</p>
 <p>(E) 0.0000</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 個與 \(y\) 無關的變數各自做 5% 檢定（假設獨立），至少一個看起來顯著的機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1-0.95^{10}=0.401\)。這就是要用整體 \(F\) 檢定的原因。(D) 是全部都不顯著的機率。</p></div></div></article><article class="exercise concept-q" id="qC4-1-13"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-13</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Under the null hypothesis that all slopes are 0, determine the expected value of the regression mean square, Regression SS\(/k\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 個與 \(y\) 無關的變數各自做 5% 檢定（假設獨立），至少一個看起來顯著的機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1-0.95^{10}=0.401\)。這就是要用整體 \(F\) 檢定的原因。(D) 是全部都不顯著的機率。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.95</strong>：每個無關變數「不顯著」的機率；<strong>10 次方</strong>：10 個獨立檢定都不顯著。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-1-13"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.1-13</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Under the null hypothesis that all slopes are 0, determine the expected value of the regression mean square, Regression SS\(/k\).</p>
 <div class="opts">
 <p>(A) 0</p>
 <p>(B) \(\sigma^2\)</p>
@@ -474,11 +502,16 @@ Multiple R-squared: 0.82.</p>
 - 完整模型：\(\text{Error SS}_{UR}=3.85^2\times44=652.19\)
 - 受限模型少一個參數，自由度 45：\(\text{Error SS}_R=4.02^2\times45=727.218\)</p>
 <p>\[F_{1,44}=\frac{(727.218-652.19)/1}{652.19/44}=\frac{75.028}{14.823}=5.06 .\]
-\(R^2\) 用不到。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>受限模型的自由度是 45，不是 44。兩個 \(s\) 不能直接相減。</p></div></div></article><article class="exercise" id="q4-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.18 題</b><small>・講義 p.66・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are fitting the following model to 20 observations:
+\(R^2\) 用不到。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3.85、44</strong>：完整模型的殘差標準誤與自由度；<strong>4.02、45</strong>：拿掉 \(x_5\) 後的，自由度多 1。</li>
+<li><strong>平方乘自由度</strong>：還原成 Error SS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>受限模型的自由度是 45，不是 44。兩個 \(s\) 不能直接相減。</p></div></div></article><article class="exercise" id="q4-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.18 題</b><small>・講義 p.66・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are fitting the following model to 20 observations:
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\]
 The error sum of squares for this model is 8. You then constrain \(\beta_3=\beta_4=0\) and perform a regression. The error sum of squares for the constrained model is 10.</p>
 <p>Calculate the \(F\) statistic to test the significance of the variables \(x_3\) and \(x_4\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 20 筆觀察配適 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\)，Error SS \(=8\)。限制 \(\beta_3=\beta_4=0\) 重新迴歸，Error SS \(=10\)。求檢定 \(x_3\)、\(x_4\) 顯著性的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{2,15}=1.875\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=2\)，完整模型誤差自由度 \(20-5=15\)。
-\[F_{2,15}=\frac{(10-8)/2}{8/15}=\frac{1}{0.5333}=1.875 .\]</p></div></div></article><article class="exercise" id="q4-26"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.26 題</b><small>・講義 p.68・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[4-S01:5] A professor ran an experiment in three sections of a psychology course to show that the more digits in a number, the more difficult it is to remember. The following variables were used in a multiple regression:</p>
+\[F_{2,15}=\frac{(10-8)/2}{8/15}=\frac{1}{0.5333}=1.875 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8、10</strong>：完整與受限模型的 Error SS；<strong>2</strong>：限制條件數；<strong>15</strong>：\(20-5\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-26"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.26 題</b><small>・講義 p.68・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[4-S01:5] A professor ran an experiment in three sections of a psychology course to show that the more digits in a number, the more difficult it is to remember. The following variables were used in a multiple regression:</p>
 <ul>
 <li>\(x_1\) = number of digits in the number</li>
 <li>\(x_2\) = 1 if student was in section 1, 0 otherwise</li>
@@ -502,7 +535,9 @@ The error sum of squares for this model is 8. You then constrain \(\beta_3=\beta
 <div class="opts">
 <p>(A) 5.4　(B) 7.3　(C) 7.7　(D) 7.9　(E) 8.3</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 7.71</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>班級是三類的類別變數，用兩個指標表示，要一起檢定：\(q=2\)。完整模型 \(k=4\)，誤差自由度 \(42-5=37\)。
-\[F_{2,37}=\frac{(0.940-0.915)/2}{(1-0.940)/37}=\frac{0.0125}{0.0016216}=7.708 .\]</p></div></div></article><article class="exercise" id="q4-27"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.27 題</b><small>・講義 p.69・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A company is modeling auto collision losses. In addition to two other variables \(x_1\) and \(x_2\), the company is considering territory as a categorical variable. Three binary variables are used for territory: \(x_3\), \(x_4\), \(x_5\). There are 820 observations.</p>
+\[F_{2,37}=\frac{(0.940-0.915)/2}{(1-0.940)/37}=\frac{0.0125}{0.0016216}=7.708 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.940、0.915</strong>：完整與拿掉班級指標的 \(R^2\)；<strong>2</strong>：兩個班級指標；<strong>37</strong>：\(42-5\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-27"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.27 題</b><small>・講義 p.69・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A company is modeling auto collision losses. In addition to two other variables \(x_1\) and \(x_2\), the company is considering territory as a categorical variable. Three binary variables are used for territory: \(x_3\), \(x_4\), \(x_5\). There are 820 observations.</p>
 <p>A regression with all 5 variables and an intercept resulted in an \(F\) statistic of 419. A regression without the 3 territory variables resulted in an \(F\) statistic of 759.</p>
 <p>Determine the \(F\) statistic to test the significance of territory.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>公司建立汽車碰撞損失模型。除了 \(x_1\)、\(x_2\)，還考慮地區這個類別變數，用三個二元變數 \(x_3,x_4,x_5\) 表示。共 820 筆觀察。含 5 個變數與截距的迴歸 \(F\) 統計量為 419；拿掉三個地區變數後的迴歸 \(F\) 統計量為 759。求檢定地區顯著性的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{3,814}\approx67.9\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩個整體 \(F\) 先各自換回 \(R^2\)，再用部分 \(F\) 的 \(R^2\) 形式。</p>
 <p><strong>完整模型：</strong> \(k=5\)，誤差自由度 \(820-6=814\)。
@@ -510,7 +545,11 @@ The error sum of squares for this model is 8. You then constrain \(\beta_3=\beta
 <strong>受限模型：</strong> \(k=2\)，誤差自由度 \(820-3=817\)。
 \[R^2_R=\frac{2\times759}{2\times759+817}=\frac{1518}{2335}=0.65011 .\]
 <strong>部分 \(F\)：</strong> \(q=3\)，
-\[F_{3,814}=\frac{(0.72018-0.65011)/3}{(1-0.72018)/814}=\frac{0.023357}{0.00034376}=67.95 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>兩個整體 \(F\) 的自由度不同，不能直接相減。受限模型的整體 \(F\) 比較大，只是因為它的分子自由度小，不代表模型比較好。</p></div></div></article><article class="exercise" id="q4-32"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.32 題</b><small>・講義 p.71・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a regression model of the form \(y=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3+\beta_4x_4+\varepsilon\) based on 15 observations:</p>
+\[F_{3,814}=\frac{(0.72018-0.65011)/3}{(1-0.72018)/814}=\frac{0.023357}{0.00034376}=67.95 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>419、5、814</strong>：完整模型的 F、k、自由度 \(820-6\)，換成 \(R^2_{UR}\)。</li>
+<li><strong>759、2、817</strong>：受限模型的 F、k、自由度 \(820-3\)，換成 \(R^2_R\)。</li>
+<li><strong>3</strong>：三個地區指標。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>兩個整體 \(F\) 的自由度不同，不能直接相減。受限模型的整體 \(F\) 比較大，只是因為它的分子自由度小，不代表模型比較好。</p></div></div></article><article class="exercise" id="q4-32"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 4.32 題</b><small>・講義 p.71・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a regression model of the form \(y=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3+\beta_4x_4+\varepsilon\) based on 15 observations:</p>
 <div class="items">
 <p>(i) The error sum of squares is 123.</p>
 <p>(ii) If variable \(x_4\) is removed, the error sum of squares is 177.</p>
@@ -527,7 +566,10 @@ The error sum of squares for this model is 8. You then constrain \(\beta_3=\beta
 <p>(A) \(x_4\) 在 10% 不顯著　(B) 10% 顯著、5% 不顯著　(C) 5% 顯著、2% 不顯著　(D) 2% 顯著、1% 不顯著　(E) 1% 顯著</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=1\)，完整模型誤差自由度 \(15-5=10\)。
 \[F_{1,10}=\frac{177-123}{123/10}=\frac{54}{12.3}=4.390,\qquad |t|=\sqrt{4.390}=2.095 .\]
-雙尾臨界值：10% 為 \(t_{0.05,10}=1.812\)，5% 為 \(t_{0.025,10}=2.228\)。\(1.812&lt;2.095&lt;2.228\)，所以 10% 顯著、5% 不顯著。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>考場沒有 \(F\) 表，這種 \(q=1\) 的題目就是要你轉成 \(t\)。記得 \(F\) 的單尾對應 \(t\) 的雙尾。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（12 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC4-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A partial \(F\) test compares a restricted model to an unrestricted model:
+雙尾臨界值：10% 為 \(t_{0.05,10}=1.812\)，5% 為 \(t_{0.025,10}=2.228\)。\(1.812&lt;2.095&lt;2.228\)，所以 10% 顯著、5% 不顯著。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>177、123</strong>：拿掉 \(x_4\) 前後的誤差平方和；<strong>10</strong>：\(15-5\)。</li>
+<li><strong>1.812、2.228</strong>：\(t_{10}\) 的 95% 與 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>考場沒有 \(F\) 表，這種 \(q=1\) 的題目就是要你轉成 \(t\)。記得 \(F\) 的單尾對應 \(t\) 的雙尾。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（12 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC4-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A partial \(F\) test compares a restricted model to an unrestricted model:
 \[F=\frac{(\text{Error SS}_R-\text{Error SS}_{UR})/q}{\text{Error SS}_{UR}/(n-k-1)}.\]
 Determine which of the following statements is/are true.</p>
 <div class="items">
@@ -648,7 +690,9 @@ Determine which of the following statements is/are true.</p>
 <p>(C) 6.25</p>
 <p>(D) 11.0</p>
 <p>(E) 0.25</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>50 筆觀察，完整模型 5 個解釋變數加截距、Error SS \(=400\)；拿掉 2 個變數的受限模型 Error SS \(=500\)。求部分 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\frac{(500-400)/2}{400/44}=5.5\)。(D) 漏除 \(q\)；(B) 是分母自由度誤用 42。分母一律用完整模型的 \(n-k-1=44\)。</p></div></div></article><article class="exercise concept-q" id="qC4-2-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-8</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A full model with 6 predictors and an intercept is fitted to 40 observations with \(R^2=0.5\). A restricted model with 3 of the predictors removed has \(R^2=0.4\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>50 筆觀察，完整模型 5 個解釋變數加截距、Error SS \(=400\)；拿掉 2 個變數的受限模型 Error SS \(=500\)。求部分 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\frac{(500-400)/2}{400/44}=5.5\)。(D) 漏除 \(q\)；(B) 是分母自由度誤用 42。分母一律用完整模型的 \(n-k-1=44\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>500、400</strong>：受限與完整模型的 Error SS；<strong>2</strong>：拿掉的變數數；<strong>44</strong>：\(50-5-1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-2-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-8</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A full model with 6 predictors and an intercept is fitted to 40 observations with \(R^2=0.5\). A restricted model with 3 of the predictors removed has \(R^2=0.4\).</p>
 <p>Calculate the partial \(F\) statistic.</p>
 <div class="opts">
 <p>(A) 6.6</p>
@@ -656,7 +700,9 @@ Determine which of the following statements is/are true.</p>
 <p>(C) 2.2</p>
 <p>(D) 1.1</p>
 <p>(E) 2.0</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>40 筆觀察，完整模型 6 個解釋變數、\(R^2=0.5\)；拿掉 3 個後 \(R^2=0.4\)。求部分 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{(0.5-0.4)/3}{(1-0.5)/33}=\frac{0.0333}{0.01515}=2.2\)。(A) 漏除 \(q\)。</p></div></div></article><article class="exercise concept-q" id="qC4-2-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-9</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A full model contains \(x_1\), \(x_2\), \(x_1x_2\), \(x_1^2\), and \(x_2^2\). The restricted model contains only \(x_1\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>40 筆觀察，完整模型 6 個解釋變數、\(R^2=0.5\)；拿掉 3 個後 \(R^2=0.4\)。求部分 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{(0.5-0.4)/3}{(1-0.5)/33}=\frac{0.0333}{0.01515}=2.2\)。(A) 漏除 \(q\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5、0.4</strong>：完整與受限模型的 \(R^2\)；<strong>3</strong>：拿掉的變數數；<strong>33</strong>：\(40-6-1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-2-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-9</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A full model contains \(x_1\), \(x_2\), \(x_1x_2\), \(x_1^2\), and \(x_2^2\). The restricted model contains only \(x_1\).</p>
 <p>Determine the numerator degrees of freedom \(q\) of the partial \(F\) test.</p>
 <div class="opts">
 <p>(A) 1</p>
@@ -680,7 +726,10 @@ Determine which of the following statements is/are true.</p>
 <p>(C) 21.56</p>
 <p>(D) 9.38</p>
 <p>(E) 0.56</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組 35 筆觀察的兩個巢狀模型：完整模型 4 個解釋變數、殘差標準誤 2；受限模型 1 個解釋變數、殘差標準誤 2.5。求部分 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS\(_{UR}=4\times30=120\)，Error SS\(_R=6.25\times33=206.25\)。\(F=\frac{86.25/3}{120/30}=7.19\)。(C) 漏除 \(q\)；(A) 直接用 \(s^2\) 的差 2.25 計算。</p></div></div></article><article class="exercise concept-q" id="qC4-2-12"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-12</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Dropping a single predictor from a regression gives a partial \(F\) statistic of 6.25.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組 35 筆觀察的兩個巢狀模型：完整模型 4 個解釋變數、殘差標準誤 2；受限模型 1 個解釋變數、殘差標準誤 2.5。求部分 \(F\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS\(_{UR}=4\times30=120\)，Error SS\(_R=6.25\times33=206.25\)。\(F=\frac{86.25/3}{120/30}=7.19\)。(C) 漏除 \(q\)；(A) 直接用 \(s^2\) 的差 2.25 計算。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2²×30</strong>：完整模型的 \(s^2\) 乘自由度 \(35-4-1\)；<strong>2.5²×33</strong>：受限模型乘 \(35-1-1\)。</li>
+<li><strong>3</strong>：\(4-1\)，拿掉的變數數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC4-2-12"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C4.2-12</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Dropping a single predictor from a regression gives a partial \(F\) statistic of 6.25.</p>
 <p>Determine the absolute value of that predictor's \(t\) statistic in the full model.</p>
 <div class="opts">
 <p>(A) 2.5</p>
@@ -688,8 +737,12 @@ Determine which of the following statements is/are true.</p>
 <p>(C) 39.06</p>
 <p>(D) 3.125</p>
 <p>(E) 1.25</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>拿掉一個變數的部分 \(F=6.25\)。這個變數在完整模型中 \(t\) 統計量的絕對值是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=1\) 時 \(F=t^2\)，\(|t|=2.5\)。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（22 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q4-3"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.3 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) based on 10 observations, \(R^2=0.95\).</p>
-<p>Determine the \(F\) statistic of the regression.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單線性迴歸 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\)，10 筆觀察，\(R^2=0.95\)。求迴歸的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{1,8}=152\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{n-k-1}{k}\cdot\dfrac{R^2}{1-R^2}=\dfrac{8}{1}\cdot\dfrac{0.95}{0.05}=152\)。</p></div></div></article><article class="exercise" id="q4-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.4 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[4-S00:1] You fit the following model to 20 observations:
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>拿掉一個變數的部分 \(F=6.25\)。這個變數在完整模型中 \(t\) 統計量的絕對值是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=1\) 時 \(F=t^2\)，\(|t|=2.5\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6.25</strong>：部分 F；只拿掉一個變數時 \(F=t^2\)，開根號。</li>
+</ul></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（22 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q4-3"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.3 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) based on 10 observations, \(R^2=0.95\).</p>
+<p>Determine the \(F\) statistic of the regression.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>簡單線性迴歸 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\)，10 筆觀察，\(R^2=0.95\)。求迴歸的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{1,8}=152\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{n-k-1}{k}\cdot\dfrac{R^2}{1-R^2}=\dfrac{8}{1}\cdot\dfrac{0.95}{0.05}=152\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>8、1</strong>：\(10-2\) 與 k；<strong>0.95、0.05</strong>：\(R^2\) 與 \(1-R^2\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.4 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[4-S00:1] You fit the following model to 20 observations:
 \[y=\beta_0+\beta_1x+\varepsilon\]
 You determine that \(R^2=0.64\). Calculate the value of the \(F\) statistic used to test for a linear relationship.</p>
 <div class="opts">
@@ -699,7 +752,9 @@ You determine that \(R^2=0.64\). Calculate the value of the \(F\) statistic used
 <p>(D) At least 36, but less than 39</p>
 <p>(E) At least 39</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（舊考題 4-S00:1）以 20 筆觀察配適 \(y=\beta_0+\beta_1x+\varepsilon\)，\(R^2=0.64\)。求檢定線性關係的 \(F\) 統計量。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 32</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{18}{1}\cdot\dfrac{0.64}{0.36}=32\)。</p></div></div></article><article class="exercise" id="q4-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.5 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:33] Consider a multiple regression model with an intercept, 3 independent variables, and 13 observations. The value of \(R^2=0.838547\).</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 32</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{18}{1}\cdot\dfrac{0.64}{0.36}=32\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>18</strong>：\(20-2\)；<strong>0.64、0.36</strong>：\(R^2\) 與 \(1-R^2\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.5 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:33] Consider a multiple regression model with an intercept, 3 independent variables, and 13 observations. The value of \(R^2=0.838547\).</p>
 <p>Calculate the value of the \(F\)-statistic used to test the hypothesis \(H_0:\beta_1=\beta_2=\beta_3=0\).</p>
 <div class="opts">
 <p>(A) Less than 5</p>
@@ -708,7 +763,9 @@ You determine that \(R^2=0.64\). Calculate the value of the \(F\) statistic used
 <p>(D) At least 15, but less than 20</p>
 <p>(E) At least 20</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（MAS-I 2018 春 #33）多元迴歸有截距、3 個解釋變數、13 筆觀察，\(R^2=0.838547\)。求檢定 \(H_0:\beta_1=\beta_2=\beta_3=0\) 的 \(F\) 統計量。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 15.58</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k=3\)，誤差自由度 \(13-4=9\)。\(F=\dfrac{9}{3}\cdot\dfrac{0.838547}{0.161453}=3\times5.1938=15.58\)。</p></div></div></article><article class="exercise" id="q4-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.6 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[ST-S16:21] You are given the following linear regression model which is fitted to 11 observations:
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 15.58</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k=3\)，誤差自由度 \(13-4=9\)。\(F=\dfrac{9}{3}\cdot\dfrac{0.838547}{0.161453}=3\times5.1938=15.58\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9、3</strong>：\(13-4\) 與 k；<strong>0.161453</strong>：\(1-R^2\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.6 題</b><small>・講義 p.62・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[ST-S16:21] You are given the following linear regression model which is fitted to 11 observations:
 \[Y=\beta_0+\beta_1X+\varepsilon\]
 The coefficient of determination is \(R^2=0.25\). Calculate the \(F\)-statistic used to test for a linear relationship.</p>
 <div class="opts">
@@ -718,7 +775,9 @@ The coefficient of determination is \(R^2=0.25\). Calculate the \(F\)-statistic 
 <p>(D) At least 3.5, but less than 4.5</p>
 <p>(E) At least 4.5</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（ST-S16:21）以 11 筆觀察配適 \(Y=\beta_0+\beta_1X+\varepsilon\)，\(R^2=0.25\)。求檢定線性關係的 \(F\) 統計量。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 3.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{9}{1}\cdot\dfrac{0.25}{0.75}=3\)。</p></div></div></article><article class="exercise" id="q4-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.7 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For the linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) you are given the following ANOVA table:</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 3.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{9}{1}\cdot\dfrac{0.25}{0.75}=3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9</strong>：\(11-2\)；<strong>0.25、0.75</strong>：\(R^2\) 與 \(1-R^2\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.7 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For the linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) you are given the following ANOVA table:</p>
 <table>
 <thead>
 <tr>
@@ -740,7 +799,9 @@ The coefficient of determination is \(R^2=0.25\). Calculate the \(F\)-statistic 
 </tr>
 </tbody>
 </table>
-<p>Determine the \(F\) statistic for determining the significance of the model.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>線性迴歸 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) 的 ANOVA 表：迴歸平方和 12,235、自由度 1；誤差平方和 3,014、自由度 8。求判斷模型顯著性的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{1,8}=32.48\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{12{,}235/1}{3{,}014/8}=\dfrac{12{,}235}{376.75}=32.48\)。（等價地，斜率的 \(|t|=\sqrt{32.48}=5.70\)。）</p></div></div></article><article class="exercise" id="q4-9"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.9 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[3-F84:6] You are fitting the linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\). You have determined:
+<p>Determine the \(F\) statistic for determining the significance of the model.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>線性迴歸 \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) 的 ANOVA 表：迴歸平方和 12,235、自由度 1；誤差平方和 3,014、自由度 8。求判斷模型顯著性的 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{1,8}=32.48\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F=\dfrac{12{,}235/1}{3{,}014/8}=\dfrac{12{,}235}{376.75}=32.48\)。（等價地，斜率的 \(|t|=\sqrt{32.48}=5.70\)。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12,235、1</strong>：迴歸平方和與自由度；<strong>3,014、8</strong>：誤差平方和與自由度。</li>
+</ul></div></div></article><article class="exercise" id="q4-9"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.9 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[3-F84:6] You are fitting the linear regression model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\). You have determined:
 \[\sum_{i=1}^{10}(x_i-\bar x)^2=400\qquad\sum_{i=1}^{10}(y_i-\bar y)^2=425\qquad\sum_{i=1}^{10}(\hat y_i-\bar y)^2=225\]
 Calculate the \(t\) statistic used for testing the hypothesis \(H_0:\beta_1=0\).</p>
 <div class="opts">
@@ -754,7 +815,10 @@ Calculate the \(t\) statistic used for testing the hypothesis \(H_0:\beta_1=0\).
 <p>(A) 1.5　(B) 2.0　(C) 2.5　(D) 3.0　(E) 3.5</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 3.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Regression SS \(=225\)，Error SS \(=425-225=200\)，自由度 8。
 \(F=\dfrac{225}{200/8}=9\)，\(|t|=\sqrt9=3\)。</p>
-<p>直接驗算：\(b_1^2S_{xx}=225\)，\(b_1=\pm0.75\)；\(s^2=25\)，\(s_{b_1}=\sqrt{25/400}=0.25\)；\(|t|=0.75/0.25=3\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>由 \(F\) 只能得到 \(|t|\)；正負號要看斜率的方向。</p></div></div></article><article class="exercise" id="q4-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.11 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:2] You fit a simple regression model to 47 observations and determine \(\hat y_i=1.0+1.2x_i\). The total sum of squares (Total SS), corrected for mean, is 54, and the regression sum of squares (Regression SS) is 7.</p>
+<p>直接驗算：\(b_1^2S_{xx}=225\)，\(b_1=\pm0.75\)；\(s^2=25\)，\(s_{b_1}=\sqrt{25/400}=0.25\)；\(|t|=0.75/0.25=3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>225</strong>：\(\sum(\hat y-\bar y)^2\) 是 Regression SS；<strong>425</strong>：Total SS；<strong>8</strong>：\(10-2\)。</li>
+<li><strong>400</strong>：\(S_{xx}\)，驗算時用 \(b_1^2S_{xx}=225\) 反推 \(b_1\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>由 \(F\) 只能得到 \(|t|\)；正負號要看斜率的方向。</p></div></div></article><article class="exercise" id="q4-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.11 題</b><small>・講義 p.63・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:2] You fit a simple regression model to 47 observations and determine \(\hat y_i=1.0+1.2x_i\). The total sum of squares (Total SS), corrected for mean, is 54, and the regression sum of squares (Regression SS) is 7.</p>
 <p>Determine the value of the \(t\) statistic for testing \(H_0:\beta_1=0\) against \(H_1:\beta_1\ne0\).</p>
 <div class="opts">
 <p>(A) 0.4</p>
@@ -766,7 +830,10 @@ Calculate the \(t\) statistic used for testing the hypothesis \(H_0:\beta_1=0\).
 <div class="opts">
 <p>(A) 0.4　(B) 1.2　(C) 2.2　(D) 2.6　(E) 6.7</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 2.59</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=54-7=47\)，自由度 45，\(s^2=47/45=1.0444\)。
-\(F=7/1.0444=6.702\)，\(t=+\sqrt{6.702}=2.589\)（斜率 1.2 為正，取正號）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(E) 6.7 是 \(F\)，題目問的是 \(t\)。</p></div></div></article><article class="exercise" id="q4-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.12 題</b><small>・講義 p.64・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:3] You fit a one-variable plus intercept regression model to seven observations. You determine:
+\(F=7/1.0444=6.702\)，\(t=+\sqrt{6.702}=2.589\)（斜率 1.2 為正，取正號）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>54、7</strong>：Total SS 與 Regression SS；<strong>45</strong>：\(47-2\)。</li>
+<li><strong>1.2</strong>：斜率為正，t 取正號。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(E) 6.7 是 \(F\)，題目問的是 \(t\)。</p></div></div></article><article class="exercise" id="q4-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.12 題</b><small>・講義 p.64・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:3] You fit a one-variable plus intercept regression model to seven observations. You determine:
 \[\text{Error SS}=218.680\qquad F=2.088\]
 Calculate \(R^2\).</p>
 <div class="opts">
@@ -779,7 +846,9 @@ Calculate \(R^2\).</p>
 <div class="opts">
 <p>(A) 0.3　(B) 0.4　(C) 0.5　(D) 0.6　(E) 0.7</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 0.295</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>誤差自由度 5。由 \(F=\dfrac{\text{Reg SS}/1}{218.68/5}\)，Regression SS \(=2.088\times43.736=91.32\)。
-\(R^2=\dfrac{91.32}{91.32+218.68}=0.295\)。（或 \(R^2=\dfrac{F}{F+5}=\dfrac{2.088}{7.088}=0.295\)。）</p></div></div></article><article class="exercise" id="q4-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.13 題</b><small>・講義 p.64・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #44] Two actuaries are analyzing dental claims for a group of \(n=100\) participants. The predictor variable is gender, with 0 and 1 as possible values. Actuary 1 uses the following regression model:
+\(R^2=\dfrac{91.32}{91.32+218.68}=0.295\)。（或 \(R^2=\dfrac{F}{F+5}=\dfrac{2.088}{7.088}=0.295\)。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>218.680、5</strong>：Error SS 與 \(7-2\)；<strong>2.088</strong>：F。</li>
+</ul></div></div></article><article class="exercise" id="q4-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.13 題</b><small>・講義 p.64・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #44] Two actuaries are analyzing dental claims for a group of \(n=100\) participants. The predictor variable is gender, with 0 and 1 as possible values. Actuary 1 uses the following regression model:
 \[Y=\beta+\varepsilon\]
 Actuary 2 uses the following regression model:
 \[Y=\beta_0+\beta_1\times\text{Gender}+\varepsilon\]
@@ -795,7 +864,10 @@ The residual sum of squares for the regression of Actuary 2 is 250,000 and the t
 <div class="opts">
 <p>(A) 92　(B) 93　(C) 94　(D) 95　(E) 96</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 94.08</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>精算師 1 的模型只有截距，它的 Error SS 就是 Total SS \(=490{,}000\)。兩者是巢狀模型，\(q=1\)，完整模型的誤差自由度 \(100-2=98\)：
-\[F_{1,98}=\frac{(490{,}000-250{,}000)/1}{250{,}000/98}=\frac{240{,}000}{2551.02}=94.08 .\]</p></div></div></article><article class="exercise" id="q4-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.14 題</b><small>・講義 p.64・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A company analyzes sales of its products by its agents. It considers the following explanatory variables:</p>
+\[F_{1,98}=\frac{(490{,}000-250{,}000)/1}{250{,}000/98}=\frac{240{,}000}{2551.02}=94.08 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>490,000</strong>：只有截距的模型，Error SS 就是 Total SS。</li>
+<li><strong>250,000、98</strong>：精算師 2 的 Error SS 與 \(100-2\)；<strong>1</strong>：多一個參數。</li>
+</ul></div></div></article><article class="exercise" id="q4-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.14 題</b><small>・講義 p.64・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A company analyzes sales of its products by its agents. It considers the following explanatory variables:</p>
 <ul>
 <li>\(x_1\) is the amount of time the agent has been with the company.</li>
 <li>\(x_2\) is the population of the agent's territory.</li>
@@ -806,7 +878,9 @@ The residual sum of squares for the regression of Actuary 2 is 250,000 and the t
 The company uses data from 18 agents. Summary statistics from this model are:
 \[\sum_{i=1}^{18}(\hat y_i-\bar y)^2=1060\qquad\sum_{i=1}^{18}(y_i-\hat y_i)^2=1820\]
 Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>公司分析業務員的銷售，解釋變數為年資 \(x_1\)、轄區人口 \(x_2\)、年度進修時數 \(x_3\)，\(y\) 為年銷售額。用 18 位業務員配適 \(y=\beta_0+\sum_{i=1}^3\beta_ix_i+\varepsilon\)：\(\sum(\hat y_i-\bar y)^2=1060\)、\(\sum(y_i-\bar y)^2=1820\)。求 \(F\) 統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{3,14}=6.51\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Regression SS \(=1060\)，Error SS \(=1820-1060=760\)，自由度 \(18-4=14\)。
-\(F=\dfrac{1060/3}{760/14}=\dfrac{353.33}{54.29}=6.51\)。</p></div></div></article><article class="exercise" id="q4-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.16 題</b><small>・講義 p.65・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:32] An actuary uses a multiple regression model to estimate money spent on kitchen equipment using income, education, and savings. He uses 20 observations to perform the analysis and obtains the following output:</p>
+\(F=\dfrac{1060/3}{760/14}=\dfrac{353.33}{54.29}=6.51\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1060、1820</strong>：Regression SS 與 Total SS；<strong>3、14</strong>：k 與 \(18-4\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.16 題</b><small>・講義 p.65・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:32] An actuary uses a multiple regression model to estimate money spent on kitchen equipment using income, education, and savings. He uses 20 observations to perform the analysis and obtains the following output:</p>
 <table>
 <thead>
 <tr>
@@ -872,7 +946,10 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（MAS-I 2018 秋 #32）以收入、教育、儲蓄估計廚房設備支出，20 筆觀察：</p>
 <p>迴歸平方和 2.65376，總平方和 7.62956。檢定 \(H_0:\beta_1=\beta_2=\beta_3=0\) 的 \(F\) 統計量是多少？</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 2.84</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS \(=7.62956-2.65376=4.97580\)，自由度 \(20-4=16\)。
-\[F_{3,16}=\frac{2.65376/3}{4.97580/16}=\frac{0.88459}{0.31099}=2.84 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>三個 \(t\) 都大於 2.6，個別看都顯著，整體 \(F\) 卻只有 2.84（\(F_{3,16}\) 的 5% 臨界值約 3.24，不顯著）。這種組合在實務上很少見，題目只要求算出 \(F\)，照定義算即可。</p></div></div></article><article class="exercise" id="q4-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.19 題</b><small>・講義 p.66・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[ST-S15:21] The following two linear regression models were fit to 20 observations:</p>
+\[F_{3,16}=\frac{2.65376/3}{4.97580/16}=\frac{0.88459}{0.31099}=2.84 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2.65376、7.62956</strong>：迴歸平方和與總平方和；<strong>3、16</strong>：k 與 \(20-4\)。</li>
+<li><strong>表中的 t 值</strong>：檢定個別係數用的，整體 F 用不到。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>三個 \(t\) 都大於 2.6，個別看都顯著，整體 \(F\) 卻只有 2.84（\(F_{3,16}\) 的 5% 臨界值約 3.24，不顯著）。這種組合在實務上很少見，題目只要求算出 \(F\)，照定義算即可。</p></div></div></article><article class="exercise" id="q4-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.19 題</b><small>・講義 p.66・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[ST-S15:21] The following two linear regression models were fit to 20 observations:</p>
 <ul>
 <li>Model 1: \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\varepsilon\)</li>
 <li>Model 2: \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\beta_3X_3+\beta_4X_4+\varepsilon\)</li>
@@ -913,7 +990,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 </ul>
 <p>\(H_0:\beta_3=\beta_4=0\)。求檢定統計量。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 2.094</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=2\)，完整模型 \(k=4\)，誤差自由度 \(20-5=15\)。
-\[F_{2,15}=\frac{(13.47-10.53)/2}{10.53/15}=\frac{1.47}{0.702}=2.094 .\]</p></div></div></article><article class="exercise" id="q4-20"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.20 題</b><small>・講義 p.66・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[ST-S16:22] The following two models were fit to 18 observations:</p>
+\[F_{2,15}=\frac{(13.47-10.53)/2}{10.53/15}=\frac{1.47}{0.702}=2.094 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>13.47、10.53</strong>：模型 1、2 的誤差平方和；<strong>2</strong>：多的參數；<strong>15</strong>：\(20-5\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-20"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.20 題</b><small>・講義 p.66・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[ST-S16:22] The following two models were fit to 18 observations:</p>
 <ul>
 <li>Model 1: \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\varepsilon\)</li>
 <li>Model 2: \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\beta_3X_1X_2+\beta_4X_1^2+\beta_5X_2^2+\varepsilon\)</li>
@@ -933,7 +1012,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 </ul>
 <p>（題目另列兩個模型的迴歸平方和，本題用不到。）求檢定 \(\beta_3=\beta_4=\beta_5=0\) 的 \(F\) 統計量。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 1.23</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=3\)（交互作用與兩個平方項），完整模型 \(k=5\)，誤差自由度 \(18-6=12\)。
-\[F_{3,12}=\frac{(102-78)/3}{78/12}=\frac{8}{6.5}=1.231 .\]</p></div></div></article><article class="exercise" id="q4-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.21 題</b><small>・講義 p.67・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the following data regarding two models based on 15 observations:</p>
+\[F_{3,12}=\frac{(102-78)/3}{78/12}=\frac{8}{6.5}=1.231 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>102、78</strong>：模型 1、2 的誤差平方和；<strong>3</strong>：\(X_1X_2\)、\(X_1^2\)、\(X_2^2\)；<strong>12</strong>：\(18-6\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.21 題</b><small>・講義 p.67・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the following data regarding two models based on 15 observations:</p>
 <table>
 <thead>
 <tr>
@@ -955,7 +1036,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 <p>Determine the \(F\) ratio for testing the hypothesis \(\beta_3=\beta_4=0\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 15 筆觀察比較兩個模型：</p>
 <p>求檢定 \(\beta_3=\beta_4=0\) 的 \(F\) 比。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{2,10}=7.59\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>平方項只是另外兩個解釋變數，不影響做法。完整模型有 5 個參數、受限模型 3 個，\(q=2\)；完整模型誤差自由度 \(15-5=10\)。
-\[F_{2,10}=\frac{(57.4-22.8)/2}{22.8/10}=\frac{17.3}{2.28}=7.588 .\]</p></div></div></article><article class="exercise" id="q4-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.22 題</b><small>・講義 p.67・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F17:35] Consider the following 2 models, which were fit to the same 30 observations using ordinary least squares:</p>
+\[F_{2,10}=\frac{(57.4-22.8)/2}{22.8/10}=\frac{17.3}{2.28}=7.588 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>57.4、22.8</strong>：受限與完整模型的誤差平方和；<strong>2</strong>：兩個平方項；<strong>10</strong>：\(15-5\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.22 題</b><small>・講義 p.67・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F17:35] Consider the following 2 models, which were fit to the same 30 observations using ordinary least squares:</p>
 <table>
 <thead>
 <tr>
@@ -988,7 +1071,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 <p>檢定 \(H_0:\beta_3=\beta_4=0\) 對「至少一個不為 0」。求 \(F\) 統計量。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(F_{2,25}=4.02\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=2\)，完整模型誤差自由度 \(30-5=25\)。
 \[F_{2,25}=\frac{(2781-2104)/2}{2104/25}=\frac{338.5}{84.16}=4.022 .\]
-係數估計值（題目也列了）用不到。</p></div></div></article><article class="exercise" id="q4-23"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.23 題</b><small>・講義 p.67・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:6] You wish to find a model to predict insurance sales, using 27 observations and 8 variables labeled \(x_1,x_2,\dots,x_8\) and an intercept. The analysis of variance tables for two different models from these data follow. Model A contains all 8 independent variables; Model B contains \(x_1\) and \(x_2\) only. Both models include an intercept.</p>
+係數估計值（題目也列了）用不到。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2,781、2,104</strong>：模型 1、2 的 SS Error；<strong>2</strong>：\(X_3,X_4\)；<strong>25</strong>：\(30-5\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-23"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.23 題</b><small>・講義 p.67・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:6] You wish to find a model to predict insurance sales, using 27 observations and 8 variables labeled \(x_1,x_2,\dots,x_8\) and an intercept. The analysis of variance tables for two different models from these data follow. Model A contains all 8 independent variables; Model B contains \(x_1\) and \(x_2\) only. Both models include an intercept.</p>
 <table>
 <thead>
 <tr>
@@ -1044,7 +1129,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 <p>(A) 5.8　(B) 4.5　(C) 2.6　(D) 1.9　(E) 1.6</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 1.93</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(q=6\)，分母用模型 A 的誤差均方 4,272（自由度 18）。
-\[F_{6,18}=\frac{(126{,}471-76{,}893)/6}{76{,}893/18}=\frac{8263.0}{4271.8}=1.934 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(A) 5.8 是兩個迴歸均方相除之類的錯誤；部分 \(F\) 的分子是 Error SS 的<strong>差</strong>除以 \(q\)。</p></div></div></article><article class="exercise" id="q4-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.24 題</b><small>・講義 p.68・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-82-97:4] You apply all possible regression models to a set of five observations with three explanatory variables and an intercept. You determine Error SS, the sum of squares due to error (or residual), for each of the models:</p>
+\[F_{6,18}=\frac{(126{,}471-76{,}893)/6}{76{,}893/18}=\frac{8263.0}{4271.8}=1.934 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>126,471、76,893</strong>：模型 B、A 的誤差平方和；<strong>6</strong>：\(x_3\)～\(x_8\)；<strong>18</strong>：模型 A 的誤差自由度。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(A) 5.8 是兩個迴歸均方相除之類的錯誤；部分 \(F\) 的分子是 Error SS 的<strong>差</strong>除以 \(q\)。</p></div></div></article><article class="exercise" id="q4-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.24 題</b><small>・講義 p.68・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-82-97:4] You apply all possible regression models to a set of five observations with three explanatory variables and an intercept. You determine Error SS, the sum of squares due to error (or residual), for each of the models:</p>
 <table>
 <thead>
 <tr>
@@ -1105,7 +1192,10 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 <p>(A) 0.3　(B) 0.7　(C) 1.0　(D) 1.4　(E) 1.7</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 0.69</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>受限模型是 I（只有 \(x_1\)），完整模型是 V（\(x_1,x_3\)）。\(q=1\)，完整模型誤差自由度 \(5-3=2\)。
-\[F_{1,2}=\frac{(5.85-4.35)/1}{4.35/2}=\frac{1.5}{2.175}=0.690 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分母要用模型 V 的 Error SS，不是有三個變數的模型 VII。\(y\) 的變異數是干擾資訊。</p></div></div></article><article class="exercise" id="q4-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.25 題</b><small>・講義 p.68・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:5, Sample C4:35] You are determining the relationship of salary (\(y\)) to experience (\(x_1\)) for both men (\(x_2=1\)) and women (\(x_2=0\)). You fit the model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i1}x_{i2}+\varepsilon_i\) to a set of observations for a sample of employees. You are given:</p>
+\[F_{1,2}=\frac{(5.85-4.35)/1}{4.35/2}=\frac{1.5}{2.175}=0.690 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5.85</strong>：模型 I（只有 \(x_1\)）；<strong>4.35</strong>：模型 V（\(x_1,x_3\)）；<strong>2</strong>：\(5-3\)。</li>
+<li><strong>2.2</strong>：y 的變異數，這題用不到。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>分母要用模型 V 的 Error SS，不是有三個變數的模型 VII。\(y\) 的變異數是干擾資訊。</p></div></div></article><article class="exercise" id="q4-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.25 題</b><small>・講義 p.68・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:5, Sample C4:35] You are determining the relationship of salary (\(y\)) to experience (\(x_1\)) for both men (\(x_2=1\)) and women (\(x_2=0\)). You fit the model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i1}x_{i2}+\varepsilon_i\) to a set of observations for a sample of employees. You are given:</p>
 <div class="items">
 <p>(i) There are 11 observations.</p>
 <p>(ii) Regression SS is 330.0117 for this model and Error SS is 12.8156.</p>
@@ -1122,7 +1212,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 <div class="opts">
 <p>(A) 0.6　(B) 2.0　(C) 3.5　(D) 4.1　(E) 6.2</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 4.07</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>「男女的線性關係相同」表示截距與斜率都相同：\(\beta_2=\beta_3=0\)，\(q=2\)。完整模型 \(k=3\)，誤差自由度 \(11-4=7\)。
-\[F_{2,7}=\frac{(27.7281-12.8156)/2}{12.8156/7}=\frac{7.45625}{1.83080}=4.073 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>只檢定 \(\beta_3=0\)（斜率相同）是另一個問題。「線性關係相同」指整條線，包括截距。</p></div></div></article><article class="exercise" id="q4-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.28 題</b><small>・講義 p.69・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #24] Sarah performs a regression of the return on a mutual fund (\(y\)) on four predictors plus an intercept. She uses monthly returns over 105 months.</p>
+\[F_{2,7}=\frac{(27.7281-12.8156)/2}{12.8156/7}=\frac{7.45625}{1.83080}=4.073 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>27.7281、12.8156</strong>：受限與完整模型的 Error SS；<strong>2</strong>：\(\beta_2,\beta_3\)；<strong>7</strong>：\(11-4\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>只檢定 \(\beta_3=0\)（斜率相同）是另一個問題。「線性關係相同」指整條線，包括截距。</p></div></div></article><article class="exercise" id="q4-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.28 題</b><small>・講義 p.69・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #24] Sarah performs a regression of the return on a mutual fund (\(y\)) on four predictors plus an intercept. She uses monthly returns over 105 months.</p>
 <p>Her software calculates the \(F\) statistic for the regression as \(F=20.0\), but then it quits working before it calculates the value of \(R^2\). While she waits on hold with the help desk, she tries to calculate \(R^2\) from the \(F\)-statistic.</p>
 <p>Determine which of the following statements about the attempted calculation is true.</p>
 <div class="opts">
@@ -1139,7 +1231,9 @@ Calculate the \(F\) statistic.</p></div><button class="reveal" type="button" ari
 <p>(D) \(R^2=0.56\)</p>
 <p>(E) \(R^2=0.80\)</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(F\)、\(n\)、\(k\) 就足以決定 \(R^2\)。\(k=4\)，誤差自由度 \(105-5=100\)：
-\[R^2=\frac{kF}{kF+(n-k-1)}=\frac{80}{80+100}=0.444 .\]</p></div></div></article><article class="exercise" id="q4-29"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.29 題</b><small>・講義 p.69・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:8] You fit the following model to 10 observations:
+\[R^2=\frac{kF}{kF+(n-k-1)}=\frac{80}{80+100}=0.444 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20.0</strong>：F；<strong>4</strong>：預測變數數 k；<strong>100</strong>：\(105-5\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-29"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.29 題</b><small>・講義 p.69・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:8] You fit the following model to 10 observations:
 \[y=\beta_0+\beta_1x_1+\beta_2x_2+\varepsilon\]
 You are given: Regression SS \(=61.3\), Total SS \(=128\). You then fit the following new model, with an additional variable \(x_3\), to the same data:
 \[y=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3+\varepsilon\]
@@ -1156,7 +1250,10 @@ For this new model, you determine: Regression SS \(=65.6\), Total SS \(=128\).</
 <p>(A) 0.01　(B) 0.41　(C) 1.76　(D) 4.30　(E) 10.40</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B) 0.41</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Error SS 的減少量等於 Regression SS 的增加量：\(65.6-61.3=4.3\)。
 完整模型 Error SS \(=128-65.6=62.4\)，自由度 \(10-4=6\)。
-\[F_{1,6}=\frac{4.3/1}{62.4/6}=\frac{4.3}{10.4}=0.413 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(D) 4.30 只算了分子；(E) 10.40 是分母。</p></div></div></article><article class="exercise" id="q4-30"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.30 題</b><small>・講義 p.70・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[4-F02:27] For the multiple regression model \(y=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3+\beta_4x_4+\beta_5x_5+\varepsilon\), you are given:</p>
+\[F_{1,6}=\frac{4.3/1}{62.4/6}=\frac{4.3}{10.4}=0.413 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>65.6、61.3</strong>：加入 \(x_3\) 前後的 Regression SS，差 4.3 就是 Error SS 的減少。</li>
+<li><strong>128</strong>：Total SS；<strong>6</strong>：\(10-4\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(D) 4.30 只算了分子；(E) 10.40 是分母。</p></div></div></article><article class="exercise" id="q4-30"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.30 題</b><small>・講義 p.70・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[4-F02:27] For the multiple regression model \(y=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3+\beta_4x_4+\beta_5x_5+\varepsilon\), you are given:</p>
 <div class="items">
 <p>(i) There are 3,120 observations.</p>
 <p>(ii) The total sum of squares is 15,000.</p>
@@ -1176,7 +1273,10 @@ For this new model, you determine: Regression SS \(=65.6\), Total SS \(=128\).</
 <li>完整模型 Error SS \(=(1-0.38)\times15{,}000=9{,}300\)，自由度 \(3120-6=3114\)。</li>
 <li>受限模型 Error SS \(=15{,}000-5{,}565=9{,}435\)。</li>
 </ul>
-<p>\[F_{3,3114}=\frac{(9435-9300)/3}{9300/3114}=\frac{45}{2.9865}=15.07 .\]</p></div></div></article><article class="exercise" id="q4-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.31 題</b><small>・講義 p.70・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>House sales is the continuous response variable of a normal model that is based on 11 observations. Explanatory variables are: interest rates; unemployment rate. Model I uses only interest rates as an explanatory variable, while Model II uses both interest rates and unemployment rates. Both models have an intercept. The results of the models are:</p>
+<p>\[F_{3,3114}=\frac{(9435-9300)/3}{9300/3114}=\frac{45}{2.9865}=15.07 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.38、15,000</strong>：完整模型的 \(R^2\) 與總平方和；<strong>5,565</strong>：受限模型的迴歸平方和。</li>
+<li><strong>3、3114</strong>：三個限制與 \(3120-6\)。</li>
+</ul></div></div></article><article class="exercise" id="q4-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 4.31 題</b><small>・講義 p.70・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>House sales is the continuous response variable of a normal model that is based on 11 observations. Explanatory variables are: interest rates; unemployment rate. Model I uses only interest rates as an explanatory variable, while Model II uses both interest rates and unemployment rates. Both models have an intercept. The results of the models are:</p>
 <table>
 <thead>
 <tr>
@@ -1212,4 +1312,7 @@ For this new model, you determine: Regression SS \(=65.6\), Total SS \(=128\).</
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>只加入一個變數，\(q=1\)，部分 \(F\) 等於失業率係數 \(t\) 比的平方。完整模型（II）誤差自由度 \(11-3=8\)。
 \[F_{1,8}=\frac{12{,}204-9{,}286}{9{,}286/8}=\frac{2918}{1160.75}=2.514,\qquad |t|=\sqrt{2.514}=1.586 .\]
-10% 雙尾臨界值 \(t_{0.05,8}=1.860&gt;1.586\)，所以 10% 也不顯著。</p></div></div></article></section><div class="navfoot"><a href="ch03.html">← 第 3 章</a><a href="ch05.html">第 5 章 →</a></div></main></body></html>
+10% 雙尾臨界值 \(t_{0.05,8}=1.860&gt;1.586\)，所以 10% 也不顯著。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12,204、9,286</strong>：模型 I、II 的誤差平方和；<strong>8</strong>：\(11-3\)。</li>
+<li><strong>1.860</strong>：\(t_8\) 的 95% 分位數（雙尾 10%）。</li>
+</ul></div></div></article></section><div class="navfoot"><a href="ch03.html">← 第 3 章</a><a href="ch05.html">第 5 章 →</a></div></main></body></html>

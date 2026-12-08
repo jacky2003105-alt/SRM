@@ -131,7 +131,10 @@
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>估計</strong>：沒有解釋變數，\(\hat\lambda=9720/6480=1.5\)。</p>
 <p><strong>期望個數</strong>（\(6480e^{-1.5}1.5^k/k!\)，用遞推 \(E_k=\frac{1.5}{k}E_{k-1}\)）：1445.88、2168.83、1626.62、813.31、304.99、91.50；6 次以上用剩下的 28.87。</p>
 <p><strong>統計量</strong>（用 (14.2)）：
-\[\frac{1282^2}{1445.88}+\frac{2218^2}{2168.83}+\frac{1856^2}{1626.62}+\frac{801^2}{813.31}+\frac{235^2}{304.99}+\frac{81^2}{91.50}+\frac{7^2}{28.87}-6480=86.06 .\]</p></div></div></article><article class="exercise" id="q14-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.3 題</b><small>・講義 p.245・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model has a gamma response variable with scale parameter \(\phi=1/3\). There are 4 observations with actual and fitted values as follows:</p>
+\[\frac{1282^2}{1445.88}+\frac{2218^2}{2168.83}+\frac{1856^2}{1626.62}+\frac{801^2}{813.31}+\frac{235^2}{304.99}+\frac{81^2}{91.50}+\frac{7^2}{28.87}-6480=86.06 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9720、6480</strong>：總理賠次數與保單數，λ 的 MLE 是平均 1.5。</li>
+<li><strong>1282、2218、…</strong>：各理賠次數的觀察保單數；期望個數 \(6480e^{-1.5}1.5^k/k!\)，6 次以上用剩下的。</li>
+</ul></div></div></article><article class="exercise" id="q14-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.3 題</b><small>・講義 p.245・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model has a gamma response variable with scale parameter \(\phi=1/3\). There are 4 observations with actual and fitted values as follows:</p>
 <table>
 <thead>
 <tr>
@@ -153,7 +156,10 @@
 </tbody>
 </table>
 <p>Calculate the Pearson chi-square statistic.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 的反應變數是 gamma，尺度參數 \(\phi=1/3\)。4 筆觀察的實際值與配適值：(2.1, 2.5)、(1.8, 1.4)、(3.9, 3.8)、(3.4, 3.1)。求 Pearson 卡方統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.3519</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>gamma 的變異數 \(\phi\hat\mu^2=\hat\mu^2/3\)：
-\[\frac{0.4^2}{2.5^2/3}+\frac{0.4^2}{1.4^2/3}+\frac{0.1^2}{3.8^2/3}+\frac{0.3^2}{3.1^2/3}=0.0768+0.2449+0.0021+0.0281=0.3519 .\]</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Claim counts for a portfolio are grouped into 6 cells (0, 1, 2, 3, 4, 5 or more claims). A Poisson distribution is fitted by maximum likelihood, and the Pearson chi-square statistic is computed.</p>
+\[\frac{0.4^2}{2.5^2/3}+\frac{0.4^2}{1.4^2/3}+\frac{0.1^2}{3.8^2/3}+\frac{0.3^2}{3.1^2/3}=0.0768+0.2449+0.0021+0.0281=0.3519 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1/3</strong>：尺度參數 φ；gamma 的變異數 \(\phi\hat\mu^2\) 是分母。</li>
+<li><strong>0.4、0.4、0.1、0.3</strong>：四筆的 \(|y-\hat\mu|\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Claim counts for a portfolio are grouped into 6 cells (0, 1, 2, 3, 4, 5 or more claims). A Poisson distribution is fitted by maximum likelihood, and the Pearson chi-square statistic is computed.</p>
 <p>Determine the degrees of freedom.</p>
 <div class="opts">
 <p>(A) 5</p>
@@ -162,7 +168,9 @@
 <p>(D) 3</p>
 <p>(E) 2</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>理賠次數分成 6 格，用 MLE 配適 Poisson，計算 Pearson 卡方。自由度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>格數 6 − 1（總數固定）− 1（估計 \(\lambda\)）= 4。</p>
-<p>(A) 忘了扣估計的參數；(C) 是格數本身。</p></div></div></article><article class="exercise concept-q" id="qC14-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson regression with a log link and an intercept gives observed values 2, 0, 5 and fitted values 1, 1, 5.</p>
+<p>(A) 忘了扣估計的參數；(C) 是格數本身。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6</strong>：格數；<strong>−1</strong>：總數固定；<strong>−1</strong>：估計了 λ。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson regression with a log link and an intercept gives observed values 2, 0, 5 and fitted values 1, 1, 5.</p>
 <p>Calculate the Pearson chi-square statistic.</p>
 <div class="opts">
 <p>(A) 2.00</p>
@@ -170,7 +178,9 @@
 <p>(C) 0.50</p>
 <p>(D) 3.00</p>
 <p>(E) 1.39</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>log 連結、有截距的 Poisson 迴歸，觀察值 2、0、5，配適值 1、1、5。求 Pearson 卡方。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{(2-1)^2}{1}+\frac{(0-1)^2}{1}+\frac{0^2}{5}=2\)。</p></div></div></article><article class="exercise concept-q" id="qC14-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A gamma GLM has dispersion parameter \(\phi=0.5\). For one observation, \(y=6\) and \(\hat\mu=4\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>log 連結、有截距的 Poisson 迴歸，觀察值 2、0、5，配適值 1、1、5。求 Pearson 卡方。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{(2-1)^2}{1}+\frac{(0-1)^2}{1}+\frac{0^2}{5}=2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、0、5</strong>：觀察值；<strong>1、1、5</strong>：配適值，也是 Poisson 的變異數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A gamma GLM has dispersion parameter \(\phi=0.5\). For one observation, \(y=6\) and \(\hat\mu=4\).</p>
 <p>Calculate this observation's contribution to the Pearson chi-square statistic.</p>
 <div class="opts">
 <p>(A) 1.00</p>
@@ -179,7 +189,9 @@
 <p>(D) 2.00</p>
 <p>(E) 0.13</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>gamma GLM，\(\phi=0.5\)。某觀察 \(y=6\)、\(\hat\mu=4\)。求它對 Pearson 卡方的貢獻。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>分母是 gamma 的變異數 \(\phi\hat\mu^2=0.5\times16=8\)：\(\frac{(6-4)^2}{8}=0.5\)。</p>
-<p>(B) 忘了 \(\phi\)（分母用 16）；(A) 把 \(\hat\mu\) 當分母（Poisson 的做法）；(D) 是 \(\frac{4}{\phi\hat\mu}\)。</p></div></div></article><article class="exercise concept-q" id="qC14-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the observation-level Pearson chi-square statistic for a GLM is/are true.</p>
+<p>(B) 忘了 \(\phi\)（分母用 16）；(A) 把 \(\hat\mu\) 當分母（Poisson 的做法）；(D) 是 \(\frac{4}{\phi\hat\mu}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6、4</strong>：y 與 \(\hat\mu\)；<strong>0.5×16</strong>：gamma 的變異數 \(\phi\hat\mu^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the observation-level Pearson chi-square statistic for a GLM is/are true.</p>
 <div class="items">
 <p>I. Each term divides the squared raw residual by the estimated variance of the response.</p>
 <p>II. It equals the sum of squared Pearson residuals.</p>
@@ -287,7 +299,10 @@
 </div><div class="sec-ex"><div class="sec-ex-t">這一節的精選習題</div><article class="exercise" id="q14-6"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.6 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model with Bernoulli response is fitted to 15 observations. All the observations except for the first, ninth, and twelfth are 0. The model sets the Bernoulli parameter \(\pi=0.2\) for all 15 observations.</p>
 <p>Calculate the deviance.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Bernoulli 反應的 GLM 配適 15 筆觀察。除了第 1、9、12 筆之外，所有觀察都是 0。模型對 15 筆都設 \(\pi=0.2\)。求離差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>15.012</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>飽和模型完全猜對，概似 1、對數概似 0。</p>
 <p>目前模型：3 個 1、12 個 0，\(\ell=3\ln0.2+12\ln0.8=-7.506\)。</p>
-<p>\(D=2(0+7.506)=15.012\)。（也就是 (14.9)：\(-2[3\ln0.2+12\ln0.8]\)。）</p></div></div></article><article class="exercise" id="q14-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.8 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model with Poisson response is fitted to 5 observations. There is 1 explanatory variable and an intercept. The results of the model are</p>
+<p>\(D=2(0+7.506)=15.012\)。（也就是 (14.9)：\(-2[3\ln0.2+12\ln0.8]\)。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3、12</strong>：15 筆裡 1 的個數與 0 的個數；<strong>0.2、0.8</strong>：模型給 1 與 0 的機率。</li>
+<li><strong>飽和模型 ℓ＝0</strong>：每筆都完美預測，概似 1。</li>
+</ul></div></div></article><article class="exercise" id="q14-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.8 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model with Poisson response is fitted to 5 observations. There is 1 explanatory variable and an intercept. The results of the model are</p>
 <table>
 <thead>
 <tr>
@@ -326,7 +341,10 @@
 <p>(E) 在 5% 不拒絕。</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sum y=75\ne\sum\hat y=83\)，所以用完整的 (14.10)：
 \[D=2\Big[10\ln\tfrac{10}{7}+12\ln1+15\ln\tfrac{15}{20}+18\ln\tfrac{18}{19}+20\ln\tfrac{20}{25}-(10-7)-0-(15-20)-(18-19)-(20-25)\Big]=3.631 .\]
-自由度 \(5-2=3\)，5% 臨界值 7.815。3.631 小於它，不拒絕。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這個模型沒有讓配適值總和等於觀察值總和，不能用省略第二項的簡化公式。</p></div></div></article><article class="exercise" id="q14-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.9 題</b><small>・講義 p.247・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F16:35] You are given \(y_1,y_2,\ldots,y_n\), independent and Poisson distributed random variables with respective means \(\mu_i\) for \(i=1,2,\ldots,n\). A Poisson GLM was fitted to the data with a log-link function expressed as \(E[y_i]=e^{\beta_0+\beta_1x_i}\), where \(x_i\) refers to the predictor variables. Analysis of a set of data provided the following output:</p>
+自由度 \(5-2=3\)，5% 臨界值 7.815。3.631 小於它，不拒絕。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>75、83</strong>：\(\sum y\) 與 \(\sum\hat y\) 不相等，離差的第二項不能省。</li>
+<li><strong>3</strong>：\(5-2\)；<strong>7.815</strong>：\(\chi^2_3\) 的 5% 臨界值。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這個模型沒有讓配適值總和等於觀察值總和，不能用省略第二項的簡化公式。</p></div></div></article><article class="exercise" id="q14-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.9 題</b><small>・講義 p.247・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F16:35] You are given \(y_1,y_2,\ldots,y_n\), independent and Poisson distributed random variables with respective means \(\mu_i\) for \(i=1,2,\ldots,n\). A Poisson GLM was fitted to the data with a log-link function expressed as \(E[y_i]=e^{\beta_0+\beta_1x_i}\), where \(x_i\) refers to the predictor variables. Analysis of a set of data provided the following output:</p>
 <table>
 <thead>
 <tr>
@@ -392,7 +410,9 @@
 <p>(D) 至少 8.0，小於 10.0</p>
 <p>(E) 至少 10.0</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>有截距、log 連結，\(\sum y_i=\sum\hat y_i=51\)，第二項消失。最後一欄總和 4.8836，乘 2 得 \(D=9.767\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘了乘 2 會得到 4.88，選 (B)。</p></div></div></article><article class="exercise" id="q14-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.10 題</b><small>・講義 p.247・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:33] You have a sample of five independent observations, \(x_1,\ldots,x_5\), each with exponential distribution \(f(x_i\mid\theta_i)=\frac{1}{\theta_i}\exp\left(-\frac{x_i}{\theta_i}\right)\).</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>有截距、log 連結，\(\sum y_i=\sum\hat y_i=51\)，第二項消失。最後一欄總和 4.8836，乘 2 得 \(D=9.767\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4.8836</strong>：表中最後一欄的總和；\(\sum y=\sum\hat y=51\)，第二項消失。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘了乘 2 會得到 4.88，選 (B)。</p></div></div></article><article class="exercise" id="q14-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.10 題</b><small>・講義 p.247・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:33] You have a sample of five independent observations, \(x_1,\ldots,x_5\), each with exponential distribution \(f(x_i\mid\theta_i)=\frac{1}{\theta_i}\exp\left(-\frac{x_i}{\theta_i}\right)\).</p>
 <p>You are fitting this data to a model with \(\theta_i=\theta\) for all \(i\), using maximum likelihood estimation: \(f(x_i\mid\theta)=\frac1\theta\exp\left(-\frac{x_i}{\theta}\right)\).</p>
 <p>The five observed values are: 100, 100, 500, 800, 1000.</p>
 <p>The deviance of the model, \(D\), is equal to twice the difference between the log-likelihood of the saturated model and the log-likelihood of the fitted model.</p>
@@ -412,7 +432,10 @@
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>配適模型</strong>：MLE 是樣本平均 \(\hat\theta=500\)。\(\ell=\sum(-\ln500-x_i/500)=-5\ln500-2500/500=-36.073\)。</p>
 <p><strong>飽和模型</strong>：每筆 \(\theta_i=x_i\)，\(\ell=\sum(-\ln x_i-1)=-(2\ln100+\ln500+\ln800+\ln1000)-5=-34.017\)。</p>
-<p>\(D=2(-34.017+36.073)=4.111\)。</p></div></div></article><article class="exercise" id="q14-14"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.14 題</b><small>・講義 p.248・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-S17:42] A study was commissioned on the effect of type of fertilizer and type of seed on crop yield. There are four types of fertilizers and five types of seed included in the study.</p>
+<p>\(D=2(-34.017+36.073)=4.111\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>500</strong>：五個觀察值的平均，就是共同 θ 的 MLE。</li>
+<li><strong>100、100、500、800、1000</strong>：飽和模型中每筆的 \(\theta_i=x_i\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-14"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.14 題</b><small>・講義 p.248・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-S17:42] A study was commissioned on the effect of type of fertilizer and type of seed on crop yield. There are four types of fertilizers and five types of seed included in the study.</p>
 <p>Two separate Poisson GLMs with log link functions were fit to the dataset:</p>
 <p>1) Using type of fertilizer and type of seed without an interaction term, the log-likelihood of this GLM is −283.
 2) Using type of fertilizer and type of seed, and all interaction terms between those two main effect variables, the log-likelihood of this GLM is −272.</p>
@@ -433,7 +456,10 @@
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>自由度</strong>：交互作用的參數個數 \((4-1)(5-1)=12\)。</p>
 <p><strong>統計量</strong>：\(2(-272+283)=22\)。</p>
-<p>\(\chi^2_{12}\) 的臨界值：21.026（5%）、23.337（2.5%）。22 介於兩者之間，所以在 5% 拒絕、在 2.5% 不拒絕。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>自由度不是 \(4\times5=20\)，也不是 \(4+5=9\)；每個類別變數扣掉基準類別再相乘。</p></div></div></article><article class="exercise" id="q14-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.16 題</b><small>・講義 p.249・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #19] The regression model \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\beta_3X_1X_2+\varepsilon\) is being investigated. The following maximized log-likelihoods are obtained:</p>
+<p>\(\chi^2_{12}\) 的臨界值：21.026（5%）、23.337（2.5%）。22 介於兩者之間，所以在 5% 拒絕、在 2.5% 不拒絕。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−283、−272</strong>：無與有交互作用的對數概似。</li>
+<li><strong>(4−1)(5−1)</strong>：交互作用參數數 12；<strong>21.026、23.337</strong>：\(\chi^2_{12}\) 的 5%、2.5% 臨界值。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>自由度不是 \(4\times5=20\)，也不是 \(4+5=9\)；每個類別變數扣掉基準類別再相乘。</p></div></div></article><article class="exercise" id="q14-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.16 題</b><small>・講義 p.249・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #19] The regression model \(Y=\beta_0+\beta_1X_1+\beta_2X_2+\beta_3X_1X_2+\varepsilon\) is being investigated. The following maximized log-likelihoods are obtained:</p>
 <ul>
 <li>Using only the intercept term: −1126.91</li>
 <li>Using only the intercept term, \(X_1\), and \(X_2\): −1122.41</li>
@@ -454,7 +480,9 @@
 <p>(C) 統計量是 10，不能拒絕。</p>
 <p>(D) 統計量是 9，應該拒絕。</p>
 <p>(E) 統計量是 10，應該拒絕。</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比較全部四項與只有截距：\(2(-1121.91+1126.91)=10\)，自由度 3，臨界值 7.815，拒絕。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>For nested GLMs, the larger model has loglikelihood \(-210.3\) and the smaller model, which sets 2 parameters equal to 0, has loglikelihood \(-214.9\).</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比較全部四項與只有截距：\(2(-1121.91+1126.91)=10\)，自由度 3，臨界值 7.815，拒絕。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1126.91、−1121.91</strong>：只有截距與全部四項的對數概似；<strong>3</strong>：\(\beta_1,\beta_2,\beta_3\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>For nested GLMs, the larger model has loglikelihood \(-210.3\) and the smaller model, which sets 2 parameters equal to 0, has loglikelihood \(-214.9\).</p>
 <p>Determine the result of the likelihood ratio test.</p>
 <div class="opts">
 <p>(A) Reject at 0.5% significance</p>
@@ -462,7 +490,10 @@
 <p>(C) Reject at 2.5% but not at 1% significance</p>
 <p>(D) Reject at 5% but not at 2.5% significance</p>
 <p>(E) Do not reject at 5% significance</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>巢狀 GLM：大模型對數概似 −210.3，把 2 個參數設為 0 的小模型 −214.9。概似比檢定的結果為何？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(-210.3+214.9)=9.2\)，自由度 2。臨界值 7.378（2.5%）、9.210（1%）。9.2 剛好小於 9.210，在 2.5% 拒絕、1% 不拒絕。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘了乘 2（4.6）會選 (E)。</p></div></div></article><article class="exercise concept-q" id="qC14-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A GLM includes categorical variables A (3 levels) and B (4 levels). An analyst adds all interaction terms between A and B.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>巢狀 GLM：大模型對數概似 −210.3，把 2 個參數設為 0 的小模型 −214.9。概似比檢定的結果為何？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(-210.3+214.9)=9.2\)，自由度 2。臨界值 7.378（2.5%）、9.210（1%）。9.2 剛好小於 9.210，在 2.5% 拒絕、1% 不拒絕。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−210.3、−214.9</strong>：大小模型的對數概似；<strong>2</strong>：設為 0 的參數數。</li>
+<li><strong>7.378、9.210</strong>：\(\chi^2_2\) 的 2.5% 與 1% 臨界值。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>忘了乘 2（4.6）會選 (E)。</p></div></div></article><article class="exercise concept-q" id="qC14-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A GLM includes categorical variables A (3 levels) and B (4 levels). An analyst adds all interaction terms between A and B.</p>
 <p>Calculate the degrees of freedom of the likelihood ratio test for the interaction terms.</p>
 <div class="opts">
 <p>(A) 12</p>
@@ -470,7 +501,9 @@
 <p>(C) 5</p>
 <p>(D) 6</p>
 <p>(E) 2</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 含類別變數 A（3 類）、B（4 類），加入 A 與 B 的所有交互作用。交互作用的概似比檢定自由度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((3-1)(4-1)=6\)。(A) 沒扣基準類別；(C) 是 \((3-1)+(4-1)\)，那是兩個主效果的參數個數。</p></div></div></article><article class="exercise concept-q" id="qC14-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A normal linear regression with 30 observations and 5 parameters has deviance 50.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 含類別變數 A（3 類）、B（4 類），加入 A 與 B 的所有交互作用。交互作用的概似比檢定自由度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((3-1)(4-1)=6\)。(A) 沒扣基準類別；(C) 是 \((3-1)+(4-1)\)，那是兩個主效果的參數個數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(3−1)(4−1)</strong>：兩個類別變數各自扣掉基準類別再相乘。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A normal linear regression with 30 observations and 5 parameters has deviance 50.</p>
 <p>Calculate the residual standard error.</p>
 <div class="opts">
 <p>(A) 1.414</p>
@@ -479,7 +512,9 @@
 <p>(D) 2.000</p>
 <p>(E) 1.313</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>30 筆觀察、5 個參數的常態線性迴歸，離差 50。求殘差標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>常態的離差就是殘差平方和。\(s=\sqrt{50/(30-5)}=\sqrt2=1.414\)。</p>
-<p>(B) 除以 30；(E) 除以 29。</p></div></div></article><article class="exercise concept-q" id="qC14-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson regression with a log link and an intercept gives observed values 0, 2, 4 and fitted values 1, 2, 3.</p>
+<p>(B) 除以 30；(E) 除以 29。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>50</strong>：常態的離差就是殘差平方和；<strong>30−5</strong>：自由度。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson regression with a log link and an intercept gives observed values 0, 2, 4 and fitted values 1, 2, 3.</p>
 <p>Calculate the deviance.</p>
 <div class="opts">
 <p>(A) 1.151</p>
@@ -488,7 +523,9 @@
 <p>(D) 0.575</p>
 <p>(E) 3.301</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>log 連結、有截距的 Poisson 迴歸，觀察值 0、2、4，配適值 1、2、3。求離差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sum y=\sum\hat\mu=6\)，可以用簡化式：\(2\left[0+2\ln1+4\ln\frac43\right]=8(0.28768)=2.301\)。</p>
-<p>(A) 忘了乘 2；(C) 用完整公式時只算了 \(y=0\) 那項的 \(-(0-1)=+1\)，漏了第三項的 \(-(4-3)\)。</p></div></div></article><article class="exercise concept-q" id="qC14-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A logistic regression on ungrouped data has observed responses 1, 0, 1 with fitted probabilities 0.8, 0.3, 0.6.</p>
+<p>(A) 忘了乘 2；(C) 用完整公式時只算了 \(y=0\) 那項的 \(-(0-1)=+1\)，漏了第三項的 \(-(4-3)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0、2、4</strong>：觀察值；<strong>1、2、3</strong>：配適值；兩者總和都是 6，簡化式可用。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A logistic regression on ungrouped data has observed responses 1, 0, 1 with fitted probabilities 0.8, 0.3, 0.6.</p>
 <p>Calculate the deviance.</p>
 <div class="opts">
 <p>(A) 1.091</p>
@@ -497,7 +534,9 @@
 <p>(D) 1.507</p>
 <p>(E) 2.181</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>未分組資料的 logistic 迴歸，觀察值 1、0、1，配適機率 0.8、0.3、0.6。求離差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(D=-2[\ln0.8+\ln(1-0.3)+\ln0.6]=-2(-0.2231-0.3567-0.5108)=2.181\)。</p>
-<p>(A) 忘了乘 2；(C) 對 \(y=0\) 誤用了 \(\ln0.3\)。</p></div></div></article><article class="exercise concept-q" id="qC14-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the saturated model and deviance is/are true.</p>
+<p>(A) 忘了乘 2；(C) 對 \(y=0\) 誤用了 \(\ln0.3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.8、0.6</strong>：y＝1 的兩筆用 \(\ln\hat\pi\)；<strong>1−0.3</strong>：y＝0 的那筆用 \(\ln(1-\hat\pi)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the saturated model and deviance is/are true.</p>
 <div class="items">
 <p>I. The saturated model has one parameter for each observation.</p>
 <p>II. The deviance of the saturated model is 0.</p>
@@ -523,7 +562,9 @@
 <p>(D) Do not reject; the critical value is 37.65</p>
 <p>(E) Reject; the critical value is 9.49</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 個參數的 Poisson GLM 配適 25 筆觀察，尺度離差 30.5。在 5% 用離差檢定模型配適，結論為何？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度 \(25-5=20\)，\(\chi^2_{20}\) 的 5% 臨界值 31.41，30.5 沒有超過，不拒絕。</p>
-<p>(B) 是自由度 19 的臨界值；(D) 是自由度 25；(C)、(E) 是自由度 5、4，把參數個數當成自由度。</p></div></div></article><article class="exercise concept-q" id="qC14-2-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-8</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In a GLM output, a coefficient estimate is 0.45 with standard error 0.20.</p>
+<p>(B) 是自由度 19 的臨界值；(D) 是自由度 25；(C)、(E) 是自由度 5、4，把參數個數當成自由度。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>30.5</strong>：尺度離差；<strong>25−5</strong>：自由度；<strong>31.41</strong>：\(\chi^2_{20}\) 的 5% 臨界值。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-2-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-8</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In a GLM output, a coefficient estimate is 0.45 with standard error 0.20.</p>
 <p>Determine the significance of this coefficient using a two-sided Wald test.</p>
 <div class="opts">
 <p>(A) Significant at 0.5%</p>
@@ -531,7 +572,9 @@
 <p>(C) Not significant at 10%</p>
 <p>(D) Significant at 5% but not at 1%</p>
 <p>(E) Significant at 10% but not at 5%</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 輸出中某係數估計 0.45、標準誤 0.20。用雙尾 Wald 檢定判斷顯著性。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(z=0.45/0.20=2.25\)，雙尾 p 值 \(2(1-\Phi(2.25))=0.0244\)。小於 0.05、大於 0.01。</p></div></div></article><article class="exercise concept-q" id="qC14-2-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-9</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Model A (4 parameters) has scaled deviance 45.2. Model B adds 2 parameters to model A and has scaled deviance 38.0.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 輸出中某係數估計 0.45、標準誤 0.20。用雙尾 Wald 檢定判斷顯著性。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(z=0.45/0.20=2.25\)，雙尾 p 值 \(2(1-\Phi(2.25))=0.0244\)。小於 0.05、大於 0.01。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.45、0.20</strong>：係數與標準誤，z＝2.25；雙尾 p 值是兩邊的尾機率。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-2-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.2-9</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Model A (4 parameters) has scaled deviance 45.2. Model B adds 2 parameters to model A and has scaled deviance 38.0.</p>
 <p>Determine the result of the likelihood ratio test of model A against model B at 5% significance.</p>
 <div class="opts">
 <p>(A) Do not reject model A, because 7.2 &lt; 9.49</p>
@@ -664,7 +707,10 @@
 <li>模型 3：\(446=392+2X\)，\(X=27\)，所以年齡＋車價共 26 個參數。</li>
 <li>車身：\(11-1=10\) 個參數。</li>
 </ul>
-<p>\(Y=1+26+10=37\)。</p></div></div></article><article class="exercise" id="q14-20"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.20 題</b><small>・講義 p.250・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:38] You are testing the addition of a new categorical variable into an existing GLM. You are given the following information:</p>
+<p>\(Y=1+26+10=37\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>414、392、11</strong>：模型 2 的 AIC、尺度離差、參數數，求出常數 c＝0。</li>
+<li><strong>446、392</strong>：模型 3 的 AIC 與離差，解出 X＝27；<strong>11−1</strong>：車身的參數數。</li>
+</ul></div></div></article><article class="exercise" id="q14-20"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.20 題</b><small>・講義 p.250・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:38] You are testing the addition of a new categorical variable into an existing GLM. You are given the following information:</p>
 <div class="items">
 <p>(i) The change in scaled deviance after adding the new variable is −53.</p>
 <p>(ii) The change in AIC after adding the new variable is −47.</p>
@@ -688,7 +734,10 @@
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-2\ell\) 的變化等於尺度離差的變化，−53。</p>
 <p>AIC：\(-53+2q=-47\)，新變數有 \(q=3\) 個參數。</p>
 <p>BIC：\(-53+3\ln n=-32\)，\(\ln n=7\)，\(n=e^7=1097\)。</p>
-<p>「原本 15 個參數」是多餘的資訊。</p></div></div></article><article class="exercise" id="q14-23"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.23 題</b><small>・講義 p.251・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:38] You are testing the addition of a new categorical variable into an existing GLM, and are given the following information:</p>
+<p>「原本 15 個參數」是多餘的資訊。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−53</strong>：尺度離差的變化，就是 \(-2\ell\) 的變化。</li>
+<li><strong>−47</strong>：AIC 的變化，解出新參數數 3；<strong>−32</strong>：BIC 的變化，解出 \(\ln n=7\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-23"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.23 題</b><small>・講義 p.251・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:38] You are testing the addition of a new categorical variable into an existing GLM, and are given the following information:</p>
 <div class="items">
 <p>(i) \(A\) is the change in AIC and \(B\) is the change in BIC after adding the new variable.</p>
 <p>(ii) \(B&gt;A+25\)</p>
@@ -705,7 +754,9 @@
 <div class="opts">
 <p>(A) 少於 3　(B) 3　(C) 4　(D) 5　(E) 多於 5</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩者的對數概似變化相同，差只在懲罰：\(B-A=q(\ln1500-2)=5.3132q&gt;25\)，\(q&gt;4.705\)，所以 \(q\ge5\)。</p>
-<p>類別數 \(=q+1\ge6\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>算出 \(q\ge5\) 就選 (D) 是錯的：\(q\) 是參數個數，類別數要再加 1。</p></div></div></article><article class="exercise" id="q14-24"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.24 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:32] You have three competing GLMs that each predict the number of claims under an insurance policy, and are evaluating the models using AIC and BIC. All models are trained on the same dataset of 300 observations. These models are summarized below:</p>
+<p>類別數 \(=q+1\ge6\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>25</strong>：題目給的 B−A 下限；<strong>ln 1500−2</strong>：每個新參數 BIC 比 AIC 多罰的量。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>算出 \(q\ge5\) 就選 (D) 是錯的：\(q\) 是參數個數，類別數要再加 1。</p></div></div></article><article class="exercise" id="q14-24"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.24 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:32] You have three competing GLMs that each predict the number of claims under an insurance policy, and are evaluating the models using AIC and BIC. All models are trained on the same dataset of 300 observations. These models are summarized below:</p>
 <table>
 <thead>
 <tr>
@@ -755,7 +806,10 @@
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>給的是概似（不是對數概似），\(-2\ell=-2\ln L\)：6.176、5.740、5.712。</p>
 <p>AIC：\(6.176+8=14.18\)、\(5.740+10=15.74\)、\(5.712+12=17.71\)，模型 1 最好。</p>
 <p>BIC（\(\ln300=5.704\)）：28.99、34.26、39.93，模型 1 最好。</p>
-<p>只有 I 正確。</p></div></div></article><article class="exercise" id="q14-29"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.29 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model is used for claim frequency. One of the explanatory variables is age. Age is a categorical variable. There are 5 age groups. Model I includes age as an explanatory variable and Model II does not. The models are otherwise identical. You are given:</p>
+<p>只有 I 正確。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.0456、0.0567、0.0575</strong>：概似，先取對數乘 −2。</li>
+<li><strong>4、5、6</strong>：參數個數；<strong>ln 300</strong>：BIC 的懲罰係數。</li>
+</ul></div></div></article><article class="exercise" id="q14-29"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 14.29 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model is used for claim frequency. One of the explanatory variables is age. Age is a categorical variable. There are 5 age groups. Model I includes age as an explanatory variable and Model II does not. The models are otherwise identical. You are given:</p>
 <table>
 <thead>
 <tr>
@@ -778,7 +832,10 @@
 </tbody>
 </table>
 <p>Determine the AIC for Model II.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>理賠頻率的 GLM，年齡是 5 組的類別變數。模型 I 有年齡、模型 II 沒有，其他相同。模型 I 的尺度離差 20.7、AIC 139.8；模型 II 的尺度離差 23.9。求模型 II 的 AIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>135.0</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC \(=D^*+2p+\)常數。模型 II 的離差多 3.2，參數少 4（5 組年齡）。</p>
-<p>AIC\(_{\text{II}}=139.8+3.2-2(4)=135.0\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A GLM has maximized loglikelihood \(-100\) and 5 estimated parameters.</p>
+<p>AIC\(_{\text{II}}=139.8+3.2-2(4)=135.0\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20.7、23.9</strong>：模型 I、II 的尺度離差；<strong>139.8</strong>：模型 I 的 AIC。</li>
+<li><strong>4</strong>：年齡 5 組，模型 II 少 4 個參數。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A GLM has maximized loglikelihood \(-100\) and 5 estimated parameters.</p>
 <p>Calculate the AIC.</p>
 <div class="opts">
 <p>(A) 205</p>
@@ -787,7 +844,9 @@
 <p>(D) 200</p>
 <p>(E) 105</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 的最大對數概似 −100，估計 5 個參數。求 AIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-2(-100)+2(5)=210\)。</p>
-<p>(A) 懲罰只加 5；(B) 懲罰用減的；(E) 沒乘 2。</p></div></div></article><article class="exercise concept-q" id="qC14-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A GLM fitted to 100 observations has maximized loglikelihood \(-100\) and 5 estimated parameters.</p>
+<p>(A) 懲罰只加 5；(B) 懲罰用減的；(E) 沒乘 2。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−100</strong>：對數概似，乘 −2；<strong>5</strong>：參數數，AIC 罰 \(2p\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A GLM fitted to 100 observations has maximized loglikelihood \(-100\) and 5 estimated parameters.</p>
 <p>Calculate the BIC.</p>
 <div class="opts">
 <p>(A) 210.0</p>
@@ -796,7 +855,9 @@
 <p>(D) 223.0</p>
 <p>(E) 246.1</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>100 筆觀察的 GLM，最大對數概似 −100，5 個參數。求 BIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(200+5\ln100=200+23.03=223.0\)。</p>
-<p>(A) 是 AIC；(B) 只加了 \(\ln100\) 一次；(E) 用了 \(10\ln100\)。</p></div></div></article><article class="exercise concept-q" id="qC14-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Three GLMs fitted to the same data have the following loglikelihoods and numbers of parameters: Model 1: \(-120.0\), 3; Model 2: \(-117.0\), 5; Model 3: \(-115.5\), 8.</p>
+<p>(A) 是 AIC；(B) 只加了 \(\ln100\) 一次；(E) 用了 \(10\ln100\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5 ln 100</strong>：BIC 罰 \(p\ln n\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Three GLMs fitted to the same data have the following loglikelihoods and numbers of parameters: Model 1: \(-120.0\), 3; Model 2: \(-117.0\), 5; Model 3: \(-115.5\), 8.</p>
 <p>Determine the model selected by AIC.</p>
 <div class="opts">
 <p>(A) Model 1</p>
@@ -804,7 +865,9 @@
 <p>(C) Model 3</p>
 <p>(D) Models 1 and 2 tie</p>
 <p>(E) Models 2 and 3 tie</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組資料的三個 GLM：模型 1 對數概似 −120.0、3 個參數；模型 2 −117.0、5 個；模型 3 −115.5、8 個。AIC 選哪一個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC：\(240+6=246\)、\(234+10=244\)、\(231+16=247\)。模型 2 最小。</p></div></div></article><article class="exercise concept-q" id="qC14-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Use the models of the previous question, fitted to 50 observations.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組資料的三個 GLM：模型 1 對數概似 −120.0、3 個參數；模型 2 −117.0、5 個；模型 3 −115.5、8 個。AIC 選哪一個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC：\(240+6=246\)、\(234+10=244\)、\(231+16=247\)。模型 2 最小。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−120.0、−117.0、−115.5</strong>：三個模型的對數概似；<strong>3、5、8</strong>：參數數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Use the models of the previous question, fitted to 50 observations.</p>
 <p>Determine the model selected by BIC.</p>
 <div class="opts">
 <p>(A) Model 1</p>
@@ -812,14 +875,18 @@
 <p>(C) Model 3</p>
 <p>(D) Models 1 and 2 tie</p>
 <p>(E) Models 2 and 3 tie</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的三個模型，資料有 50 筆。BIC 選哪一個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ln50=3.912\)。BIC：\(240+11.74=251.74\)、\(234+19.56=253.56\)、\(231+31.30=262.30\)。模型 1 最小。BIC 懲罰較重，選了比 AIC 更小的模型。</p></div></div></article><article class="exercise concept-q" id="qC14-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine the smallest number of observations \(n\) for which BIC imposes a larger penalty per parameter than AIC.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的三個模型，資料有 50 筆。BIC 選哪一個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ln50=3.912\)。BIC：\(240+11.74=251.74\)、\(234+19.56=253.56\)、\(231+31.30=262.30\)。模型 1 最小。BIC 懲罰較重，選了比 AIC 更小的模型。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ln 50＝3.912</strong>：每個參數的 BIC 懲罰。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine the smallest number of observations \(n\) for which BIC imposes a larger penalty per parameter than AIC.</p>
 <div class="opts">
 <p>(A) 2</p>
 <p>(B) 3</p>
 <p>(C) 5</p>
 <p>(D) 7</p>
 <p>(E) 8</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>觀察數 \(n\) 最少多少時，BIC 對每個參數的懲罰會比 AIC 大？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>需要 \(\ln n&gt;2\)，即 \(n&gt;e^2=7.389\)，所以 \(n\ge8\)。</p></div></div></article><article class="exercise concept-q" id="qC14-3-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-6</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>An analyst considers adding a categorical variable with 5 levels to a GLM. AIC is used for model selection.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>觀察數 \(n\) 最少多少時，BIC 對每個參數的懲罰會比 AIC 大？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>需要 \(\ln n&gt;2\)，即 \(n&gt;e^2=7.389\)，所以 \(n\ge8\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ln n＞2</strong>：BIC 每參數罰 \(\ln n\)、AIC 罰 2。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-3-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-6</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>An analyst considers adding a categorical variable with 5 levels to a GLM. AIC is used for model selection.</p>
 <p>Determine the minimum increase in loglikelihood needed for the larger model to be selected.</p>
 <div class="opts">
 <p>(A) 2</p>
@@ -828,7 +895,9 @@
 <p>(D) 8</p>
 <p>(E) 10</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>考慮在 GLM 加入 5 類的類別變數，用 AIC 選模型。對數概似至少要增加多少，才會選大模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>5 類有 4 個參數，AIC 多罰 \(2\times4=8\)；\(-2\ell\) 要減少超過 8，即對數概似增加超過 4。</p>
-<p>(D) 是 \(-2\ell\) 要減少的量；(E) 把類別數當參數個數。</p></div></div></article><article class="exercise concept-q" id="qC14-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Two GLMs are fitted to the same data. Model 1 has scaled deviance 40 with 6 parameters and AIC 150. Model 2 has scaled deviance 48 with 3 parameters.</p>
+<p>(D) 是 \(-2\ell\) 要減少的量；(E) 把類別數當參數個數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：5 類扣掉基準；<strong>2×4</strong>：AIC 多罰的量，換成對數概似要除以 2。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Two GLMs are fitted to the same data. Model 1 has scaled deviance 40 with 6 parameters and AIC 150. Model 2 has scaled deviance 48 with 3 parameters.</p>
 <p>Calculate the AIC of Model 2.</p>
 <div class="opts">
 <p>(A) 158</p>
@@ -837,7 +906,9 @@
 <p>(D) 152</p>
 <p>(E) 142</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組資料的兩個 GLM：模型 1 尺度離差 40、6 個參數、AIC 150；模型 2 尺度離差 48、3 個參數。求模型 2 的 AIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC \(=D^*+2p+\)常數。差：\((48-40)+2(3-6)=8-6=2\)，AIC \(=152\)。</p>
-<p>(A) 漏了參數的差；(E) 把 8 和 6 的符號弄反。</p></div></div></article></div></section><section class="unit" id="s4"><h2>14.4 max-scaled \(R^2\) 與 pseudo-\(R^2\)</h2><p>兩個仿照 \(R^2\) 的指標，都用到只有截距的模型 \(\ell_0\)。</p>
+<p>(A) 漏了參數的差；(E) 把 8 和 6 的符號弄反。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>48−40</strong>：尺度離差的差；<strong>2(3−6)</strong>：參數懲罰的差；<strong>150</strong>：模型 1 的 AIC。</li>
+</ul></div></div></article></div></section><section class="unit" id="s4"><h2>14.4 max-scaled \(R^2\) 與 pseudo-\(R^2\)</h2><p>兩個仿照 \(R^2\) 的指標，都用到只有截距的模型 \(\ell_0\)。</p>
 <p><strong>max-scaled \(R^2\)</strong>：
 \[R^2_{\text{ms}}=1-\left(\frac{\exp(\ell_0/n)}{\exp(\ell(\mathbf b)/n)}\right)^2,\qquad \text{max-scaled }R^2=\frac{R^2_{\text{ms}}}{1-\big(\exp(\ell_0/n)\big)^2}.\tag{14.14–14.15}\]
 第一個式子不會小於 0 但到不了 1，所以再除以它的最大值，讓完美模型等於 1。這裡的對數概似要用<strong>完整的</strong>值（含 \(\ln y!\) 之類的常數），因為公式不是差。</p>
@@ -891,7 +962,10 @@
 <li>目前模型：\(\ell=-22+(\ln1.2+3\ln2.6+4\ln4.2+6\ln6.8+8\ln7.2)=14.0834\)。</li>
 <li>飽和模型 \(\lambda_i=y_i\)：\(\ell_{\max}=-22+(3\ln3+4\ln4+6\ln6+8\ln8)=14.2271\)。</li>
 </ul>
-<p>pseudo-\(R^2=\frac{14.0834-10.5953}{14.2271-10.5953}=0.9604\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（2 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-4-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.4-1</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For a GLM, the loglikelihood of the intercept-only model is \(-50\), of the fitted model is \(-40\), and of the saturated model is \(-30\).</p>
+<p>pseudo-\(R^2=\frac{14.0834-10.5953}{14.2271-10.5953}=0.9604\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1,1.2)、…</strong>：實際值與配適值；<strong>4.4</strong>：最小模型的配適值（平均）。</li>
+<li><strong>−22</strong>：\(-\sum\lambda_i\)，三個模型的配適值總和都是 22。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（2 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC14-4-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.4-1</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For a GLM, the loglikelihood of the intercept-only model is \(-50\), of the fitted model is \(-40\), and of the saturated model is \(-30\).</p>
 <p>Calculate the pseudo-\(R^2\).</p>
 <div class="opts">
 <p>(A) 0.50</p>
@@ -899,7 +973,9 @@
 <p>(C) 0.25</p>
 <p>(D) 0.80</p>
 <p>(E) 0.33</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM：只有截距 −50、目前模型 −40、飽和模型 −30。求 pseudo-\(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{-40+50}{-30+50}=\frac{10}{20}=0.5\)。(B) 是 \(10/50\)；(C) 是 \(10/40\)。</p></div></div></article><article class="exercise concept-q" id="qC14-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For a normal linear regression model, determine which of the following equals the pseudo-\(R^2\) statistic.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM：只有截距 −50、目前模型 −40、飽和模型 −30。求 pseudo-\(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{-40+50}{-30+50}=\frac{10}{20}=0.5\)。(B) 是 \(10/50\)；(C) 是 \(10/40\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−50、−40、−30</strong>：只有截距、目前、飽和模型的對數概似。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>For a normal linear regression model, determine which of the following equals the pseudo-\(R^2\) statistic.</p>
 <div class="opts">
 <p>(A) The adjusted \(R^2\)</p>
 <p>(B) The ordinary \(R^2\), Regression SS / Total SS</p>
@@ -977,7 +1053,9 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>(C) 1.50</p>
 <p>(D) 1.06</p>
 <p>(E) 3.00</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson 迴歸某觀察 \(y=7\)、\(\hat\mu=4\)，求 Pearson 殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{7-4}{\sqrt4}=1.5\)。(A) 除以 \(\hat\mu\)；(B) 是平方（對 Pearson 卡方的貢獻）；(E) 是原始殘差。</p></div></div></article><article class="exercise concept-q" id="qC14-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>For a Poisson regression, an observation has \(y=0\) and \(\hat\mu=0.5\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson 迴歸某觀察 \(y=7\)、\(\hat\mu=4\)，求 Pearson 殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{7-4}{\sqrt4}=1.5\)。(A) 除以 \(\hat\mu\)；(B) 是平方（對 Pearson 卡方的貢獻）；(E) 是原始殘差。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7、4</strong>：y 與 \(\hat\mu\)；分母 \(\sqrt{\hat\mu}\) 是 Poisson 的標準差。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>For a Poisson regression, an observation has \(y=0\) and \(\hat\mu=0.5\).</p>
 <p>Calculate the deviance residual.</p>
 <div class="opts">
 <p>(A) 0.707</p>
@@ -986,7 +1064,9 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>(D) 1.000</p>
 <p>(E) −1.000</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson 迴歸某觀察 \(y=0\)、\(\hat\mu=0.5\)，求離差殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(y=0\)，\(y\ln(y/\hat\mu)\) 省略，剩 \(-(y-\hat\mu)=0.5\)。\(d=-\sqrt{2(0.5)}=-1\)（\(y&lt;\hat\mu\)，取負號）。</p>
-<p>(B) 是 Pearson 殘差 \(\frac{-0.5}{\sqrt{0.5}}\)；(D) 符號錯。</p></div></div></article><article class="exercise concept-q" id="qC14-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.5-3</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which statement about GLM residuals is correct.</p>
+<p>(B) 是 Pearson 殘差 \(\frac{-0.5}{\sqrt{0.5}}\)；(D) 符號錯。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0、0.5</strong>：y 與 \(\hat\mu\)；y＝0 時 \(y\ln(y/\hat\mu)\) 當作 0。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC14-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C14.5-3</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which statement about GLM residuals is correct.</p>
 <div class="opts">
 <p>(A) The sum of squared deviance residuals equals the (scaled) deviance, and the sum of squared Pearson residuals equals the Pearson chi-square statistic</p>
 <p>(B) Raw residuals \(y_i-\hat\mu_i\) have a common variance in any GLM</p>
@@ -1026,7 +1106,10 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>求 Pearson 卡方統計量。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.9881</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\sum y_i=9=\sum\hat y_i\)，分母是 \(\hat y_i\)，可以用 (14.2)：
 \[\sum\frac{y_i^2}{\hat y_i}-\sum y_i=\frac{1}{0.7}+\frac{1}{0.8}+\frac{1}{1.2}+\frac{4}{1.5}+\frac{4}{2.1}+\frac{4}{2.1}-9=9.9881-9=0.9881 .\]
-（\(y=0\) 的兩項分子是 0。直接用 (14.3) 也得到同樣結果。）</p></div></div></article><article class="exercise" id="q14-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.4 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F16:41] A modeler is considering revising a linear model for claim counts with age as an explanatory variable. It is currently being included in the model as a continuous variable with no interactions.</p>
+（\(y=0\) 的兩項分子是 0。直接用 (14.3) 也得到同樣結果。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0、0、1、…</strong>：實際值；<strong>0.2、0.4、0.7、…</strong>：配適值，也是 Poisson 的變異數。</li>
+<li><strong>9</strong>：\(\sum y=\sum\hat y\)，所以可以用 \(\sum y^2/\hat y-\sum y\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.4 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F16:41] A modeler is considering revising a linear model for claim counts with age as an explanatory variable. It is currently being included in the model as a continuous variable with no interactions.</p>
 <p>Determine which of the following statements is false.</p>
 <div class="opts">
 <p>(A) Including age as a categorical variable with more than two levels would increase the model degrees of freedom.</p>
@@ -1044,8 +1127,12 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>(E) 錯：精簡（parsimonious）是指變數少；加交互作用讓模型更複雜。</p>
 <p>(A) 對：\(c\) 類變數用 \(c-1\) 個參數，比 1 個多。(B) 對：多加變數離差不會增加。(C) 對：殘差圖可以看出非線性。(D) 對：這就是 VIF 的做法（<a href="ch05.html">第 5 章</a>）。</p></div></div></article><article class="exercise" id="q14-5"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.5 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model, the loglikelihood of the saturated model is −42.51 and the deviance of the model under consideration is 21.20.</p>
 <p>Calculate the loglikelihood of the model under consideration.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>某 GLM 的飽和模型對數概似為 −42.51，目前模型的離差為 21.20。求目前模型的對數概似。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>−53.11</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(D=2(\ell_{\max}-\ell)\)：\(21.20=2(-42.51-\ell)\)，\(\ell=-42.51-10.60=-53.11\)。</p>
-<p>（這裡把離差當成尺度離差，\(\phi=1\)。）</p></div></div></article><article class="exercise" id="q14-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.7 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a normal linear model, the deviance is 22.52. The model has 25 observations and 5 parameters (4 explanatory variables and an intercept).</p>
-<p>Calculate the residual standard error of the regression.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>常態線性模型的離差為 22.52，有 25 筆觀察、5 個參數（4 個解釋變數加截距）。求迴歸的殘差標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.0611</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>常態模型的離差就是殘差平方和。\(s=\sqrt{\frac{22.52}{25-5}}=1.0611\)。</p></div></div></article><article class="exercise" id="q14-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.11 題</b><small>・講義 p.248・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:34] Determine which of the following statements are true.</p>
+<p>（這裡把離差當成尺度離差，\(\phi=1\)。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−42.51</strong>：飽和模型的對數概似；<strong>21.20</strong>：離差，除以 2 再從飽和模型扣掉。</li>
+</ul></div></div></article><article class="exercise" id="q14-7"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.7 題</b><small>・講義 p.246・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a normal linear model, the deviance is 22.52. The model has 25 observations and 5 parameters (4 explanatory variables and an intercept).</p>
+<p>Calculate the residual standard error of the regression.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>常態線性模型的離差為 22.52，有 25 筆觀察、5 個參數（4 個解釋變數加截距）。求迴歸的殘差標準誤。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.0611</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>常態模型的離差就是殘差平方和。\(s=\sqrt{\frac{22.52}{25-5}}=1.0611\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>22.52</strong>：常態模型的離差就是殘差平方和；<strong>25−5</strong>：自由度。</li>
+</ul></div></div></article><article class="exercise" id="q14-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.11 題</b><small>・講義 p.248・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:34] Determine which of the following statements are true.</p>
 <div class="items">
 <p>I. The deviance is useful for testing the significance of explanatory variables in nested models.</p>
 <p>II. The deviance for normal distributions is proportional to the residual sum of squares.</p>
@@ -1102,7 +1189,10 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>(C) 在 2.5% 拒絕，在 1% 不拒絕。</p>
 <p>(D) 在 5% 拒絕，在 2.5% 不拒絕。</p>
 <p>(E) 在 5% 不拒絕。</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(134.88-130.52)=8.72\)，自由度 2。臨界值 7.378（2.5%）、9.210（1%），8.72 介於兩者之間。</p></div></div></article><article class="exercise" id="q14-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.15 題</b><small>・講義 p.249・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>The scaled deviance for a fitted generalized linear model with 5 parameters \(\beta_0,\beta_1,\ldots,\beta_4\) is 52.08. The null hypothesis is \(H_0:\beta_4=0\). If \(\beta_4\) is set equal to 0, the scaled deviance is 55.98.</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(134.88-130.52)=8.72\)，自由度 2。臨界值 7.378（2.5%）、9.210（1%），8.72 介於兩者之間。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−130.52、−134.88</strong>：完整與受限模型的對數概似；<strong>2</strong>：\(\beta_4,\beta_5\)。</li>
+<li><strong>7.378、9.210</strong>：\(\chi^2_2\) 的 2.5% 與 1% 臨界值。</li>
+</ul></div></div></article><article class="exercise" id="q14-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.15 題</b><small>・講義 p.249・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>The scaled deviance for a fitted generalized linear model with 5 parameters \(\beta_0,\beta_1,\ldots,\beta_4\) is 52.08. The null hypothesis is \(H_0:\beta_4=0\). If \(\beta_4\) is set equal to 0, the scaled deviance is 55.98.</p>
 <p>Using the likelihood ratio test, which of the following statements is correct?</p>
 <div class="opts">
 <p>(A) Reject \(H_0\) at 0.5% significance.</p>
@@ -1117,7 +1207,10 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>(C) 在 2.5% 拒絕，在 1% 不拒絕。</p>
 <p>(D) 在 5% 拒絕，在 2.5% 不拒絕。</p>
 <p>(E) 在 5% 不拒絕。</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(55.98-52.08=3.90\)，自由度 1。臨界值 3.841（5%）、5.024（2.5%）。</p></div></div></article><article class="exercise" id="q14-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.17 題</b><small>・講義 p.249・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given the following results for two generalized linear models fit to the same data:</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(55.98-52.08=3.90\)，自由度 1。臨界值 3.841（5%）、5.024（2.5%）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>52.08、55.98</strong>：完整與受限模型的尺度離差，相減就是 LRT；<strong>1</strong>：一個參數。</li>
+<li><strong>3.841、5.024</strong>：\(\chi^2_1\) 的 5%、2.5% 臨界值。</li>
+</ul></div></div></article><article class="exercise" id="q14-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.17 題</b><small>・講義 p.249・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given the following results for two generalized linear models fit to the same data:</p>
 <table>
 <thead>
 <tr>
@@ -1137,7 +1230,9 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 </tbody>
 </table>
 <p>Calculate the likelihood ratio statistic to test \(\beta_1=\beta_2=\beta_3=0\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組資料配適兩個 GLM：\(g(\mu)=\beta_0\) 的 AIC 89.2；\(g(\mu)=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3\) 的 AIC 88.4。求檢定 \(\beta_1=\beta_2=\beta_3=0\) 的概似比統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>6.8</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(-2\ell=\text{AIC}-2p\)：第一個模型 \(89.2-2=87.2\)；第二個模型 \(88.4-8=80.4\)。</p>
-<p>概似比統計量 \(=2(\ell_2-\ell_1)=87.2-80.4=6.8\)。</p></div></div></article><article class="exercise" id="q14-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.18 題</b><small>・講義 p.250・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:36] You are given the following information for two potential logistic models used to predict the occurrence of a claim:</p>
+<p>概似比統計量 \(=2(\ell_2-\ell_1)=87.2-80.4=6.8\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>89.2、88.4</strong>：兩個模型的 AIC；<strong>2、8</strong>：\(2p\)，p＝1 與 4。</li>
+</ul></div></div></article><article class="exercise" id="q14-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.18 題</b><small>・講義 p.250・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:36] You are given the following information for two potential logistic models used to predict the occurrence of a claim:</p>
 <p>Model 1 (AIC = 262.68): (Intercept) −3.264; Vehicle Value (in 000s) 0.212; Gender—Female 0.000; Gender—Male 0.727.</p>
 <p>Model 2 (AIC = 263.39): (Intercept) −2.894; Gender—Female 0.000; Gender—Male 0.727.</p>
 <p>AIC is used to select the most appropriate model.</p>
@@ -1158,7 +1253,10 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>(D) 至少 0.45，小於 0.60</p>
 <p>(E) 至少 0.60</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC 小的模型 1 較好。\(\eta=-3.264+12(0.212)+0.727=0.007\)，\(\pi=\frac{e^{0.007}}{1+e^{0.007}}=0.5017\)。</p></div></div></article><article class="exercise" id="q14-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.21 題</b><small>・講義 p.251・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:35] You are given the following information about three candidates for a Poisson frequency GLM on a group of condominium policies:</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC 小的模型 1 較好。\(\eta=-3.264+12(0.212)+0.727=0.007\)，\(\pi=\frac{e^{0.007}}{1+e^{0.007}}=0.5017\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>262.68、263.39</strong>：兩個模型的 AIC，選小的模型 1。</li>
+<li><strong>−3.264、12×0.212、0.727</strong>：截距、車價（千元）、男性。</li>
+</ul></div></div></article><article class="exercise" id="q14-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.21 題</b><small>・講義 p.251・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:35] You are given the following information about three candidates for a Poisson frequency GLM on a group of condominium policies:</p>
 <table>
 <thead>
 <tr>
@@ -1222,7 +1320,10 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>模型 2 的參數個數</strong>：理賠指標是二元變數，1 個參數，所以模型 2 是 \(10-1=9\)。</p>
 <p><strong>\(\ln n\)</strong>：由模型 1，\(95{,}473.61182=95{,}408+5\ln n\)，\(\ln n=13.12236\)（\(n=500{,}000\)）。</p>
-<p><strong>差</strong>：BIC − AIC \(=p(\ln n-2)=9(11.12236)=100.10\)。</p></div></div></article><article class="exercise" id="q14-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.22 題</b><small>・講義 p.251・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:37] Determine which of the following GLM selection considerations is true.</p>
+<p><strong>差</strong>：BIC − AIC \(=p(\ln n-2)=9(11.12236)=100.10\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10−1</strong>：模型 3 的 df 減去理賠指標的 1 個參數。</li>
+<li><strong>95,473.61182、95,408</strong>：模型 1 的 BIC 與 \(-2\ell\)，相減除以 5 得 \(\ln n\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.22 題</b><small>・講義 p.251・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:37] Determine which of the following GLM selection considerations is true.</p>
 <div class="opts">
 <p>(A) The model with the largest AIC is always the best model in model selection process.</p>
 <p>(B) The model with the largest BIC is always the best model in model selection process.</p>
@@ -1238,10 +1339,21 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <p>(E) 其他條件相同，觀察數超過 1000 時，BIC 對參數個數的懲罰比 AIC 重。</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>每個參數 BIC 罰 \(\ln n\)、AIC 罰 2；\(n&gt;1000\) 時 \(\ln n&gt;6.9&gt;2\)。（其實 \(n\ge8\) 就成立。）</p>
 <p>(A)、(B)、(C) 都相反：越小越好。</p></div></div></article><article class="exercise" id="q14-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.25 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given a set of 65 observations. Two models are proposed for the underlying distribution. The models only differ in that the first model includes a categorical variable with 4 categories and the second one doesn't. Let \(l_1\) be the loglikelihood of the first model and let \(l_2\) be the loglikelihood of the second model.</p>
-<p>Calculate the most by which \(l_1\) may exceed \(l_2\), using the Akaike Information Criterion, if the second model is preferred.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>65 筆觀察，兩個模型只差在第一個模型多了一個 4 類的類別變數。\(\ell_1\)、\(\ell_2\) 分別是兩個模型的對數概似。若依 AIC 偏好第二個模型，\(\ell_1\) 最多比 \(\ell_2\) 大多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>4 類的變數有 3 個參數。AIC 相等時 \(-2\ell_1+2(p+3)=-2\ell_2+2p\)，即 \(\ell_1-\ell_2=3\)。超過 3 才會選第一個模型。</p></div></div></article><article class="exercise" id="q14-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.26 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.25. Calculate the most by which \(l_1\) may exceed \(l_2\), using the Bayesian Information Criterion, if the second model is preferred.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-25">14.25</a>，改用 BIC。\(\ell_1\) 最多比 \(\ell_2\) 大多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>6.262</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ell_1-\ell_2=\frac{3\ln65}{2}=6.262\)。</p></div></div></article><article class="exercise" id="q14-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.27 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.25. Calculate the most by which \(l_1\) may exceed \(l_2\), using the likelihood ratio test at 5% significance, if the second model is preferred.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-25">14.25</a>，改用 5% 的概似比檢定。\(\ell_1\) 最多比 \(\ell_2\) 大多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3.908</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(\ell_1-\ell_2)\sim\chi^2_3\)，臨界值 7.815：\(\ell_1-\ell_2=3.908\)。</p>
-<p>（三種方法的門檻：AIC 3 &lt; LRT 3.908 &lt; BIC 6.262。）</p></div></div></article><article class="exercise" id="q14-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.28 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given two models based on the same \(n\) observations. The loglikelihood of the first model is −110.52 and the loglikelihood of the second model is −105.34. The second model has 2 more parameters than the first model. The Bayesian Information Criterion is used to select the best model.</p>
-<p>Determine the highest \(n\) for which the second model is selected.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組 \(n\) 筆觀察的兩個模型：第一個對數概似 −110.52；第二個 −105.34，多 2 個參數。用 BIC 選模型。求會選第二個模型的最大 \(n\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>177</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第二個模型的 BIC 比較小：\(-2\ell_2+2\ln n&lt;-2\ell_1\)（相同的 \(p_1\ln n\) 兩邊消掉），即 \(210.68+2\ln n&lt;221.04\)，\(\ln n&lt;5.18\)，\(n&lt;177.68\)。最大 \(n=177\)。</p></div></div></article><article class="exercise" id="q14-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.31 題</b><small>・講義 p.253・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.30. Calculate the max-scaled \(R^2\) statistic for this fit.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-30">14.30</a>。求 max-scaled \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7597</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>這裡要用完整的對數概似（減去 \(\ln\prod y_i!=\ln(1!\,3!\,4!\,6!\,8!)=22.1537\)）：\(\ell_0=-11.5584\)、\(\ell=-8.0703\)。
-\[R^2_{\text{ms}}=1-\left(\frac{e^{-11.5584/5}}{e^{-8.0703/5}}\right)^2=0.75222,\qquad\text{max-scaled}=\frac{0.75222}{1-e^{-2(11.5584)/5}}=0.7597 .\]</p></div></div></article><article class="exercise" id="q14-32"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.32 題</b><small>・講義 p.253・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model has an exponential response variable. There are 5 observations with actual and fitted values as follows:</p>
+<p>Calculate the most by which \(l_1\) may exceed \(l_2\), using the Akaike Information Criterion, if the second model is preferred.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>65 筆觀察，兩個模型只差在第一個模型多了一個 4 類的類別變數。\(\ell_1\)、\(\ell_2\) 分別是兩個模型的對數概似。若依 AIC 偏好第二個模型，\(\ell_1\) 最多比 \(\ell_2\) 大多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>4 類的變數有 3 個參數。AIC 相等時 \(-2\ell_1+2(p+3)=-2\ell_2+2p\)，即 \(\ell_1-\ell_2=3\)。超過 3 才會選第一個模型。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：4 類變數的參數數；AIC 每個參數罰 2，相等時 \(\ell_1-\ell_2=3\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.26 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.25. Calculate the most by which \(l_1\) may exceed \(l_2\), using the Bayesian Information Criterion, if the second model is preferred.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-25">14.25</a>，改用 BIC。\(\ell_1\) 最多比 \(\ell_2\) 大多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>6.262</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ell_1-\ell_2=\frac{3\ln65}{2}=6.262\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3 ln 65 / 2</strong>：BIC 每個參數罰 \(\ln n\)，換成對數概似的差要除以 2。</li>
+</ul></div></div></article><article class="exercise" id="q14-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.27 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.25. Calculate the most by which \(l_1\) may exceed \(l_2\), using the likelihood ratio test at 5% significance, if the second model is preferred.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-25">14.25</a>，改用 5% 的概似比檢定。\(\ell_1\) 最多比 \(\ell_2\) 大多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>3.908</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(\ell_1-\ell_2)\sim\chi^2_3\)，臨界值 7.815：\(\ell_1-\ell_2=3.908\)。</p>
+<p>（三種方法的門檻：AIC 3 &lt; LRT 3.908 &lt; BIC 6.262。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7.815</strong>：\(\chi^2_3\) 的 5% 臨界值，除以 2。</li>
+</ul></div></div></article><article class="exercise" id="q14-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.28 題</b><small>・講義 p.252・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given two models based on the same \(n\) observations. The loglikelihood of the first model is −110.52 and the loglikelihood of the second model is −105.34. The second model has 2 more parameters than the first model. The Bayesian Information Criterion is used to select the best model.</p>
+<p>Determine the highest \(n\) for which the second model is selected.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同一組 \(n\) 筆觀察的兩個模型：第一個對數概似 −110.52；第二個 −105.34，多 2 個參數。用 BIC 選模型。求會選第二個模型的最大 \(n\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>177</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第二個模型的 BIC 比較小：\(-2\ell_2+2\ln n&lt;-2\ell_1\)（相同的 \(p_1\ln n\) 兩邊消掉），即 \(210.68+2\ln n&lt;221.04\)，\(\ln n&lt;5.18\)，\(n&lt;177.68\)。最大 \(n=177\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−110.52、−105.34</strong>：兩個模型的對數概似；<strong>2</strong>：多的參數，BIC 罰 \(2\ln n\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.31 題</b><small>・講義 p.253・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.30. Calculate the max-scaled \(R^2\) statistic for this fit.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-30">14.30</a>。求 max-scaled \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7597</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>這裡要用完整的對數概似（減去 \(\ln\prod y_i!=\ln(1!\,3!\,4!\,6!\,8!)=22.1537\)）：\(\ell_0=-11.5584\)、\(\ell=-8.0703\)。
+\[R^2_{\text{ms}}=1-\left(\frac{e^{-11.5584/5}}{e^{-8.0703/5}}\right)^2=0.75222,\qquad\text{max-scaled}=\frac{0.75222}{1-e^{-2(11.5584)/5}}=0.7597 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>22.1537</strong>：\(\ln(1!\,3!\,4!\,6!\,8!)\)，這題要用完整的對數概似。</li>
+<li><strong>5</strong>：n；max-scaled 要除以上限 \(1-e^{2\ell_0/n}\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-32"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.32 題</b><small>・講義 p.253・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model has an exponential response variable. There are 5 observations with actual and fitted values as follows:</p>
 <table>
 <thead>
 <tr>
@@ -1271,7 +1383,19 @@ Poisson：\(d_i=\mathrm{sign}(y_i-\hat\mu_i)\sqrt{2\big[y_i\ln\frac{y_i}{\hat\mu
 <li>最小模型（\(\mu=3\)）：\(\ell_0=-5\ln3-15/3=-10.4931\)。</li>
 <li>飽和模型（\(\mu_i=y_i\)）：\(\ell_{\max}=-\ln120-5=-9.7875\)。</li>
 </ul>
-<p>pseudo-\(R^2=\frac{-10.0002+10.4931}{-9.7875+10.4931}=0.6985\)。</p></div></div></article><article class="exercise" id="q14-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.33 題</b><small>・講義 p.253・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.32. Calculate the max-scaled \(R^2\) statistic.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-32">14.32</a>。求 max-scaled \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1817</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[R^2_{\text{ms}}=1-\left(\frac{e^{-10.4931/5}}{e^{-10.0002/5}}\right)^2=0.17893,\qquad\text{max-scaled}=\frac{0.17893}{1-e^{-2(10.4931)/5}}=\frac{0.17893}{0.98496}=0.1817 .\]</p></div></div></article><article class="exercise" id="q14-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.35 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model, the response distribution is binomial. For a cell with observed value 0, the fitted probability is 0.180.</p>
-<p>Calculate the Pearson residual for that cell.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二項反應的 GLM 中，某格觀察值為 0，配適機率為 0.180。求該格的 Pearson 殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>−0.4685</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{0-0.18}{\sqrt{0.18(0.82)}}=-0.4685\)。</p></div></div></article><article class="exercise" id="q14-36"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.36 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.35. Calculate the deviance residual for the cell.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-35">14.35</a>，求該格的離差殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>−0.6300</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(y=0\)，只剩 \((1-y)\ln\frac{1-y}{1-\hat\pi}=\ln\frac{1}{0.82}=0.19845\)。\(d=-\sqrt{2(0.19845)}=-0.6300\)（\(y&lt;\hat\pi\)，取負號）。</p></div></div></article><article class="exercise" id="q14-37"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.37 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model with 5 observations, the deviance residuals are 0.125, 0.342, −0.207, 0.408, −0.603.</p>
-<p>Calculate the scaled deviance.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 筆觀察的 GLM，離差殘差為 0.125、0.342、−0.207、0.408、−0.603。求尺度離差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7055</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>離差殘差的平方和就是尺度離差：\(0.0156+0.1170+0.0428+0.1665+0.3636=0.7055\)。</p></div></div></article><article class="exercise" id="q14-38"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.38 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model, the response distribution is Poisson. You are given that \(y_5=10\) and \(\hat y_5=8\).</p>
-<p>Calculate the deviance residual \(d_5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson 反應的 GLM，\(y_5=10\)、\(\hat y_5=8\)。求離差殘差 \(d_5\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.6803</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(d_5=+\sqrt{2\left[10\ln\frac{10}{8}-(10-8)\right]}=\sqrt{2(0.23144)}=0.6803\)。</p></div></div></article></section><div class="navfoot"><a href="ch13.html">← 第 13 章</a><a href="ch15.html">第 15 章 →</a></div></main></body></html>
+<p>pseudo-\(R^2=\frac{-10.0002+10.4931}{-9.7875+10.4931}=0.6985\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.80、1.23、3.57、5.00、4.40</strong>：配適值；<strong>3</strong>：最小模型的平均。</li>
+</ul></div></div></article><article class="exercise" id="q14-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.33 題</b><small>・講義 p.253・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.32. Calculate the max-scaled \(R^2\) statistic.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-32">14.32</a>。求 max-scaled \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1817</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[R^2_{\text{ms}}=1-\left(\frac{e^{-10.4931/5}}{e^{-10.0002/5}}\right)^2=0.17893,\qquad\text{max-scaled}=\frac{0.17893}{1-e^{-2(10.4931)/5}}=\frac{0.17893}{0.98496}=0.1817 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−10.4931、−10.0002</strong>：上一題的 \(\ell_0\) 與 \(\ell\)；<strong>5</strong>：n。</li>
+</ul></div></div></article><article class="exercise" id="q14-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.35 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model, the response distribution is binomial. For a cell with observed value 0, the fitted probability is 0.180.</p>
+<p>Calculate the Pearson residual for that cell.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二項反應的 GLM 中，某格觀察值為 0，配適機率為 0.180。求該格的 Pearson 殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>−0.4685</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{0-0.18}{\sqrt{0.18(0.82)}}=-0.4685\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0、0.180</strong>：觀察值與配適機率；分母是二項的標準差 \(\sqrt{0.18\times0.82}\)。</li>
+</ul></div></div></article><article class="exercise" id="q14-36"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.36 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 14.35. Calculate the deviance residual for the cell.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch14.html#q14-35">14.35</a>，求該格的離差殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>−0.6300</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(y=0\)，只剩 \((1-y)\ln\frac{1-y}{1-\hat\pi}=\ln\frac{1}{0.82}=0.19845\)。\(d=-\sqrt{2(0.19845)}=-0.6300\)（\(y&lt;\hat\pi\)，取負號）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.82</strong>：\(1-\hat\pi\)；y＝0 時只剩 \(\ln\frac{1}{1-\hat\pi}\) 那一項。</li>
+</ul></div></div></article><article class="exercise" id="q14-37"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.37 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model with 5 observations, the deviance residuals are 0.125, 0.342, −0.207, 0.408, −0.603.</p>
+<p>Calculate the scaled deviance.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>5 筆觀察的 GLM，離差殘差為 0.125、0.342、−0.207、0.408、−0.603。求尺度離差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7055</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>離差殘差的平方和就是尺度離差：\(0.0156+0.1170+0.0428+0.1665+0.3636=0.7055\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.125、0.342、…</strong>：離差殘差，平方相加就是尺度離差。</li>
+</ul></div></div></article><article class="exercise" id="q14-38"><div class="ex-head"><span class="ex-tag">練習</span><b>第 14.38 題</b><small>・講義 p.254・<a href="#s5">回到對應概念</a></small></div><div class="prompt"><p>For a generalized linear model, the response distribution is Poisson. You are given that \(y_5=10\) and \(\hat y_5=8\).</p>
+<p>Calculate the deviance residual \(d_5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson 反應的 GLM，\(y_5=10\)、\(\hat y_5=8\)。求離差殘差 \(d_5\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.6803</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(d_5=+\sqrt{2\left[10\ln\frac{10}{8}-(10-8)\right]}=\sqrt{2(0.23144)}=0.6803\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、8</strong>：\(y_5\) 與 \(\hat y_5\)；y 比較大，取正號。</li>
+</ul></div></div></article></section><div class="navfoot"><a href="ch13.html">← 第 13 章</a><a href="ch15.html">第 15 章 →</a></div></main></body></html>

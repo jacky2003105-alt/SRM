@@ -99,7 +99,9 @@
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>時間數列：4　5　6　12　5　10　9　15。用長度 4 的移動平均，求最後一期的雙重平滑移動平均 \(\hat s^{(2)}_8\)。</p>
 <div class="opts">
 <p>(A) 8.5　(B) 8.6875　(C) 8.75　(D) 8.875　(E) 9.75</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_5=7\)，\(\hat s_6=8.25\)，\(\hat s_7=9\)，\(\hat s_8=9.75\)。\(\hat s^{(2)}_8=(7+8.25+9+9.75)/4=8.5\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(E) 9.75 是單次的 \(\hat s_8\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A series has \(y_1=6\), \(y_2=9\), \(y_3=12\), \(y_4=3\).</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_5=7\)，\(\hat s_6=8.25\)，\(\hat s_7=9\)，\(\hat s_8=9.75\)。\(\hat s^{(2)}_8=(7+8.25+9+9.75)/4=8.5\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7、8.25、9、9.75</strong>：第 5～8 期的長度 4 移動平均，再平均一次。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>(E) 9.75 是單次的 \(\hat s_8\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A series has \(y_1=6\), \(y_2=9\), \(y_3=12\), \(y_4=3\).</p>
 <p>Calculate the moving average \(\hat s_4\) with \(k=3\).</p>
 <div class="opts">
 <p>(A) 8</p>
@@ -107,7 +109,9 @@
 <p>(C) 9</p>
 <p>(D) 6</p>
 <p>(E) 10.5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>數列 6、9、12、3，求 \(k=3\) 的移動平均 \(\hat s_4\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((9+12+3)/3=8\)。(B) 是四項平均。</p></div></div></article><article class="exercise concept-q" id="qC21-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a moving average with \(k=4\), \(\hat s_{t-1}=10\), the new observation is \(y_t=16\), and the observation dropped is \(y_{t-4}=4\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>數列 6、9、12、3，求 \(k=3\) 的移動平均 \(\hat s_4\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((9+12+3)/3=8\)。(B) 是四項平均。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9、12、3</strong>：最後三個觀察。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a moving average with \(k=4\), \(\hat s_{t-1}=10\), the new observation is \(y_t=16\), and the observation dropped is \(y_{t-4}=4\).</p>
 <p>Calculate \(\hat s_t\).</p>
 <div class="opts">
 <p>(A) 11.5</p>
@@ -115,7 +119,9 @@
 <p>(C) 13</p>
 <p>(D) 14.5</p>
 <p>(E) 10</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(k=4\) 的移動平均，\(\hat s_{t-1}=10\)，新觀察 \(y_t=16\)，移出的 \(y_{t-4}=4\)。求 \(\hat s_t\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_t=\hat s_{t-1}+(y_t-y_{t-k})/k=10+12/4=13\)。</p></div></div></article><article class="exercise concept-q" id="qC21-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Double moving average smoothing with \(k=5\) gives \(\hat s_T=20\) and \(\hat s^{(2)}_T=16\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(k=4\) 的移動平均，\(\hat s_{t-1}=10\)，新觀察 \(y_t=16\)，移出的 \(y_{t-4}=4\)。求 \(\hat s_t\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_t=\hat s_{t-1}+(y_t-y_{t-k})/k=10+12/4=13\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10</strong>：前一期的移動平均；<strong>16、4</strong>：新加入與移出的觀察；<strong>4</strong>：k。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Double moving average smoothing with \(k=5\) gives \(\hat s_T=20\) and \(\hat s^{(2)}_T=16\).</p>
 <p>Calculate the estimated trend \(b_{1,T}\).</p>
 <div class="opts">
 <p>(A) 4</p>
@@ -123,7 +129,9 @@
 <p>(C) 1</p>
 <p>(D) 0.8</p>
 <p>(E) 1.6</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(k=5\) 的雙重移動平均，\(\hat s_T=20\)、\(\hat s^{(2)}_T=16\)。求趨勢 \(b_{1,T}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(20-16)/(5-1)=2\)。(D) 是除以 5 再乘 1。</p></div></div></article><article class="exercise concept-q" id="qC21-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A noiseless series \(y_t=a+3t\) is smoothed by a moving average with \(k=5\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(k=5\) 的雙重移動平均，\(\hat s_T=20\)、\(\hat s^{(2)}_T=16\)。求趨勢 \(b_{1,T}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(2(20-16)/(5-1)=2\)。(D) 是除以 5 再乘 1。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20、16</strong>：一次與二次移動平均；<strong>5−1</strong>：\(k-1\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A noiseless series \(y_t=a+3t\) is smoothed by a moving average with \(k=5\).</p>
 <p>Determine how far the smoothed series lies below the original series.</p>
 <div class="opts">
 <p>(A) 3</p>
@@ -131,7 +139,9 @@
 <p>(C) 7.5</p>
 <p>(D) 6</p>
 <p>(E) 12</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>沒有雜訊的 \(y_t=a+3t\) 用 \(k=5\) 的移動平均平滑，平滑值比原數列低多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k\) 期平均落在中點，落後 \(b(k-1)/2=3(2)=6\)。</p></div></div></article></div></section><section class="unit" id="s2"><h2>21.2 指數平滑</h2><h3>一、權重與遞迴</h3>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>沒有雜訊的 \(y_t=a+3t\) 用 \(k=5\) 的移動平均平滑，平滑值比原數列低多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k\) 期平均落在中點，落後 \(b(k-1)/2=3(2)=6\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：斜率；<strong>(5−1)/2</strong>：k 期平均落在中點，比最新一期晚 2 期。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>21.2 指數平滑</h2><h3>一、權重與遞迴</h3>
 <p>移動平均的權重在第 \(k\) 期突然掉到 0。<strong>指數平滑</strong>讓權重平滑地遞減：往前第 \(k\) 期的權重與 \(w^k\) 成正比（\(0&lt;w&lt;1\)）。權重總和 \(\sum_{k\ge0}w^k=1/(1-w)\)，所以
 \[\hat s_t=\frac{y_t+wy_{t-1}+w^2y_{t-2}+\cdots}{1/(1-w)}=(1-w)\sum_{k\geq0}w^ky_{t-k}.\tag{21.1}\]</p>
 <div class="box derive">
@@ -233,8 +243,13 @@
 <p>用 \(w=0.6\) 的指數加權移動平均模型預測。求 \(y_6\) 的預測。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>48.512</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(y_6\) 與 \(y_5\) 的預測相同，都是 \(\hat s_4\)。用 (21.1)，權重 \((1-w)w^k\) 加到資料的起點：
 \[\hat s_4=0.4\big(56+0.6(44)+0.36(60)+0.216(50)+0.1296(50)\big)=0.4(121.28)=48.512 .\]
-等價於從 \(\hat s_{-1}=0\) 開始遞迴 \(\hat s_t=0.4y_t+0.6\hat s_{t-1}\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>若從 \(\hat s_0=y_0=50\) 開始遞迴，會得到 52.4。兩種起始方式答案不同；本題依講義用 (21.1) 的直接加權和。</p></div></div></article><article class="exercise" id="q21-2"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.2 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are applying exponential smoothing to a time series. You are given that \(y_{20}=100\), \(y_{21}=101\), \(\hat s_{19}=110\), \(w=0.6\).</p>
-<p>Determine \(\hat s_{21}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>指數平滑：\(y_{20}=100\)，\(y_{21}=101\)，\(\hat s_{19}=110\)，\(w=0.6\)。求 \(\hat s_{21}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>104</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_{20}=0.4(100)+0.6(110)=106\)；\(\hat s_{21}=0.4(101)+0.6(106)=104\)。</p></div></div></article><article class="exercise" id="q21-4"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.4 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[Old exam] You are given the following information about a series of observations, \(y_t\), \(t=1,2,3,\ldots,100\):</p>
+等價於從 \(\hat s_{-1}=0\) 開始遞迴 \(\hat s_t=0.4y_t+0.6\hat s_{t-1}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4、0.6</strong>：\(1-w\) 與 w；越舊的觀察多乘一次 0.6。</li>
+<li><strong>56、44、60、50、50</strong>：由新到舊的 \(y_4\)～\(y_0\)；\(\hat s_4\) 同時是 \(y_5\)、\(y_6\) 的預測。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>若從 \(\hat s_0=y_0=50\) 開始遞迴，會得到 52.4。兩種起始方式答案不同；本題依講義用 (21.1) 的直接加權和。</p></div></div></article><article class="exercise" id="q21-2"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.2 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are applying exponential smoothing to a time series. You are given that \(y_{20}=100\), \(y_{21}=101\), \(\hat s_{19}=110\), \(w=0.6\).</p>
+<p>Determine \(\hat s_{21}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>指數平滑：\(y_{20}=100\)，\(y_{21}=101\)，\(\hat s_{19}=110\)，\(w=0.6\)。求 \(\hat s_{21}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>104</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_{20}=0.4(100)+0.6(110)=106\)；\(\hat s_{21}=0.4(101)+0.6(106)=104\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>110</strong>：\(\hat s_{19}\)；<strong>100、101</strong>：\(y_{20}\)、\(y_{21}\)；<strong>0.4、0.6</strong>：\(1-w\) 與 w。</li>
+</ul></div></div></article><article class="exercise" id="q21-4"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.4 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[Old exam] You are given the following information about a series of observations, \(y_t\), \(t=1,2,3,\ldots,100\):</p>
 <ul>
 <li>\(|y_t|&lt;10\) for all \(t\)</li>
 <li>\(y_{96}=7.1\), \(y_{97}=8.9\), \(y_{98}=5.5\), \(y_{99}=8.2\), \(y_{100}=7.3\)</li>
@@ -250,7 +265,9 @@
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（舊考題）觀察 \(y_t\)，\(t=1,\ldots,100\)，\(|y_t|&lt;10\)；\(y_{96}=7.1\)、\(y_{97}=8.9\)、\(y_{98}=5.5\)、\(y_{99}=8.2\)、\(y_{100}=7.3\)。用 \(w=0.1\) 的指數平滑預測，已知 \(\hat s_{95}=7.1\)。求 \(y_{101}\) 的預測。</p>
 <div class="opts">
 <p>(A) 7.1　(B) 7.2　(C) 7.3　(D) 7.4　(E) 7.5</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_t=0.9y_t+0.1\hat s_{t-1}\)：\(\hat s_{96}=7.1\)，\(\hat s_{97}=8.72\)，\(\hat s_{98}=5.822\)，\(\hat s_{99}=7.962\)，\(\hat s_{100}=7.366\)。\(\hat y_{101}=\hat s_{100}=7.366\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(w=0.1\) 是舊平滑值的權重，新觀察的權重是 0.9。</p></div></div></article><article class="exercise" id="q21-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.5 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-95:13] You use exponential smoothing with \(w=0.9\) and \(\hat s_0=27\) to forecast the following time series:</p>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_t=0.9y_t+0.1\hat s_{t-1}\)：\(\hat s_{96}=7.1\)，\(\hat s_{97}=8.72\)，\(\hat s_{98}=5.822\)，\(\hat s_{99}=7.962\)，\(\hat s_{100}=7.366\)。\(\hat y_{101}=\hat s_{100}=7.366\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.9、0.1</strong>：\(w=0.1\) 時新觀察的權重 0.9；<strong>7.1</strong>：\(\hat s_{95}\)，從這裡遞迴到 \(\hat s_{100}\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(w=0.1\) 是舊平滑值的權重，新觀察的權重是 0.9。</p></div></div></article><article class="exercise" id="q21-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.5 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-95:13] You use exponential smoothing with \(w=0.9\) and \(\hat s_0=27\) to forecast the following time series:</p>
 <table>
 <thead>
 <tr>
@@ -288,7 +305,9 @@
 <p>(A) 16　(B) 19　(C) 22　(D) 26　(E) 27</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>權重：\(y_5\) 0.1、\(y_4\) 0.09、\(y_3\) 0.081、\(y_2\) 0.0729、\(y_1\) 0.06561，剩下的 \(0.9^5=0.59049\) 放在 \(\hat s_0\)：
-\[\hat s_5=0.1(15)+0.09(60)+0.081(10)+0.0729(30)+0.06561(20)+0.59049(27)=27.15 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(w=0.9\) 平滑很重，起始值 27 仍占將近 60% 的權重。</p></div></div></article><article class="exercise" id="q21-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.8 題</b><small>・講義 p.384・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[VEE-Applied Statistics-Summer 05:3] You use exponential smoothing with \(w=0.9\) to make one-step-ahead forecasts, that is, \(\hat y_{t+1}=\hat s_t\), \(t=0,1,2,3\), for the following data:</p>
+\[\hat s_5=0.1(15)+0.09(60)+0.081(10)+0.0729(30)+0.06561(20)+0.59049(27)=27.15 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.1、0.09、0.081、…</strong>：\((1-w)w^k\)，越舊越小；<strong>0.59049</strong>：\(0.9^5\)，留給起始值 27。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(w=0.9\) 平滑很重，起始值 27 仍占將近 60% 的權重。</p></div></div></article><article class="exercise" id="q21-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.8 題</b><small>・講義 p.384・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[VEE-Applied Statistics-Summer 05:3] You use exponential smoothing with \(w=0.9\) to make one-step-ahead forecasts, that is, \(\hat y_{t+1}=\hat s_t\), \(t=0,1,2,3\), for the following data:</p>
 <table>
 <thead>
 <tr>
@@ -332,7 +351,9 @@
 <p>(A) −0.5　(B) −0.1　(C) 0.0　(D) 0.1　(E) 0.5</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_0=81\)；\(\hat s_1=0.1(80)+0.9(81)=80.9\)；\(\hat s_2=80.91\)；\(\hat s_3=81.719\)。</p>
-<p>誤差：\(80-81=-1\)，\(81-80.9=0.1\)，\(89-80.91=8.09\)，\(74-81.719=-7.719\)。平均 \(-0.529/4=-0.132\)。</p></div></div></article><article class="exercise" id="q21-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.9 題</b><small>・講義 p.384・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the time series</p>
+<p>誤差：\(80-81=-1\)，\(81-80.9=0.1\)，\(89-80.91=8.09\)，\(74-81.719=-7.719\)。平均 \(-0.529/4=-0.132\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>81</strong>：\(\hat s_0\)；<strong>0.1、0.9</strong>：\(1-w\) 與 w；誤差是 \(y_t\) 減去前一期的平滑值。</li>
+</ul></div></div></article><article class="exercise" id="q21-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.9 題</b><small>・講義 p.384・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the time series</p>
 <table>
 <thead>
 <tr>
@@ -383,7 +404,10 @@
 </tr>
 </tbody>
 </table>
-<p>\(b_1=\frac{0.2}{0.8}(4.0944-1.34112)=0.6883\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>資料的真正斜率約 3.4，但起始值 0 離資料很遠、\(w=0.8\) 又平滑很重，四期還不夠讓估計穩定。</p></div></div></article><article class="exercise" id="q21-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.10 題</b><small>・講義 p.385・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #46] A time series was observed at times \(0,1,\ldots,100\). The last four observations along with estimates based on exponential and double exponential smoothing with \(w=0.8\) are:</p>
+<p>\(b_1=\frac{0.2}{0.8}(4.0944-1.34112)=0.6883\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.2、0.8</strong>：\(1-w\) 與 w；<strong>0</strong>：兩個起始值。</li>
+<li><strong>0.2/0.8</strong>：趨勢公式的 \((1-w)/w\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>資料的真正斜率約 3.4，但起始值 0 離資料很遠、\(w=0.8\) 又平滑很重，四期還不夠讓估計穩定。</p></div></div></article><article class="exercise" id="q21-10"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.10 題</b><small>・講義 p.385・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #46] A time series was observed at times \(0,1,\ldots,100\). The last four observations along with estimates based on exponential and double exponential smoothing with \(w=0.8\) are:</p>
 <table>
 <thead>
 <tr>
@@ -437,7 +461,10 @@
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s^{(1)}_{100}=0.2(100.2)+0.8(95.1)=96.1\)，\(F=96.1\)。</p>
 <p>\(\hat s^{(2)}_{99}=0.2(95.1)+0.8(89.9)=90.9\)；\(\hat s^{(2)}_{100}=0.2(96.1)+0.8(90.9)=91.9\)。</p>
 <p>\(b_1=\frac{0.2}{0.8}(96.1-91.9)=1.05\)，\(b_0=2(96.1)-91.9=100.3\)，\(G=100.3+2(1.05)=102.4\)。</p>
-<p>\(|F-G|=6.3\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(y_{102}\) 是從 100 往後 2 期，\(l=2\)。單次平滑的預測不隨 \(l\) 改變。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（8 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Exponential smoothing with \(w=0.7\) has \(\hat s_{t-1}=50\), and the new observation is \(y_t=60\).</p>
+<p>\(|F-G|=6.3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>100.2、95.1</strong>：\(y_{100}\) 與 \(\hat s^{(1)}_{99}\)；<strong>89.9</strong>：\(\hat s^{(2)}_{98}\)。</li>
+<li><strong>2</strong>：從 100 預測 102；單次平滑的預測不隨期數改變。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(y_{102}\) 是從 100 往後 2 期，\(l=2\)。單次平滑的預測不隨 \(l\) 改變。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（8 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Exponential smoothing with \(w=0.7\) has \(\hat s_{t-1}=50\), and the new observation is \(y_t=60\).</p>
 <p>Calculate \(\hat s_t\).</p>
 <div class="opts">
 <p>(A) 53</p>
@@ -445,7 +472,9 @@
 <p>(C) 55</p>
 <p>(D) 60</p>
 <p>(E) 50</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(w=0.7\) 的指數平滑，\(\hat s_{t-1}=50\)，新觀察 60。求 \(\hat s_t\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-w)y_t+w\hat s_{t-1}=0.3(60)+0.7(50)=53\)。(B) 把權重放反了。</p></div></div></article><article class="exercise concept-q" id="qC21-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In the exponential smoothing formula \(\hat s_t=(1-w)y_t+w\hat s_{t-1}\), determine the effect of a larger \(w\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(w=0.7\) 的指數平滑，\(\hat s_{t-1}=50\)，新觀察 60。求 \(\hat s_t\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-w)y_t+w\hat s_{t-1}=0.3(60)+0.7(50)=53\)。(B) 把權重放反了。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.3、0.7</strong>：\(1-w\) 與 w；<strong>60、50</strong>：新觀察與上一期平滑值。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In the exponential smoothing formula \(\hat s_t=(1-w)y_t+w\hat s_{t-1}\), determine the effect of a larger \(w\).</p>
 <div class="opts">
 <p>(A) The smoothed series reacts faster to changes</p>
 <p>(B) The forecast has a steeper trend</p>
@@ -467,7 +496,9 @@
 <p>(C) 0.5</p>
 <p>(D) 0.0625</p>
 <p>(E) 0.75</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(w=0.5\) 的指數平滑，\(\hat s_t\) 中 \(y_{t-2}\) 的權重是多少（不考慮起始值）？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-w)w^2=0.5(0.25)=0.125\)。(B) 漏乘 \(1-w\)。</p></div></div></article><article class="exercise concept-q" id="qC21-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A noiseless linear series with slope 3 is exponentially smoothed with \(w=0.75\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(w=0.5\) 的指數平滑，\(\hat s_t\) 中 \(y_{t-2}\) 的權重是多少（不考慮起始值）？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-w)w^2=0.5(0.25)=0.125\)。(B) 漏乘 \(1-w\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5</strong>：\(1-w\)；<strong>0.5²</strong>：\(y_{t-2}\) 被乘了兩次 w。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A noiseless linear series with slope 3 is exponentially smoothed with \(w=0.75\).</p>
 <p>Determine how far the smoothed series lies below the series.</p>
 <div class="opts">
 <p>(A) 3</p>
@@ -475,7 +506,9 @@
 <p>(C) 9</p>
 <p>(D) 2.25</p>
 <p>(E) 4</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>斜率 3、沒有雜訊的直線，用 \(w=0.75\) 指數平滑，平滑值比原數列低多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>落後 \(b\,w/(1-w)=3(3)=9\)。</p></div></div></article><article class="exercise concept-q" id="qC21-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Double exponential smoothing with \(w=0.6\) gives \(\hat s^{(1)}_T=50\) and \(\hat s^{(2)}_T=46\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>斜率 3、沒有雜訊的直線，用 \(w=0.75\) 指數平滑，平滑值比原數列低多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>落後 \(b\,w/(1-w)=3(3)=9\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：斜率；<strong>0.75/0.25</strong>：\(w/(1-w)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Double exponential smoothing with \(w=0.6\) gives \(\hat s^{(1)}_T=50\) and \(\hat s^{(2)}_T=46\).</p>
 <p>Calculate the forecast \(\hat y_{T+3}\).</p>
 <div class="opts">
 <p>(A) 58</p>
@@ -483,7 +516,9 @@
 <p>(C) 56</p>
 <p>(D) 62</p>
 <p>(E) 54</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(w=0.6\) 的雙重指數平滑，\(\hat s^{(1)}_T=50\)、\(\hat s^{(2)}_T=46\)。求 \(\hat y_{T+3}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_0=2(50)-46=54\)，\(b_1=\frac{0.4}{0.6}(4)=2.667\)，\(\hat y_{T+3}=54+8=62\)。(E) 只有截距；(A) 用了 \(\frac w{1-w}\)。</p></div></div></article><article class="exercise concept-q" id="qC21-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-7</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine the one-step prediction error used in \(SS(w)\) to choose the smoothing parameter.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(w=0.6\) 的雙重指數平滑，\(\hat s^{(1)}_T=50\)、\(\hat s^{(2)}_T=46\)。求 \(\hat y_{T+3}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_0=2(50)-46=54\)，\(b_1=\frac{0.4}{0.6}(4)=2.667\)，\(\hat y_{T+3}=54+8=62\)。(E) 只有截距；(A) 用了 \(\frac w{1-w}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>50、46</strong>：兩個平滑值；<strong>0.4/0.6</strong>：\((1-w)/w\)；<strong>3</strong>：往前 3 期。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.2-7</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine the one-step prediction error used in \(SS(w)\) to choose the smoothing parameter.</p>
 <div class="opts">
 <p>(A) \(y_t-\hat s_{t-1}\)</p>
 <p>(B) \(y_t-\hat s_t\)</p>
@@ -634,13 +669,22 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <td></td>
 </tr>
 </tbody>
-</table></div></div></article><article class="exercise" id="q21-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.13 題</b><small>・講義 p.385・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given the following data:</p>
+</table></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>90、10</strong>：起始水準與趨勢；<strong>0.6、0.4</strong>：\(1-w_1\) 與 \(w_1\)；<strong>0.8、0.2</strong>：\(1-w_2\) 與 \(w_2\)。</li>
+</ul></div></div></article><article class="exercise" id="q21-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.13 題</b><small>・講義 p.385・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given the following data:</p>
 <p>\(y_T=55\), \(b_{0,T-1}=50\), \(b_{1,T-1}=10\), \(w_1=0.5\), \(w_2=0.2\)</p>
 <p>There is no seasonality in the data; \(\hat S_t=0\) for all \(t\).</p>
-<p>Determine the 5 step lookahead forecast, \(\hat y_{T+5}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Holt–Winters 方法：\(y_T=55\)，\(b_{0,T-1}=50\)，\(b_{1,T-1}=10\)，\(w_1=0.5\)，\(w_2=0.2\)，沒有季節性。求 5 期後的預測 \(\hat y_{T+5}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>97.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_{0,T}=0.5(55)+0.5(60)=57.5\)；\(b_{1,T}=0.8(7.5)+0.2(10)=8\)。\(\hat y_{T+5}=57.5+5(8)=97.5\)。</p></div></div></article><article class="exercise" id="q21-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.15 題</b><small>・講義 p.386・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given that the data are monthly, \(y_2=19\), \(y_{14}=15\), \(y_{15}=20\), \(b_{0,14}=17\), \(b_{1,14}=2\), \(\hat S_3=3\), \(w_1=0.8\), \(w_2=0.7\), \(w_3=0.6\).</p>
+<p>Determine the 5 step lookahead forecast, \(\hat y_{T+5}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Holt–Winters 方法：\(y_T=55\)，\(b_{0,T-1}=50\)，\(b_{1,T-1}=10\)，\(w_1=0.5\)，\(w_2=0.2\)，沒有季節性。求 5 期後的預測 \(\hat y_{T+5}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>97.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_{0,T}=0.5(55)+0.5(60)=57.5\)；\(b_{1,T}=0.8(7.5)+0.2(10)=8\)。\(\hat y_{T+5}=57.5+5(8)=97.5\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>55、50、10</strong>：\(y_T\)、上一期水準與趨勢；<strong>0.5、0.2</strong>：\(w_1\)、\(w_2\)；<strong>5</strong>：往前 5 期。</li>
+</ul></div></div></article><article class="exercise" id="q21-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.15 題</b><small>・講義 p.386・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given that the data are monthly, \(y_2=19\), \(y_{14}=15\), \(y_{15}=20\), \(b_{0,14}=17\), \(b_{1,14}=2\), \(\hat S_3=3\), \(w_1=0.8\), \(w_2=0.7\), \(w_3=0.6\).</p>
 <p>Calculate \(\hat S_{15}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>月資料的 Holt–Winters 方法：\(y_2=19\)，\(y_{14}=15\)，\(y_{15}=20\)，\(b_{0,14}=17\)，\(b_{1,14}=2\)，\(\hat S_3=3\)，\(w_1=0.8\)，\(w_2=0.7\)，\(w_3=0.6\)。求 \(\hat S_{15}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2.36</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>先更新水準：\(b_{0,15}=0.2(20-\hat S_3)+0.8(17+2)=0.2(17)+15.2=18.6\)。</p>
-<p>季節因子：\(\hat S_{15}=0.4(20-18.6)+0.6\hat S_3=0.56+1.8=2.36\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\hat S_{t-\text{SB}}=\hat S_{15-12}=\hat S_3\)；\(y_2\)、\(y_{14}\) 用不到。</p></div></div></article><article class="exercise" id="q21-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.16 題</b><small>・講義 p.386・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>(Use the information of 21.15.) \(\hat S_4=-2\).</p>
-<p>Calculate the forecasted value \(\hat y_{16}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題，另知 \(\hat S_4=-2\)。求預測值 \(\hat y_{16}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>18.48</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_{1,15}=0.3(18.6-17)+0.7(2)=1.88\)。\(\hat y_{16}=b_{0,15}+b_{1,15}+\hat S_{16-12}=18.6+1.88-2=18.48\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A regression with trigonometric seasonal terms is fitted to monthly data (\(\text{SB}=12\)).</p>
+<p>季節因子：\(\hat S_{15}=0.4(20-18.6)+0.6\hat S_3=0.56+1.8=2.36\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20−3</strong>：\(y_{15}\) 減去上一年同月的季節因子 \(\hat S_3\)；<strong>17＋2</strong>：\(b_{0,14}+b_{1,14}\)。</li>
+<li><strong>0.2、0.4、0.6</strong>：\(1-w_1\)、\(1-w_3\)、\(w_3\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\hat S_{t-\text{SB}}=\hat S_{15-12}=\hat S_3\)；\(y_2\)、\(y_{14}\) 用不到。</p></div></div></article><article class="exercise" id="q21-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 21.16 題</b><small>・講義 p.386・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>(Use the information of 21.15.) \(\hat S_4=-2\).</p>
+<p>Calculate the forecasted value \(\hat y_{16}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題，另知 \(\hat S_4=-2\)。求預測值 \(\hat y_{16}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>18.48</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_{1,15}=0.3(18.6-17)+0.7(2)=1.88\)。\(\hat y_{16}=b_{0,15}+b_{1,15}+\hat S_{16-12}=18.6+1.88-2=18.48\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>18.6、17、2</strong>：新水準、舊水準、舊趨勢；<strong>0.3、0.7</strong>：\(1-w_2\)、\(w_2\)；<strong>−2</strong>：\(\hat S_4\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A regression with trigonometric seasonal terms is fitted to monthly data (\(\text{SB}=12\)).</p>
 <p>Determine the maximum number of distinct trigonometric explanatory variables (excluding the intercept).</p>
 <div class="opts">
 <p>(A) 12</p>
@@ -664,7 +708,9 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <p>(C) 110</p>
 <p>(D) 104</p>
 <p>(E) 102</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Holt 方法 \(w_1=0.5\)，\(b_{0,t-1}=100\)、\(b_{1,t-1}=4\)，\(y_t=110\)。求 \(b_{0,t}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.5(110)+0.5(100+4)=107\)。(B) 漏了上一期的趨勢。</p></div></div></article><article class="exercise concept-q" id="qC21-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Continuing, with \(w_2=0.6\): \(b_{0,t}=107\), \(b_{0,t-1}=100\), and \(b_{1,t-1}=4\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Holt 方法 \(w_1=0.5\)，\(b_{0,t-1}=100\)、\(b_{1,t-1}=4\)，\(y_t=110\)。求 \(b_{0,t}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.5(110)+0.5(100+4)=107\)。(B) 漏了上一期的趨勢。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5</strong>：\(w_1\)；<strong>110</strong>：\(y_t\)；<strong>100＋4</strong>：上一期水準加趨勢。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Continuing, with \(w_2=0.6\): \(b_{0,t}=107\), \(b_{0,t-1}=100\), and \(b_{1,t-1}=4\).</p>
 <p>Calculate \(b_{1,t}\).</p>
 <div class="opts">
 <p>(A) 7</p>
@@ -672,7 +718,9 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <p>(C) 5.2</p>
 <p>(D) 6.4</p>
 <p>(E) 5.8</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上，\(w_2=0.6\)，\(b_{0,t}=107\)、\(b_{0,t-1}=100\)、\(b_{1,t-1}=4\)。求 \(b_{1,t}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-w_2)(107-100)+w_2(4)=0.4(7)+2.4=5.2\)。(E) 把權重放反了。</p></div></div></article><article class="exercise concept-q" id="qC21-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A Holt–Winters model is fitted to quarterly data through \(T=40\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上，\(w_2=0.6\)，\(b_{0,t}=107\)、\(b_{0,t-1}=100\)、\(b_{1,t-1}=4\)。求 \(b_{1,t}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-w_2)(107-100)+w_2(4)=0.4(7)+2.4=5.2\)。(E) 把權重放反了。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4、0.6</strong>：\(1-w_2\) 與 \(w_2\)；<strong>107−100</strong>：水準的變化；<strong>4</strong>：舊趨勢。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A Holt–Winters model is fitted to quarterly data through \(T=40\).</p>
 <p>Determine the seasonal factor used in the forecast of \(y_{46}\).</p>
 <div class="opts">
 <p>(A) \(\hat S_{46}\)</p>
@@ -766,7 +814,9 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <p>(i) \(\mathrm{Var}(\varepsilon_t\mid\varepsilon_{t-1},\varepsilon_{t-2})=\omega+0.6\varepsilon_{t-1}^2+0.2\varepsilon_{t-2}^2\)</p>
 <p>(ii) \(\omega=4\)</p>
 </div>
-<p>求 \(\mathrm{Var}(\varepsilon_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>20</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{4}{1-0.6-0.2}=20\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-5-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.5-1</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>A GARCH(1,1) model has \(\omega=0.2\), \(\gamma_1=0.1\), and \(\delta_1=0.85\).</p>
+<p>求 \(\mathrm{Var}(\varepsilon_t)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>20</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{4}{1-0.6-0.2}=20\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：ω；<strong>0.6、0.2</strong>：兩個 ARCH 係數，長期下 \(\varepsilon^2\) 的期望就是無條件變異數。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（4 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC21-5-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.5-1</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>A GARCH(1,1) model has \(\omega=0.2\), \(\gamma_1=0.1\), and \(\delta_1=0.85\).</p>
 <p>Calculate the unconditional variance \(\mathrm{Var}(\varepsilon_t)\).</p>
 <div class="opts">
 <p>(A) 0.2</p>
@@ -774,7 +824,9 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <p>(C) 1.333</p>
 <p>(D) 4</p>
 <p>(E) 0.235</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GARCH(1,1) 的 \(\omega=0.2\)、\(\gamma_1=0.1\)、\(\delta_1=0.85\)，求無條件變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.2/(1-0.1-0.85)=4\)。(B) 只減了 \(\gamma\)；(E) 只減了 \(\delta\)。</p></div></div></article><article class="exercise concept-q" id="qC21-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>An ARCH(1) model has \(\sigma_t^2=\omega+\gamma_1\varepsilon_{t-1}^2\) with \(\omega=1\) and \(\gamma_1=0.5\). The previous error is \(\varepsilon_{t-1}=2\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GARCH(1,1) 的 \(\omega=0.2\)、\(\gamma_1=0.1\)、\(\delta_1=0.85\)，求無條件變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.2/(1-0.1-0.85)=4\)。(B) 只減了 \(\gamma\)；(E) 只減了 \(\delta\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.2</strong>：ω；<strong>0.1、0.85</strong>：γ 與 δ，從 1 扣掉。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-5-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.5-2</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>An ARCH(1) model has \(\sigma_t^2=\omega+\gamma_1\varepsilon_{t-1}^2\) with \(\omega=1\) and \(\gamma_1=0.5\). The previous error is \(\varepsilon_{t-1}=2\).</p>
 <p>Calculate the conditional variance \(\sigma_t^2\).</p>
 <div class="opts">
 <p>(A) 3</p>
@@ -782,7 +834,9 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <p>(C) 2.5</p>
 <p>(D) 1.5</p>
 <p>(E) 5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>ARCH(1)：\(\omega=1\)、\(\gamma_1=0.5\)，上一期誤差 2。求條件變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1+0.5(4)=3\)。(B) 用了 \(\varepsilon\) 而不是 \(\varepsilon^2\)。</p></div></div></article><article class="exercise concept-q" id="qC21-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.5-3</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about a GARCH model with \(\sum\gamma_j+\sum\delta_i&lt;1\) is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>ARCH(1)：\(\omega=1\)、\(\gamma_1=0.5\)，上一期誤差 2。求條件變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1+0.5(4)=3\)。(B) 用了 \(\varepsilon\) 而不是 \(\varepsilon^2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1、0.5</strong>：ω 與 \(\gamma_1\)；<strong>4</strong>：上一期誤差 2 的平方。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC21-5-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C21.5-3</b><small>仿 SOA 樣題・<a href="#s5">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about a GARCH model with \(\sum\gamma_j+\sum\delta_i&lt;1\) is/are true.</p>
 <div class="items">
 <p>I. The conditional variance changes over time.</p>
 <p>II. The unconditional variance is constant.</p>
@@ -806,11 +860,15 @@ b_{1,t}&amp;=(1-w_2)(b_{0,t}-b_{0,t-1})+w_2b_{1,t-1}\\
 <p>(C) \(\gamma_1=0.05\), \(\delta_1=0.9\)</p>
 <p>(D) \(\gamma_1=0.2\), \(\delta_1=0.6\)</p>
 <p>(E) \(\gamma_1=0\), \(\delta_1=0.5\)</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>哪一組 GARCH(1,1) 參數<strong>不能</strong>得到有限的無條件變異數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.3+0.75=1.05\geq1\)，分母 \(1-\gamma-\delta\) 為負，不平穩。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（4 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q21-3"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.3 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You apply exponential smoothing to a time series. You are given
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>哪一組 GARCH(1,1) 參數<strong>不能</strong>得到有限的無條件變異數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.3+0.75=1.05\geq1\)，分母 \(1-\gamma-\delta\) 為負，不平穩。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.3＋0.75</strong>：γ＋δ 超過 1。</li>
+</ul></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（4 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q21-3"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.3 題</b><small>・講義 p.383・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You apply exponential smoothing to a time series. You are given
 \[y_5=90\qquad y_6=81\qquad\hat s_4=70\qquad\hat s_6=82\]
 Determine the lowest possible value for the smoothing constant \(w\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>指數平滑：\(y_5=90\)，\(y_6=81\)，\(\hat s_4=70\)，\(\hat s_6=82\)。求平滑常數 \(w\) 的最小可能值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.20</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_5=(1-w)(90)+70w=90-20w\)。
 \[\hat s_6=81(1-w)+(90-20w)w=-20w^2+9w+81=82 .\]
-\(20w^2-9w+1=0\)，\(w=\frac{9\pm\sqrt{81-80}}{40}=0.20\) 或 \(0.25\)。最小是 0.20。</p></div></div></article><article class="exercise" id="q21-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.6 題</b><small>・講義 p.384・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:12] You are given the following observations from a time series:</p>
+\(20w^2-9w+1=0\)，\(w=\frac{9\pm\sqrt{81-80}}{40}=0.20\) 或 \(0.25\)。最小是 0.20。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>70、82</strong>：\(\hat s_4\) 與 \(\hat s_6\)；<strong>90、81</strong>：\(y_5\)、\(y_6\)；兩次遞迴後得 w 的二次方程式。</li>
+</ul></div></div></article><article class="exercise" id="q21-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.6 題</b><small>・講義 p.384・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:12] You are given the following observations from a time series:</p>
 <table>
 <thead>
 <tr>
@@ -846,7 +904,9 @@ Determine the lowest possible value for the smoothing constant \(w\).</p></div><
 <div class="opts">
 <p>(A) −1.8　(B) −0.4　(C) 1.2　(D) 5.2　(E) 11.3</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_t=0.6y_t+0.4\hat s_{t-1}\)：\(\hat s_1=15.6\)，\(\hat s_2=8.28\)，\(\hat s_3=11.292\)，\(\hat s_4=1.757\)，\(\hat s_5=-0.377\)。</p></div></div></article><article class="exercise" id="q21-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.12 題</b><small>・講義 p.385・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given the following data:</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat s_t=0.6y_t+0.4\hat s_{t-1}\)：\(\hat s_1=15.6\)，\(\hat s_2=8.28\)，\(\hat s_3=11.292\)，\(\hat s_4=1.757\)，\(\hat s_5=-0.377\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6、0.4</strong>：\(1-w\) 與 w；<strong>15.6</strong>：\(\hat s_0\)。</li>
+</ul></div></div></article><article class="exercise" id="q21-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.12 題</b><small>・講義 p.385・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given the following data:</p>
 <table>
 <thead>
 <tr>
@@ -871,6 +931,10 @@ Determine the lowest possible value for the smoothing constant \(w\).</p></div><
 <p>\(b_{0,1}=80\)，\(b_{1,1}=10\)，\(w_1=0.4\)，\(w_2=0.6\)。資料沒有季節性。求 \(b_{1,4}\)。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>5.7146</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_{0,2}=0.6(80)+0.4(90)=84\)，\(b_{1,2}=0.4(4)+0.6(10)=7.6\)。</p>
 <p>\(b_{0,3}=0.6(100)+0.4(91.6)=96.64\)，\(b_{1,3}=0.4(12.64)+0.6(7.6)=9.616\)。</p>
-<p>\(b_{0,4}=0.6(90)+0.4(106.256)=96.502\)，\(b_{1,4}=0.4(-0.1376)+0.6(9.616)=5.7146\)。</p></div></div></article><article class="exercise" id="q21-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.14 題</b><small>・講義 p.385・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given \(b_{0,T-1}=470\), \(y_T=520\), and \(b_{0,T}=504\), and you forecast \(b_{0,T+1}=536\). The smoothing constant \(w_2=0.5\).</p>
+<p>\(b_{0,4}=0.6(90)+0.4(106.256)=96.502\)，\(b_{1,4}=0.4(-0.1376)+0.6(9.616)=5.7146\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>80、10</strong>：起始水準與趨勢；<strong>0.6、0.4</strong>：\(1-w_1\)、\(w_1\)；<strong>0.4、0.6</strong>：\(1-w_2\)、\(w_2\)。</li>
+</ul></div></div></article><article class="exercise" id="q21-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 21.14 題</b><small>・講義 p.385・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You apply the Holt-Winters method to a time series. You are given \(b_{0,T-1}=470\), \(y_T=520\), and \(b_{0,T}=504\), and you forecast \(b_{0,T+1}=536\). The smoothing constant \(w_2=0.5\).</p>
 <p>Determine the smoothing constant \(w_1\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Holt–Winters 方法：\(b_{0,T-1}=470\)，\(y_T=520\)，\(b_{0,T}=504\)，且預測 \(b_{0,T+1}=536\)（即 \(b_{0,T}+b_{1,T}\)）。平滑常數 \(w_2=0.5\)。求 \(w_1\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.8</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(b_{1,T}=536-504=32\)。由趨勢更新：\(32=0.5(504-470)+0.5b_{1,T-1}\)，\(b_{1,T-1}=30\)。</p>
-<p>由水準更新：\(504=(1-w_1)(520)+w_1(470+30)=520-20w_1\)，\(w_1=0.8\)。</p></div></div></article></section><div class="navfoot"><a href="ch20.html">← 第 20 章</a><a href="exams.html">練習測驗 →</a></div></main></body></html>
+<p>由水準更新：\(504=(1-w_1)(520)+w_1(470+30)=520-20w_1\)，\(w_1=0.8\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>536−504</strong>：\(b_{1,T}\)；<strong>504−470</strong>：水準的變化；<strong>0.5</strong>：\(w_2\)。</li>
+</ul></div></div></article></section><div class="navfoot"><a href="ch20.html">← 第 20 章</a><a href="exams.html">練習測驗 →</a></div></main></body></html>

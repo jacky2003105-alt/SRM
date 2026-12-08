@@ -181,7 +181,10 @@
 </div><div class="sec-ex"><div class="sec-ex-t">這一節的精選習題</div><article class="exercise" id="q7-1"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.1 題</b><small>・講義 p.115・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A least squares model is fitted to 62 observations. 22 different predictors are considered. The best predictors are selected using backward stepwise selection.</p>
 <p>Determine the number of models that are fitted.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 62 筆觀察配適最小平方模型，考慮 22 個不同的預測變數，用向後逐步選擇挑出最佳的預測變數。求共配適幾個模型。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>254 個</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>先配適完整模型（1 個），接著拿掉 1 個變數的模型 22 個、再拿掉 1 個的 21 個、……，最後只剩一個變數時拿掉它得到只有截距的模型（1 個）：
 \[1+\sum_{i=1}^{22}i=1+\frac{22(23)}{2}=1+253=254 .\]
-\(n=62&gt;k=22\)，完整模型可以配適，向後法可行。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>別忘了起點的那 1 個模型（完整模型）。</p></div></div></article><article class="exercise" id="q7-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.3 題</b><small>・講義 p.115・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A normal linear model is fitted to 30 observations. The model has the following predictors:</p>
+\(n=62&gt;k=22\)，完整模型可以配適，向後法可行。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1</strong>：完整模型；<strong>22、21、…、1</strong>：每一步拿掉一個變數時的候選數，最後一步得到只有截距的模型。</li>
+<li><strong>22×23/2</strong>：\(1+2+\cdots+22\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>別忘了起點的那 1 個模型（完整模型）。</p></div></div></article><article class="exercise" id="q7-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.3 題</b><small>・講義 p.115・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A normal linear model is fitted to 30 observations. The model has the following predictors:</p>
 <ul>
 <li>AGE: Categorical variable with categories "Under 30", "30 to 39", "40 to 49", "50 to 59", "60 and over"</li>
 <li>SEX: Male or female</li>
@@ -191,10 +194,16 @@
 <p>The best predictors are selected using forward stepwise selection. Determine the number of models that are fitted.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 30 筆觀察配適常態線性模型，預測變數為：AGE（類別：未滿 30、30～39、40～49、50～59、60 以上）、SEX（男或女）、BLOOD PRESSURE（實數）、NUMBER OF CHILDREN（整數）。用向前逐步選擇挑出最佳預測變數。求共配適幾個模型。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>29 個</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一步：換算成參數個數。</strong> AGE 有 5 類，需要 4 個指標；SEX 1 個；血壓 1 個；子女數 1 個；共 \(k=7\)。</p>
 <p><strong>第二步：計數。</strong> 只有截距的模型 1 個，接著依序考慮 7、6、5、4、3、2、1 個加入的候選：
 \[1+\sum_{j=0}^{6}(7-j)=1+\frac{7(8)}{2}=29 .\]
-\(n=30\) 足夠配適全部 7 個變數。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>把 AGE 當成 1 個變數會得到 \(1+4(5)/2=11\)。逐步法一次加入一個<strong>參數</strong>（指標），不是一整個類別變數。</p></div></div></article><article class="exercise" id="q7-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.5 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a normal linear model based on 26 observations, 100 predictors are under consideration. The best predictors are selected using forward stepwise selection.</p>
+\(n=30\) 足夠配適全部 7 個變數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7</strong>：AGE 5 類用 4 個指標，SEX、血壓、子女數各 1 個。</li>
+<li><strong>1＋7＋6＋…＋1</strong>：只有截距的模型，加上每一步的候選數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>把 AGE 當成 1 個變數會得到 \(1+4(5)/2=11\)。逐步法一次加入一個<strong>參數</strong>（指標），不是一整個類別變數。</p></div></div></article><article class="exercise" id="q7-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.5 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a normal linear model based on 26 observations, 100 predictors are under consideration. The best predictors are selected using forward stepwise selection.</p>
 <p>Determine the number of models that are fitted.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>常態線性模型以 26 筆觀察為基礎，考慮 100 個預測變數，用向前逐步選擇。求共配適幾個模型。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2,201 個</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>最多能做到幾個變數。</strong> 有截距時，26 筆觀察最多支撐 26 個係數，也就是 25 個預測變數（\(\mathcal M_{n-1}=\mathcal M_{25}\)）；再多，\(X\) 的欄就不可能線性獨立。</p>
 <p><strong>計數。</strong> 只有截距 1 個；第 1 步 100 個候選；第 2 步 99 個；……；第 25 步 \(100-24=76\) 個。等差數列的和是首末項平均乘項數：
-\[1+\sum_{j=0}^{24}(100-j)=1+\frac{(100+76)(25)}{2}=1+2200=2201 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不能套 \(1+k(k+1)/2=5051\)；\(n&lt;k\) 時向前法在 \(n-1\) 個變數就停了。</p></div></div></article><article class="exercise" id="q7-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.7 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Use the following information for questions <a href="ch07.html#q7-7">7.7</a> through <a href="ch07.html#q7-9">7.9</a>: Least squares models are constructed from subsets of four variables \(\{X_1,X_2,X_3,X_4\}\). The residual sum of squares (RSS) from each model is:</p>
+\[1+\sum_{j=0}^{24}(100-j)=1+\frac{(100+76)(25)}{2}=1+2200=2201 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>25</strong>：26 筆觀察最多估 26 個係數，扣掉截距剩 25 個預測變數，所以只走 25 步。</li>
+<li><strong>100、76</strong>：第 1 步與第 25 步的候選數（\(100-24\)）。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不能套 \(1+k(k+1)/2=5051\)；\(n&lt;k\) 時向前法在 \(n-1\) 個變數就停了。</p></div></div></article><article class="exercise" id="q7-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.7 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Use the following information for questions <a href="ch07.html#q7-7">7.7</a> through <a href="ch07.html#q7-9">7.9</a>: Least squares models are constructed from subsets of four variables \(\{X_1,X_2,X_3,X_4\}\). The residual sum of squares (RSS) from each model is:</p>
 <table>
 <thead>
 <tr>
@@ -374,7 +383,9 @@
 <p>(C) 64</p>
 <p>(D) 8</p>
 <p>(E) 255</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>8 個候選變數，最佳子集選擇（含只有截距的模型）要配適幾個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>每個變數放或不放：\(2^8=256\)。(B) 是逐步法 \(1+8\cdot9/2\)。</p></div></div></article><article class="exercise concept-q" id="qC7-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>There are 10 candidate predictors and many more observations.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>8 個候選變數，最佳子集選擇（含只有截距的模型）要配適幾個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>每個變數放或不放：\(2^8=256\)。(B) 是逐步法 \(1+8\cdot9/2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2⁸</strong>：8 個變數各自放或不放。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>There are 10 candidate predictors and many more observations.</p>
 <p>Determine the number of models fitted by forward stepwise selection, including the null model.</p>
 <div class="opts">
 <p>(A) 1024</p>
@@ -382,7 +393,9 @@
 <p>(C) 56</p>
 <p>(D) 11</p>
 <p>(E) 100</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 個候選變數、觀察很多，向前逐步選擇（含只有截距的模型）要配適幾個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1+(10+9+\cdots+1)=1+55=56\)。(B) 漏了只有截距的模型。</p></div></div></article><article class="exercise concept-q" id="qC7-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.1-9</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>There are 6 candidate predictors.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 個候選變數、觀察很多，向前逐步選擇（含只有截距的模型）要配適幾個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1+(10+9+\cdots+1)=1+55=56\)。(B) 漏了只有截距的模型。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1</strong>：只有截距的模型；<strong>10＋9＋…＋1</strong>：每一步剩下的候選數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.1-9</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>There are 6 candidate predictors.</p>
 <p>Determine the number of models fitted by backward stepwise selection, including the full model and the null model.</p>
 <div class="opts">
 <p>(A) 64</p>
@@ -390,7 +403,9 @@
 <p>(C) 7</p>
 <p>(D) 22</p>
 <p>(E) 36</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>6 個候選變數，向後逐步選擇（含完整模型與只有截距的模型）要配適幾個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1+(6+5+4+3+2+1)=22\)，與向前法相同。</p></div></div></article><article class="exercise concept-q" id="qC7-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Three candidate predictors give the following RSS values: \(X_1\): 50, \(X_2\): 40, \(X_3\): 45; \(\{X_1,X_2\}\): 30, \(\{X_1,X_3\}\): 25, \(\{X_2,X_3\}\): 35.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>6 個候選變數，向後逐步選擇（含完整模型與只有截距的模型）要配適幾個模型？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1+(6+5+4+3+2+1)=22\)，與向前法相同。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1</strong>：完整模型（另一端的只有截距模型含在最後一步）；<strong>6＋5＋…＋1</strong>：每一步可拿掉的變數數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Three candidate predictors give the following RSS values: \(X_1\): 50, \(X_2\): 40, \(X_3\): 45; \(\{X_1,X_2\}\): 30, \(\{X_1,X_3\}\): 25, \(\{X_2,X_3\}\): 35.</p>
 <p>Determine the two-variable model chosen by forward stepwise selection.</p>
 <div class="opts">
 <p>(A) \(\{X_1,X_3\}\)</p>
@@ -406,7 +421,9 @@
 <p>(C) 720</p>
 <p>(D) 10</p>
 <p>(E) 120</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 個候選變數，最佳子集選擇中恰好 3 個變數的模型有幾個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\binom{10}{3}=120\)。(C) 是排列數。</p></div></div></article></div></section><section class="unit" id="s2"><h2>7.2 選擇最佳模型</h2><p>上面每種方法都替每個變數個數選出一個模型，接著要在這些大小不同的模型之間做選擇。有兩條路：</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>10 個候選變數，最佳子集選擇中恰好 3 個變數的模型有幾個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\binom{10}{3}=120\)。(C) 是排列數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>C(10,3)</strong>：從 10 個變數挑 3 個，不考慮順序。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>7.2 選擇最佳模型</h2><p>上面每種方法都替每個變數個數選出一個模型，接著要在這些大小不同的模型之間做選擇。有兩條路：</p>
 <ol>
 <li><strong>交叉驗證</strong>（<a href="ch06.html">第 6 章</a>）：直接估計測試誤差。計算量大，但最準確，而且幾乎不需要假設。</li>
 <li><strong>調整訓練誤差</strong>：訓練資料上的 RSS 低估了測試誤差，用一個隨參數個數增加的懲罰把它「加回來」。\(C_p\)、AIC、BIC、調整 \(R^2\) 都屬於這一類。用這些統計量時，RSS 是用<strong>全部資料</strong>算的，不需要留出測試資料。</li>
@@ -582,7 +599,9 @@ TSS\(/(n-1)\) 就是反應的樣本變異數 40，所以
 <p>(A) 概似比檢定　(B) 算 \(F\) 統計量做 \(F\) 檢定　(C) 計算並比較兩個模型的離差（deviance）　(D) 計算並比較兩個模型的 AIC　(E) 算卡方統計量做卡方檢定</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩個模型<strong>不巢狀</strong>：\(M_2\) 沒有 \(M_1\) 的「前一家保險公司」，又多了 \(M_1\) 沒有的兩個變數。概似比檢定與離差的比較只適用於巢狀模型，(A)、(C) 不行；\(F\) 檢定是線性模型用的，(B) 不行；(E) 與此無關。AIC 可以比較任何模型。</p>
-<p>順便算出來：\(\text{AIC}_1=2(11{,}565)+2(10)=23{,}150\)，\(\text{AIC}_2=2(11{,}562)+2(8)=23{,}140\)，\(M_2\) 較好（對數概似較高、參數又較少）。</p></div></div></article><article class="exercise" id="q7-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.15 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Various normal linear models are fitted to 60 observations. The models with the lowest residual sum of squares (RSS) for each fixed number of explanatory variables are:</p>
+<p>順便算出來：\(\text{AIC}_1=2(11{,}565)+2(10)=23{,}150\)，\(\text{AIC}_2=2(11{,}562)+2(8)=23{,}140\)，\(M_2\) 較好（對數概似較高、參數又較少）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−11,565、10</strong>：\(M_1\) 的對數概似與自由度；<strong>−11,562、8</strong>：\(M_2\) 的。AIC \(=-2l+2p\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.15 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Various normal linear models are fitted to 60 observations. The models with the lowest residual sum of squares (RSS) for each fixed number of explanatory variables are:</p>
 <table>
 <thead>
 <tr>
@@ -645,7 +664,10 @@ TSS\(/(n-1)\) 就是反應的樣本變異數 40，所以
 </tbody>
 </table>
 <p>最小的是 \(d=2\)。</p>
-<p><strong>捷徑</strong>：多加一個變數的懲罰是 \(2\hat\sigma^2=10.33\)，RSS 下降超過 10.33 才值得。RSS 的下降依序是 12、11、10、9，前兩次超過、第三次（10）不到，所以停在 2。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\hat\sigma^2\) 要用最大的模型，而且自由度是 \(60-4-1=55\)。</p></div></div></article><article class="exercise" id="q7-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.16 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>In a linear model with an intercept, variables are selected using subset selection. The model is based on 100 observations. The total sum of squares is 4184. The RSS when all 15 predictors are included in the model is 252. Mallow's \(C_p\) is used to select the best model among models with different numbers of predictors.</p>
+<p><strong>捷徑</strong>：多加一個變數的懲罰是 \(2\hat\sigma^2=10.33\)，RSS 下降超過 10.33 才值得。RSS 的下降依序是 12、11、10、9，前兩次超過、第三次（10）不到，所以停在 2。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>284、55</strong>：4 個變數（完整模型）的 RSS 與自由度 \(60-5\)，得 \(\hat\sigma^2\)。</li>
+<li><strong>12、11、10、9</strong>：RSS 每多一個變數的下降量，和懲罰 \(2\hat\sigma^2=10.33\) 比。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\hat\sigma^2\) 要用最大的模型，而且自由度是 \(60-4-1=55\)。</p></div></div></article><article class="exercise" id="q7-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.16 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>In a linear model with an intercept, variables are selected using subset selection. The model is based on 100 observations. The total sum of squares is 4184. The RSS when all 15 predictors are included in the model is 252. Mallow's \(C_p\) is used to select the best model among models with different numbers of predictors.</p>
 <ul>
 <li>The RSS for the best model with 5 predictors is 474.</li>
 <li>The RSS for the best model with 6 predictors is less than \(x\).</li>
@@ -663,7 +685,10 @@ TSS\(/(n-1)\) 就是反應的樣本變異數 40，所以
 <p>(A) 422　(B) 430　(C) 442　(D) 454　(E) 468</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 468</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>用哪個 \(C_p\) 公式都一樣。用 Frees 的 \(C_p=\text{RSS}_d/s^2-n+2d\)：\(d\) 加 1，懲罰項增加 2，所以 \(\text{RSS}/s^2\) 必須減少超過 2，即 RSS 必須減少超過 \(2s^2\)。</p>
 <p>\(s^2\) 來自全部 15 個變數的模型：\(s^2=\dfrac{252}{100-15-1}=3\)，所以 RSS 必須減少超過 6：
-\[\text{RSS}_6&lt;474-6=468 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>總平方和 4184 用不到；\(s^2\) 用完整模型而不是 5 或 6 個變數的模型。</p></div></div></article><article class="exercise" id="q7-23"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.23 題</b><small>・講義 p.122・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:39] Two actuaries were given a dataset and asked to build a model to predict claim frequency using any of 5 independent predictors \(\{1,2,3,4,5\}\) as well as an intercept \(\{I\}\).</p>
+\[\text{RSS}_6&lt;474-6=468 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>252、84</strong>：15 個變數的 RSS 與自由度 \(100-15-1\)，得 \(s^2=3\)。</li>
+<li><strong>474</strong>：5 個變數的最佳 RSS；<strong>2s²＝6</strong>：多一個變數要減少的門檻。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>總平方和 4184 用不到；\(s^2\) 用完整模型而不是 5 或 6 個變數的模型。</p></div></div></article><article class="exercise" id="q7-23"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.23 題</b><small>・講義 p.122・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:39] Two actuaries were given a dataset and asked to build a model to predict claim frequency using any of 5 independent predictors \(\{1,2,3,4,5\}\) as well as an intercept \(\{I\}\).</p>
 <ul>
 <li>Actuary A chooses their model using Best Subset Selection</li>
 <li>Actuary B chooses their model using Forward Stepwise Regression</li>
@@ -780,13 +805,18 @@ TSS\(/(n-1)\) 就是反應的樣本變異數 40，所以
 - 在 \(\{3,4\}\) 中拿掉一個：模型 4（0.55）、5（0.52），選 4。
 - 最後模型 1。</p>
 <p>路徑 32 → 27 → 23 → 14 → 4 → 1 的 AIC 為 3.5、1.6、0.6、0.4、1.6、1.9，選模型 14，\(\text{AIC}_C=0.4\)。</p>
-<figure><img src="assets/fig/ch07-ex23.svg" alt="三條路徑在各大小選到的代表模型及其 AIC。三人都在兩個非截距參數的地方停下，但因為路徑不同，選到的是三個不同的模型：A 的模型 10（I,1,5）、B 的模型 13（I,2,5）、C 的模型 14（I,3,4）。" loading="lazy"><figcaption>三條路徑在各大小選到的代表模型及其 AIC。三人都在兩個非截距參數的地方停下，但因為路徑不同，選到的是三個不同的模型：A 的模型 10（I,1,5）、B 的模型 13（I,2,5）、C 的模型 14（I,3,4）。</figcaption></figure></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>向後法每一步只能從<strong>目前模型</strong>拿掉一個變數，不能跳到別的組合；在每一步比的是 \(R^2\) 不是 AIC。</p></div></div></article><article class="exercise" id="q7-34"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.34 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\) with 9 observations you are given that \(s^2=20\). The values of \(\hat y_i\) are 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>
+<figure><img src="assets/fig/ch07-ex23.svg" alt="三條路徑在各大小選到的代表模型及其 AIC。三人都在兩個非截距參數的地方停下，但因為路徑不同，選到的是三個不同的模型：A 的模型 10（I,1,5）、B 的模型 13（I,2,5）、C 的模型 14（I,3,4）。" loading="lazy"><figcaption>三條路徑在各大小選到的代表模型及其 AIC。三人都在兩個非截距參數的地方停下，但因為路徑不同，選到的是三個不同的模型：A 的模型 10（I,1,5）、B 的模型 13（I,2,5）、C 的模型 14（I,3,4）。</figcaption></figure></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>表中的 R²</strong>：決定每一步的路徑；<strong>表中的 AIC</strong>：路徑上各模型取最小。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>向後法每一步只能從<strong>目前模型</strong>拿掉一個變數，不能跳到別的組合；在每一步比的是 \(R^2\) 不是 AIC。</p></div></div></article><article class="exercise" id="q7-34"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 7.34 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\) with 9 observations you are given that \(s^2=20\). The values of \(\hat y_i\) are 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>
 <p>Determine adjusted \(R^2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>9 筆觀察的線性迴歸 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\)，已知 \(s^2=20\)，配適值 \(\hat y_i\) 為 1、2、3、4、5、6、7、8、9。求調整 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>調整 \(R^2=-1/7=-0.1429\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>Error SS</strong>：\(d=4\)，誤差自由度 \(9-5=4\)，Error SS \(=20(4)=80\)。</p>
 <p><strong>Regression SS</strong>：有截距時 \(\bar{\hat y}=\bar y\)（殘差和為 0），\(\bar{\hat y}=5\)，所以
 \[\text{Regression SS}=\sum(\hat y_i-\bar y)^2=16+9+4+1+0+1+4+9+16=60 .\]
 TSS \(=140\)，\(R^2=60/140=3/7\)。
 \[\text{調整 }R^2=1-\left(1-\frac37\right)\frac{9-1}{9-4-1}=1-\frac47\cdot2=-\frac17 .\]
-調整 \(R^2\) 可以是負的：模型的 \(s^2=20\) 比反應本身的樣本變異數 \(140/8=17.5\) 還大，表示這 4 個變數比直接用 \(\bar y\) 預測還差。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>Regression SS 是配適值對<strong>平均</strong>的離差平方和，不是 \(\sum\hat y_i^2\)；不要以為調整 \(R^2\) 一定在 0 與 1 之間。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（14 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC7-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-1</b><small>仿 SOA 樣題・跨章：第 6 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>[Modeled on SRM Sample #61] Determine which of the following statements is/are true.</p>
+調整 \(R^2\) 可以是負的：模型的 \(s^2=20\) 比反應本身的樣本變異數 \(140/8=17.5\) 還大，表示這 4 個變數比直接用 \(\bar y\) 預測還差。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20、4</strong>：\(s^2\) 與自由度 \(9-5\)，得 Error SS 80。</li>
+<li><strong>1～9</strong>：配適值，平均 5（有截距時等於 \(\bar y\)），離差平方和 60 是 Regression SS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>Regression SS 是配適值對<strong>平均</strong>的離差平方和，不是 \(\sum\hat y_i^2\)；不要以為調整 \(R^2\) 一定在 0 與 1 之間。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（14 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC7-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-1</b><small>仿 SOA 樣題・跨章：第 6 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>[Modeled on SRM Sample #61] Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Adjusted \(R^2\), like AIC and BIC, has a strong theoretical justification based on asymptotic arguments.</p>
 <p>II. Cross-validation provides a direct estimate of the test error.</p>
@@ -895,14 +925,18 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>(C) 4.6</p>
 <p>(D) 6.0</p>
 <p>(E) 26</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>50 筆觀察、\(d=3\) 的模型 RSS \(=200\)，完整模型的 \(\hat\sigma^2=10\)。求 \(C_p\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{200+2(3)(10)}{50}=\frac{260}{50}=5.2\)。(B) 沒有懲罰；(E) 沒有除以 \(n\)。</p></div></div></article><article class="exercise concept-q" id="qC7-2-14"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-14</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Using the information in the previous question, calculate \(\text{BIC}=\frac1n(\text{RSS}+(\ln n)d\hat\sigma^2)\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>50 筆觀察、\(d=3\) 的模型 RSS \(=200\)，完整模型的 \(\hat\sigma^2=10\)。求 \(C_p\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{200+2(3)(10)}{50}=\frac{260}{50}=5.2\)。(B) 沒有懲罰；(E) 沒有除以 \(n\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>200</strong>：RSS；<strong>2×3×10</strong>：\(2d\hat\sigma^2\)；<strong>50</strong>：n。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-2-14"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-14</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Using the information in the previous question, calculate \(\text{BIC}=\frac1n(\text{RSS}+(\ln n)d\hat\sigma^2)\).</p>
 <div class="opts">
 <p>(A) 5.2</p>
 <p>(B) 4.0</p>
 <p>(C) 6.35</p>
 <p>(D) 7.00</p>
 <p>(E) 117.4</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題，求 BIC \(=\frac1n(\text{RSS}+(\ln n)d\hat\sigma^2)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{200+(\ln50)(30)}{50}=\frac{200+117.36}{50}=6.35\)。\(\ln50=3.91&gt;2\)，BIC 比 \(C_p\) 罰得重。</p></div></div></article><article class="exercise concept-q" id="qC7-2-15"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-15</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A model with 5 predictors is fitted to 31 observations and has \(R^2=0.8\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題，求 BIC \(=\frac1n(\text{RSS}+(\ln n)d\hat\sigma^2)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{200+(\ln50)(30)}{50}=\frac{200+117.36}{50}=6.35\)。\(\ln50=3.91&gt;2\)，BIC 比 \(C_p\) 罰得重。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ln 50＝3.91</strong>：BIC 每個變數的懲罰係數；<strong>30</strong>：\(d\hat\sigma^2=3\times10\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-2-15"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-15</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A model with 5 predictors is fitted to 31 observations and has \(R^2=0.8\).</p>
 <p>Calculate the adjusted \(R^2\).</p>
 <div class="opts">
 <p>(A) 0.8</p>
@@ -910,7 +944,9 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>(C) 0.833</p>
 <p>(D) 0.6</p>
 <p>(E) 0.774</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>31 筆觀察、5 個解釋變數，\(R^2=0.8\)。求調整 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1-(0.2)\frac{30}{25}=0.76\)。(E) 是用 \(\frac{30}{26}\)。</p></div></div></article><article class="exercise concept-q" id="qC7-2-16"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-16</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A model with 4 parameters has maximized log-likelihood \(-100\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>31 筆觀察、5 個解釋變數，\(R^2=0.8\)。求調整 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1-(0.2)\frac{30}{25}=0.76\)。(E) 是用 \(\frac{30}{26}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.2</strong>：\(1-R^2\)；<strong>30/25</strong>：\((n-1)/(n-d-1)=30/(31-5-1)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-2-16"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-16</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A model with 4 parameters has maximized log-likelihood \(-100\).</p>
 <p>Calculate AIC \(=-2l+2p\).</p>
 <div class="opts">
 <p>(A) 192</p>
@@ -918,7 +954,9 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>(C) 104</p>
 <p>(D) 208</p>
 <p>(E) 200</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 個參數的模型，最大對數概似 \(-100\)。求 AIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(200+8=208\)。(B) 只加了 \(p\)；(A) 用減號。</p></div></div></article><article class="exercise concept-q" id="qC7-2-17"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-17</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A model with 4 parameters fitted to 100 observations has maximized log-likelihood \(-100\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 個參數的模型，最大對數概似 \(-100\)。求 AIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(200+8=208\)。(B) 只加了 \(p\)；(A) 用減號。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−100</strong>：對數概似，乘 −2 得 200；<strong>4</strong>：參數個數，AIC 罰 \(2p=8\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-2-17"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-17</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A model with 4 parameters fitted to 100 observations has maximized log-likelihood \(-100\).</p>
 <p>Calculate BIC \(=-2l+p\ln n\).</p>
 <div class="opts">
 <p>(A) 208</p>
@@ -926,7 +964,9 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>(C) 200</p>
 <p>(D) 209.2</p>
 <p>(E) 218.4</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>100 筆觀察、4 個參數的模型，最大對數概似 \(-100\)。求 BIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(200+4\ln100=200+18.42=218.4\)。(B) 只加了一個 \(\ln n\)。</p></div></div></article><article class="exercise concept-q" id="qC7-2-18"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-18</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A predictor whose \(t\) statistic in the larger model is 1.2 is added to a regression.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>100 筆觀察、4 個參數的模型，最大對數概似 \(-100\)。求 BIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(200+4\ln100=200+18.42=218.4\)。(B) 只加了一個 \(\ln n\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4 ln 100</strong>：BIC 罰 \(p\ln n\)，\(\ln100=4.605\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-2-18"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-18</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A predictor whose \(t\) statistic in the larger model is 1.2 is added to a regression.</p>
 <p>Determine the effect on the adjusted \(R^2\).</p>
 <div class="opts">
 <p>(A) It increases, since \(t^2&gt;1\)</p>
@@ -942,14 +982,18 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>(C) \(C_p\) is unchanged</p>
 <p>(D) It depends on \(n\)</p>
 <p>(E) \(C_p\) becomes negative</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\hat\sigma^2=5\)（取自完整模型、固定），加入一個變數讓 RSS 減少 8。\(C_p\) 如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>懲罰增加 \(2\hat\sigma^2=10\)，RSS 只減少 8，所以 \(C_p\) 上升 \(2/n\)。\(n\) 只影響大小，不影響方向。</p></div></div></article><article class="exercise concept-q" id="qC7-2-20"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-20</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>With \(n=100\) and \(\hat\sigma^2\) held fixed, determine by how much RSS must decrease when one predictor is added for BIC (as \(\frac1n(\text{RSS}+(\ln n)d\hat\sigma^2)\)) to decrease.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(\hat\sigma^2=5\)（取自完整模型、固定），加入一個變數讓 RSS 減少 8。\(C_p\) 如何變化？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>懲罰增加 \(2\hat\sigma^2=10\)，RSS 只減少 8，所以 \(C_p\) 上升 \(2/n\)。\(n\) 只影響大小，不影響方向。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2×5</strong>：多一個變數的懲罰 \(2\hat\sigma^2\)；<strong>8</strong>：RSS 的減少，不夠抵懲罰。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC7-2-20"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C7.2-20</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>With \(n=100\) and \(\hat\sigma^2\) held fixed, determine by how much RSS must decrease when one predictor is added for BIC (as \(\frac1n(\text{RSS}+(\ln n)d\hat\sigma^2)\)) to decrease.</p>
 <div class="opts">
 <p>(A) \(2\hat\sigma^2\)</p>
 <p>(B) \(\hat\sigma^2\)</p>
 <p>(C) \(4.61\hat\sigma^2\)</p>
 <p>(D) \(100\hat\sigma^2\)</p>
 <p>(E) \(9.21\hat\sigma^2\)</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(n=100\)、\(\hat\sigma^2\) 固定，加入一個變數時 RSS 至少要減少多少，BIC 才會下降？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>懲罰增加 \((\ln100)\hat\sigma^2=4.61\hat\sigma^2\)。(A) 是 \(C_p\)／AIC 的門檻。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（25 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q7-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.2 題</b><small>・講義 p.115・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #54] For a regression model of executive compensation, you are given:</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\(n=100\)、\(\hat\sigma^2\) 固定，加入一個變數時 RSS 至少要減少多少，BIC 才會下降？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>懲罰增加 \((\ln100)\hat\sigma^2=4.61\hat\sigma^2\)。(A) 是 \(C_p\)／AIC 的門檻。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ln 100</strong>：BIC 每個變數罰 \(\ln n\cdot\hat\sigma^2\)。</li>
+</ul></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（25 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q7-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.2 題</b><small>・講義 p.115・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #54] For a regression model of executive compensation, you are given:</p>
 <div class="items">
 <p>(i) The following statistics:</p>
 </div>
@@ -1031,7 +1075,9 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <li>SEASON: Fall, winter, spring, summer</li>
 </ul>
 <p>The best explanatory variables are selected using backward stepwise selection. Determine the number of models that are fitted.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>用常態線性模型估計柳橙的銷售量，解釋變數為柳橙的特徵：SIZE（小、中、大）、TYPE（臍橙、坦普橙、果汁橙）、STATE（佛羅里達、亞利桑那、加州）、SEASON（秋、冬、春、夏）。用向後逐步選擇挑出最佳解釋變數。求共配適幾個模型。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>46 個</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>SIZE、TYPE、STATE 各 3 類，各需 2 個指標；SEASON 4 類需 3 個；共 \(k=2+2+2+3=9\)。
-\[1+\sum_{j=0}^{8}(9-j)=1+\frac{9(10)}{2}=46 .\]</p></div></div></article><article class="exercise" id="q7-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.6 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:40] You have \(p=10\) independent variables and would like to select a linear model to fit the data using the following two procedures:</p>
+\[1+\sum_{j=0}^{8}(9-j)=1+\frac{9(10)}{2}=46 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9</strong>：SIZE、TYPE、STATE 各 \(3-1=2\) 個指標，SEASON \(4-1=3\) 個。</li>
+</ul></div></div></article><article class="exercise" id="q7-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.6 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:40] You have \(p=10\) independent variables and would like to select a linear model to fit the data using the following two procedures:</p>
 <ul>
 <li>Best Subset Selection (BSS)</li>
 <li>Forward Stepwise Selection (FSS)</li>
@@ -1044,7 +1090,9 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>(D) At least 0.050, but less than 0.100</p>
 <p>(E) At least 0.100</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（MAS-I 2019 秋 #40）有 \(p=10\) 個自變數，要用以下兩種程序選擇線性模型：最佳子集選擇（BSS）與向前逐步選擇（FSS）。令 \(N_i\) 為程序 \(i\) 最多要配適的模型數。求 \(N_{\text{FSS}}/N_{\text{BSS}}\)。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 0.0547</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>BSS 考慮所有子集：每個變數放或不放，\(2^{10}=1024\) 個。FSS：\(1+10+9+\cdots+1=1+55=56\) 個。比值 \(56/1024=0.0547\)。</p></div></div></article><article class="exercise" id="q7-9"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.9 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 7.7) Which two variable model is selected by backward stepwise selection?</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（接 7.7）向後逐步選擇選出的兩變數模型是哪一個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\{X_1,X_4\}\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><ul>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 0.0547</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>BSS 考慮所有子集：每個變數放或不放，\(2^{10}=1024\) 個。FSS：\(1+10+9+\cdots+1=1+55=56\) 個。比值 \(56/1024=0.0547\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>\(2^{10}\)</strong>：每個變數放或不放；<strong>56</strong>：\(1+10+9+\cdots+1\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-9"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.9 題</b><small>・講義 p.116・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 7.7) Which two variable model is selected by backward stepwise selection?</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（接 7.7）向後逐步選擇選出的兩變數模型是哪一個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\{X_1,X_4\}\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><ul>
 <li>從四個變數（85）開始，拿掉一個：三變數模型中 RSS 最小的是 \(\{X_1,X_3,X_4\}\)（101），也就是拿掉 \(X_2\)。</li>
 <li>從 \(\{X_1,X_3,X_4\}\) 再拿掉一個：\(\{X_1,X_3\}\) 144、\(\{X_1,X_4\}\) 129、\(\{X_3,X_4\}\) 135，選 \(\{X_1,X_4\}\)。</li>
 </ul>
@@ -1100,10 +1148,16 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D) 只有 \(X_5\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>向前逐步一次只加一個變數，(A)、(E) 都不對（題目說沒有停止規則，所以一定會加）。在模型 1 上分別加入 \(X_3,X_4,X_5\) 得到模型 2、3、4，選 RSS 最小的模型 4（4,800），也就是加入 \(X_5\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(p\) 值與這一步無關：模型 4 中 \(X_2\) 的 \(p\) 值 0.0548 雖然變大，向前逐步仍然只看 RSS。模型 5 一次加了三個變數，不是這一步的候選。</p></div></div></article><article class="exercise" id="q7-12"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.12 題</b><small>・講義 p.118・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the following information for questions <a href="ch07.html#q7-12">7.12</a> and <a href="ch07.html#q7-13">7.13</a>: A normal linear model is fitted to 25 observations. The model has 4 explanatory variables and an intercept. The RSS is 132 and the estimated residual variance of the regression is 8.</p>
 <p>Calculate Mallow's \(C_p\) using the formula in James et al.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（7.12、7.13 共用）以 25 筆觀察配適常態線性模型，有 4 個解釋變數與截距，RSS 為 132，迴歸的估計殘差變異數為 8。用 James 等人（ISLR）的公式求 Mallows 的 \(C_p\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(C_p=7.84\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(d=4\)，\(\hat\sigma^2=8\)（模型自己就是完整模型）：
 \[C_p=\frac1n\big(\text{RSS}+2d\hat\sigma^2\big)=\frac1{25}\big(132+2(4)(8)\big)=\frac{196}{25}=7.84 .\]
-檢查：\(s^2=132/(25-5)=6.6\)，題目給的 8 和它不同，表示 8 來自另一個更大的完整模型；依題目用 8。</p></div></div></article><article class="exercise" id="q7-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.13 題</b><small>・講義 p.118・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 7.12) Calculate Mallow's \(C_p\) using the formula in Frees.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（接 7.12）用 Frees 的公式求 Mallows 的 \(C_p\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(C_p=-0.5\)（參考答案的算法）</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[C_p=\frac{\text{RSS}}{s^2}-n+2d=\frac{132}{8}-25+2(4)=16.5-25+8=-0.5 .\]
-若依 Mallows 原始定義、\(p\) 算入截距（\(p=5\)），則 \(16.5-25+10=1.5\)。兩種算法對所有模型差一樣的常數 2，選模型的結果相同（<a href="ch07.html#s2">7.2 節</a>的說明）。</p></div></div></article><article class="exercise" id="q7-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.14 題</b><small>・講義 p.118・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A linear regression is fitted to 20 observations. The model has 5 explanatory variables and an intercept. The RSS is 84.</p>
+檢查：\(s^2=132/(25-5)=6.6\)，題目給的 8 和它不同，表示 8 來自另一個更大的完整模型；依題目用 8。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>25、4</strong>：n 與 d；<strong>132</strong>：RSS；<strong>8</strong>：題目給的殘差變異數 \(\hat\sigma^2\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-13"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.13 題</b><small>・講義 p.118・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>(Continuation of 7.12) Calculate Mallow's \(C_p\) using the formula in Frees.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（接 7.12）用 Frees 的公式求 Mallows 的 \(C_p\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(C_p=-0.5\)（參考答案的算法）</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[C_p=\frac{\text{RSS}}{s^2}-n+2d=\frac{132}{8}-25+2(4)=16.5-25+8=-0.5 .\]
+若依 Mallows 原始定義、\(p\) 算入截距（\(p=5\)），則 \(16.5-25+10=1.5\)。兩種算法對所有模型差一樣的常數 2，選模型的結果相同（<a href="ch07.html#s2">7.2 節</a>的說明）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>132/8</strong>：\(\text{RSS}/s^2\)；<strong>−25＋2×4</strong>：Frees 公式的 \(-n+2d\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.14 題</b><small>・講義 p.118・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A linear regression is fitted to 20 observations. The model has 5 explanatory variables and an intercept. The RSS is 84.</p>
 <p>Calculate Mallow's \(C_p\) for the full model using the formula in James et al.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 20 筆觀察配適線性迴歸，模型有 5 個解釋變數與截距，RSS 為 84。用 James 等人的公式求完整模型的 Mallows \(C_p\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(C_p=7.2\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>完整模型自己估計 \(\hat\sigma^2\)：\(s^2=\dfrac{84}{20-5-1}=6\)。
-\[C_p=\frac1{20}\big(84+2(5)(6)\big)=\frac{144}{20}=7.2 .\]</p></div></div></article><article class="exercise" id="q7-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.17 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Various normal linear models are fitted to 29 observations. The models with the lowest residual sum of squares (RSS) for each fixed number of explanatory variables are:</p>
+\[C_p=\frac1{20}\big(84+2(5)(6)\big)=\frac{144}{20}=7.2 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>84、14</strong>：RSS 與自由度 \(20-5-1\)，完整模型自己估 \(\hat\sigma^2=6\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.17 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Various normal linear models are fitted to 29 observations. The models with the lowest residual sum of squares (RSS) for each fixed number of explanatory variables are:</p>
 <table>
 <thead>
 <tr>
@@ -1159,14 +1213,19 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 </tr>
 </tbody>
 </table>
-<p>最小在 \(d=1\)。捷徑：RSS 的下降 17、5、4、4，只有第一次超過 11。</p></div></div></article><article class="exercise" id="q7-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.18 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model with 100 observations, you are given:</p>
+<p>最小在 \(d=1\)。捷徑：RSS 的下降 17、5、4、4，只有第一次超過 11。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>132、24</strong>：4 個變數的 RSS 與 \(29-5\)，得 \(\hat\sigma^2=5.5\)。</li>
+<li><strong>17、5、4、4</strong>：RSS 的下降，和懲罰 11 比。</li>
+</ul></div></div></article><article class="exercise" id="q7-18"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.18 題</b><small>・講義 p.119・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model with 100 observations, you are given:</p>
 <ul>
 <li>The model has 10 variables and an intercept.</li>
 <li>The residual sum of squares is 64.8.</li>
 <li>The estimated variance of the residual term is 5.5.</li>
 </ul>
 <p>Calculate AIC and BIC using the formulas in James et al.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>100 筆觀察的線性迴歸模型，有 10 個變數與截距，RSS 為 64.8，殘差項的估計變異數為 5.5。用 James 等人的公式求 AIC 與 BIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>AIC \(=1.748\)，BIC \(=3.181\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[\text{AIC}=\frac1n\big(\text{RSS}+2d\hat\sigma^2\big)=\frac{64.8+2(10)(5.5)}{100}=\frac{174.8}{100}=1.748,\]
-\[\text{BIC}=\frac1n\big(\text{RSS}+(\ln n)d\hat\sigma^2\big)=\frac{64.8+4.6052(10)(5.5)}{100}=\frac{64.8+253.28}{100}=3.181 .\]</p></div></div></article><article class="exercise" id="q7-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.19 題</b><small>・講義 p.120・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #61] A linear model has been fit to a dataset containing six predictor variables, F, G, H, I, J, and K. Determine which of the following statements regarding using Akaike information criterion (AIC) or Bayesian information criterion (BIC) to select an optimal set of predictor variables for this linear model is/are true.</p>
+\[\text{BIC}=\frac1n\big(\text{RSS}+(\ln n)d\hat\sigma^2\big)=\frac{64.8+4.6052(10)(5.5)}{100}=\frac{64.8+253.28}{100}=3.181 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>64.8</strong>：RSS；<strong>10、5.5</strong>：d 與 \(\hat\sigma^2\)；<strong>4.6052</strong>：\(\ln100\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.19 題</b><small>・講義 p.120・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #61] A linear model has been fit to a dataset containing six predictor variables, F, G, H, I, J, and K. Determine which of the following statements regarding using Akaike information criterion (AIC) or Bayesian information criterion (BIC) to select an optimal set of predictor variables for this linear model is/are true.</p>
 <div class="items">
 <p>I. AIC and BIC provide a direct estimate of the test error.</p>
 <p>II. When choosing between the subsets F, G, H and I, J, K, AIC and BIC will always select the same subset.</p>
@@ -1205,7 +1264,10 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 \[105.2458n=116.2n-1045.8+662.4=116.2n-383.4\ \Rightarrow\ n=\frac{383.4}{10.9542}=35 .\]
 <strong>BIC。</strong> 同一個寫法把懲罰的 2 換成 \(\ln35=3.5553\)：
 \[\text{BIC}=\frac{26}{35}\left(116.2+\frac{(\ln35)(4)(82.8)}{26}\right)=\frac{26}{35}(116.2+45.289)=119.96 .\]
-也可以只算差額：\(\text{BIC}-\text{AIC}=\dfrac{(\ln n-2)(4)(82.8)}{n}=\dfrac{1.5553(331.2)}{35}=14.718\)，\(105.2458+14.718=119.964\)。參考答案印的 110.9638 與這個值只差一個數字，應是誤植。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這題的重點是：AIC 與 BIC 只差在懲罰係數（2 對 \(\ln n\)），由 AIC 求出 \(n\) 後，加上懲罰的差額就得到 BIC。</p></div></div></article><article class="exercise" id="q7-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.21 題</b><small>・講義 p.121・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:39] Two actuaries were given a dataset and asked to build a model to predict claim frequency using any of 5 independent predictors \(\{1,2,3,4,5\}\) as well as an intercept \(\{I\}\).</p>
+也可以只算差額：\(\text{BIC}-\text{AIC}=\dfrac{(\ln n-2)(4)(82.8)}{n}=\dfrac{1.5553(331.2)}{35}=14.718\)，\(105.2458+14.718=119.964\)。參考答案印的 110.9638 與這個值只差一個數字，應是誤植。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>82.8、n−9</strong>：原模型的 RSS 與自由度（8 個變數加截距），估 \(\hat\sigma^2\)。</li>
+<li><strong>116.2、4</strong>：子模型的 RSS 與變數數；<strong>105.2458</strong>：給的 AIC，用來解出 n＝35。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>這題的重點是：AIC 與 BIC 只差在懲罰係數（2 對 \(\ln n\)），由 AIC 求出 \(n\) 後，加上懲罰的差額就得到 BIC。</p></div></div></article><article class="exercise" id="q7-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.21 題</b><small>・講義 p.121・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:39] Two actuaries were given a dataset and asked to build a model to predict claim frequency using any of 5 independent predictors \(\{1,2,3,4,5\}\) as well as an intercept \(\{I\}\).</p>
 <ul>
 <li>Actuary A chooses their model using Best Subset Selection</li>
 <li>Actuary B chooses their model using Forward Stepwise Regression</li>
@@ -1502,7 +1564,10 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 </tbody>
 </table>
 <p>最小 0.2（模型 13）。</p>
-<p>差 \(|0-0.2|=0.2\)。B 第一步選了 2，就永遠到不了不含 2 的模型 10。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不要對所有 32 個模型直接比 AIC：題目規定同樣大小先用 \(R^2\) 篩選。（這題剛好兩者的結果一樣，但 7.23 的 B、C 就不同了。）</p></div></div></article><article class="exercise" id="q7-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.22 題</b><small>・講義 p.121・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You have fit 5 models using linear regression. The loglikelihoods of the models are</p>
+<p>差 \(|0-0.2|=0.2\)。B 第一步選了 2，就永遠到不了不含 2 的模型 10。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>AIC＝2p−2l</strong>：p 是非截距參數個數加 1，例如模型 10 有 2 個變數，\(p=3\)，\(6-2(3.0)=0\)。</li>
+<li><strong>R²</strong>：同樣大小的模型裡挑 \(R^2\) 最高的，決定每一步走哪個模型。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不要對所有 32 個模型直接比 AIC：題目規定同樣大小先用 \(R^2\) 篩選。（這題剛好兩者的結果一樣，但 7.23 的 B、C 就不同了。）</p></div></div></article><article class="exercise" id="q7-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.22 題</b><small>・講義 p.121・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You have fit 5 models using linear regression. The loglikelihoods of the models are</p>
 <table>
 <thead>
 <tr>
@@ -1539,7 +1604,10 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 \[\{X_1,X_2\}:\ 2(15.785)+2(4)=39.570\]
 \[\{X_1,X_3,X_4\}:\ 2(13.015)+2(5)=36.030\]
 \[\{X_2,X_3,X_4,X_5\}:\ 2(12.021)+2(6)=36.042\]
-第三個模型最小。用 James 等人的算法，參數個數少 1 或 2，但對所有模型相同，結論一樣。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\{X_1,X_3,X_4\}\) 與 \(\{X_2,X_3,X_4,X_5\}\) 只差 0.012：後者多一個參數，對數概似只高 0.994，不到 AIC 要求的 1（\(-2l\) 要降超過 2 才抵得過懲罰）。</p></div></div></article><article class="exercise" id="q7-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.24 題</b><small>・講義 p.122・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You have fit 5 models based on 70 observations using linear regression. The loglikelihoods of the models are</p>
+第三個模型最小。用 James 等人的算法，參數個數少 1 或 2，但對所有模型相同，結論一樣。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−15.785、−13.015、−12.021</strong>：三個候選模型的對數概似。</li>
+<li><strong>4、5、6</strong>：參數個數＝變數個數＋截距＋\(\sigma^2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\{X_1,X_3,X_4\}\) 與 \(\{X_2,X_3,X_4,X_5\}\) 只差 0.012：後者多一個參數，對數概似只高 0.994，不到 AIC 要求的 1（\(-2l\) 要降超過 2 才抵得過懲罰）。</p></div></div></article><article class="exercise" id="q7-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.24 題</b><small>・講義 p.122・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You have fit 5 models based on 70 observations using linear regression. The loglikelihoods of the models are</p>
 <table>
 <thead>
 <tr>
@@ -1577,17 +1645,24 @@ TSS \(=140\)，\(R^2=60/140=3/7\)。
 \[\{X_1,X_3,X_4\}:\ 236.4+5(4.2485)=257.642\]
 \[\{X_1,X_3,X_4,X_5\}:\ 233.2+6(4.2485)=258.691\]
 \[\{X_1,\dots,X_5\}:\ 227.6+7(4.2485)=257.339\]
-最小的是 \(\{X_1,X_2\}\)（257.194）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>若用 AIC（每個參數罰 2），全模型 \(227.6+14=241.6\) 最小；BIC 的懲罰重得多，選了最小的模型。</p></div></div></article><article class="exercise" id="q7-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.25 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a regression model based on 50 observations, you are given:</p>
+最小的是 \(\{X_1,X_2\}\)（257.194）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4.2485</strong>：\(\ln70\)；<strong>4、5、6、7</strong>：參數個數＝變數數＋2。</li>
+<li><strong>對數概似</strong>：表中各模型的 \(l\)，乘 −2 後再加懲罰，例如第一個模型 \(-2(-120.1)=240.2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>若用 AIC（每個參數罰 2），全模型 \(227.6+14=241.6\) 最小；BIC 的懲罰重得多，選了最小的模型。</p></div></div></article><article class="exercise" id="q7-25"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.25 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a regression model based on 50 observations, you are given:</p>
 <div class="items">
 <p>(i) The model has 3 variables and an intercept.</p>
 <p>(ii) The residual standard error is 82.4.</p>
 </div>
 <p>Calculate the AIC for the model using the formula in Frees.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 50 筆觀察為基礎的迴歸模型：(i) 有 3 個變數與截距；(ii) 殘差標準誤為 82.4。用 Frees 的公式求 AIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>AIC \(=589.05\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>由 (7.3)，\(n=50\)、\(k=3\)：
 \[\text{AIC}=n\ln s^2+n\ln(2\pi)+n+k+3=50\ln(82.4^2)+50\ln(2\pi)+50+3+3\]
-\[=50(8.82317)+50(1.83788)+56=441.159+91.894+56=589.05 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是 \(\ln s^2\)，不是 \(\ln s\)；\(82.4\) 是標準誤，要先平方。</p></div></div></article><article class="exercise" id="q7-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.26 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A regression is performed based on 28 observations. The form of the regression is
+\[=50(8.82317)+50(1.83788)+56=441.159+91.894+56=589.05 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>82.4</strong>：殘差標準誤，平方後取對數；<strong>50、3</strong>：n 與 k；<strong>\(\ln(2\pi)\)</strong>：常態概似的常數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>是 \(\ln s^2\)，不是 \(\ln s\)；\(82.4\) 是標準誤，要先平方。</p></div></div></article><article class="exercise" id="q7-26"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.26 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A regression is performed based on 28 observations. The form of the regression is
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\]
 The AIC, using the formula in Frees, is 111.03. Determine the BIC.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>以 28 筆觀察做迴歸 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\beta_4x_{i4}+\varepsilon_i\)。用 Frees 的公式算出的 AIC 為 111.03。求 BIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>BIC \(=119.02\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC \(=-2l+2p\)、BIC \(=-2l+p\ln n\)，兩者的 \(-2l\) 相同。參數個數 \(p=5\) 個係數 \(+\sigma^2=6\)：
-\[\text{BIC}=\text{AIC}-2p+p\ln n=111.03-12+6\ln28=99.03+6(3.3322)=119.02 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\sigma^2\) 也算一個參數；只算 5 個會得到 \(111.03-10+5\ln28=117.69\)。</p></div></div></article><article class="exercise" id="q7-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.27 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:39] You are given the following output from five candidate models:</p>
+\[\text{BIC}=\text{AIC}-2p+p\ln n=111.03-12+6\ln28=99.03+6(3.3322)=119.02 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>111.03</strong>：AIC；<strong>6</strong>：5 個係數加 \(\sigma^2\)；<strong>ln 28</strong>：BIC 每個參數的懲罰。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\sigma^2\) 也算一個參數；只算 5 個會得到 \(111.03-10+5\ln28=117.69\)。</p></div></div></article><article class="exercise" id="q7-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.27 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:39] You are given the following output from five candidate models:</p>
 <table>
 <thead>
 <tr>
@@ -1672,7 +1747,9 @@ The AIC, using the formula in Frees, is 111.03. Determine the BIC.</p></div><but
 </table>
 <p>Determine adjusted \(R^2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>迴歸的 ANOVA 表：迴歸平方和 348、自由度 3；誤差平方和 21、自由度 12。求調整 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>調整 \(R^2=0.9289\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(n-1=3+12=15\)，TSS \(=348+21=369\)。
 \[\text{調整 }R^2=1-\frac{\text{RSS}/(n-d-1)}{\text{TSS}/(n-1)}=1-\frac{21/12}{369/15}=1-\frac{1.75}{24.6}=0.9289 .\]
-對照 \(R^2=348/369=0.9431\)。</p></div></div></article><article class="exercise" id="q7-29"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.29 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:9] You are given:</p>
+對照 \(R^2=348/369=0.9431\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>348、21</strong>：迴歸與誤差平方和；<strong>12、15</strong>：誤差自由度與 \(n-1=3+12\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-29"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.29 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-81-98:9] You are given:</p>
 <div class="items">
 <p>(i) The regression sum of squares is 1115.11, with 2 degrees of freedom.</p>
 <p>(ii) The error sum of squares is 138.89, with 5 degrees of freedom.</p>
@@ -1688,7 +1765,9 @@ The AIC, using the formula in Frees, is 111.03. Determine the BIC.</p></div><but
 <div class="opts">
 <p>(A) 0.84　(B) 0.89　(C) 0.93　(D) 0.97　(E) 1.00</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 0.845</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(n-1=2+5=7\)，TSS \(=1254\)：
-\[\text{調整 }R^2=1-\frac{138.89/5}{1254/7}=1-\frac{27.778}{179.143}=1-0.15506=0.845 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(R^2=1115.11/1254=0.889\) 是選項 (B)。</p></div></div></article><article class="exercise" id="q7-30"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.30 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:4] You fit the regression model \(Y_i=\alpha+\beta X_i+\varepsilon_i\) to 11 observations. You are given that \(R^2=0.85\).</p>
+\[\text{調整 }R^2=1-\frac{138.89/5}{1254/7}=1-\frac{27.778}{179.143}=1-0.15506=0.845 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1115.11、138.89</strong>：迴歸與誤差平方和；<strong>5、7</strong>：誤差自由度與 \(n-1=2+5\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(R^2=1115.11/1254=0.889\) 是選項 (B)。</p></div></div></article><article class="exercise" id="q7-30"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.30 題</b><small>・講義 p.123・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[120-83-98:4] You fit the regression model \(Y_i=\alpha+\beta X_i+\varepsilon_i\) to 11 observations. You are given that \(R^2=0.85\).</p>
 <p>Determine adjusted \(R^2\).</p>
 <div class="opts">
 <p>(A) 0.77</p>
@@ -1700,7 +1779,9 @@ The AIC, using the formula in Frees, is 111.03. Determine the BIC.</p></div><but
 <div class="opts">
 <p>(A) 0.77　(B) 0.79　(C) 0.80　(D) 0.81　(E) 0.83</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E) 0.8333</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(d=1\)，由 (7.7)：
-\[\text{調整 }R^2=1-(1-0.85)\cdot\frac{11-1}{11-1-1}=1-0.15\cdot\frac{10}{9}=0.8333 .\]</p></div></div></article><article class="exercise" id="q7-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.31 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:30] An actuary uses statistical software to run a regression of the median price of a house on 12 predictor variables plus an intercept. He obtains the following (partial) model output:</p>
+\[\text{調整 }R^2=1-(1-0.85)\cdot\frac{11-1}{11-1-1}=1-0.15\cdot\frac{10}{9}=0.8333 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.85</strong>：\(R^2\)；<strong>10/9</strong>：\((n-1)/(n-d-1)\)，n＝11、d＝1。</li>
+</ul></div></div></article><article class="exercise" id="q7-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.31 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:30] An actuary uses statistical software to run a regression of the median price of a house on 12 predictor variables plus an intercept. He obtains the following (partial) model output:</p>
 <p>Residual standard error: 4.74 on 493 degrees of freedom
 Multiple R-squared: 0.7406
 F-statistic: 117.3 on 12 and 493 DF
@@ -1714,7 +1795,9 @@ p-value: &lt; 2.2e-16</p>
 <p>(E) At least 0.76</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>（MAS-I 2018 秋 #30）以統計軟體做房價中位數對 12 個預測變數加截距的迴歸，部分輸出：殘差標準誤 4.74，自由度 493；Multiple R-squared 0.7406；\(F\) 統計量 117.3，自由度 12 與 493；\(p\) 值 \(&lt;2.2\times10^{-16}\)。求調整 \(R^2\)。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C) 0.7343</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>誤差自由度 \(n-d-1=493\)，\(d=12\)，所以 \(n=506\)、\(n-1=505\)：
-\[\text{調整 }R^2=1-(1-0.7406)\cdot\frac{505}{493}=1-0.2594(1.02434)=0.7343 .\]</p></div></div></article><article class="exercise" id="q7-32"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.32 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[4-S00:31] You fit the following model to 48 observations:
+\[\text{調整 }R^2=1-(1-0.7406)\cdot\frac{505}{493}=1-0.2594(1.02434)=0.7343 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.7406</strong>：\(R^2\)；<strong>493</strong>：誤差自由度；<strong>505</strong>：\(n-1=493+12\)。</li>
+</ul></div></div></article><article class="exercise" id="q7-32"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.32 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[4-S00:31] You fit the following model to 48 observations:
 \[y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3}+\varepsilon_i\]
 You are given the following ANOVA table:</p>
 <table>
@@ -1749,7 +1832,9 @@ You are given the following ANOVA table:</p>
 <div class="opts">
 <p>(A) 0.57　(B) 0.58　(C) 0.59　(D) 0.60　(E) 0.61</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A) 0.572</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>TSS \(=103{,}658+69{,}204=172{,}862\)，\(n-1=47\)：
-\[\text{調整 }R^2=1-\frac{69{,}204/44}{172{,}862/47}=1-\frac{1572.82}{3677.91}=1-0.42764=0.572 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(R^2=103{,}658/172{,}862=0.600\) 是選項 (D)。</p></div></div></article><article class="exercise" id="q7-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.33 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model of the form \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\) you are given:</p>
+\[\text{調整 }R^2=1-\frac{69{,}204/44}{172{,}862/47}=1-\frac{1572.82}{3677.91}=1-0.42764=0.572 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>103,658、69,204</strong>：迴歸與誤差平方和；<strong>44、47</strong>：誤差自由度與 \(n-1\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(R^2=103{,}658/172{,}862=0.600\) 是選項 (D)。</p></div></div></article><article class="exercise" id="q7-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.33 題</b><small>・講義 p.124・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a linear regression model of the form \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\) you are given:</p>
 <div class="items">
 <p>(i) \(F=96\)</p>
 <p>(ii) Adjusted \(R^2=0.95\)</p>
@@ -1768,7 +1853,10 @@ You are given the following ANOVA table:</p>
 <strong>第三步：\(s^2\)。</strong> \(1-R^2=\dfrac{0.05(8)}{10}=0.04\)，\(R^2=0.96\)。Regression SS \(=1000\)，所以 TSS \(=1000/0.96\)、
 \[\text{Error SS}=\text{TSS}(1-R^2)=1000\cdot\frac{0.04}{0.96}=41.667,\qquad s^2=\frac{41.667}{11-3}=5.2083 .\]
 <strong>第四步：信賴區間。</strong> \(\widehat{\operatorname{Var}}(b_1)=s^2[(X&#x27;X)^{-1}]_{22}=5.2083(2)=10.4167\)，\(t_{0.025,8}=2.306\)：
-\[\text{寬度}=2(2.306)\sqrt{10.4167}=2(2.306)(3.2275)=14.885 .\]</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\beta_1\) 對應 \((X&#x27;X)^{-1}\) 的第 2 個對角元素（第 1 個是截距）；\(t\) 的自由度是 \(n-3=8\)。</p></div></div></article><article class="exercise" id="q7-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.35 題</b><small>・講義 p.125・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the following regression models:</p>
+\[\text{寬度}=2(2.306)\sqrt{10.4167}=2(2.306)(3.2275)=14.885 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>96、0.95</strong>：F 與調整 \(R^2\)，兩條式子解出 n＝11。</li>
+<li><strong>1000</strong>：Regression SS；<strong>2</strong>：\((X&#x27;X)^{-1}\) 中 \(b_1\) 的對角元素。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(\beta_1\) 對應 \((X&#x27;X)^{-1}\) 的第 2 個對角元素（第 1 個是截距）；\(t\) 的自由度是 \(n-3=8\)。</p></div></div></article><article class="exercise" id="q7-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 7.35 題</b><small>・講義 p.125・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You are given the following regression models:</p>
 <div class="opts">
 <p>(A) \(y_i=\beta_0+\beta_1x_{i1}+\cdots+\beta_kx_{ik}+\varepsilon_i\)</p>
 <p>(B) \(y_i^*=\beta_0^*+\beta_1^*x_{i1}+\cdots+\beta_k^*x_{ik}+\varepsilon_i^*\), where \(y_i^*=2y_i\).</p>

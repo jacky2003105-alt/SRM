@@ -286,7 +286,10 @@
 <p>(E) 至少 0.20</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-2.358+0.905=-1.453\)，勝算 \(e^{-1.453}=0.23387\)，機率 \(\frac{0.23387}{1.23387}=0.1895\)。</p>
-<p>標準誤是干擾資訊。</p></div></div></article><article class="exercise" id="q12-6"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.6 題</b><small>・講義 p.203・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a binary response, there is an underlying linear model. The variable in the underlying linear model has the following density function:
+<p>標準誤是干擾資訊。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−2.358、0.905</strong>：截距與「都市」的係數；郊區是基準。</li>
+<li><strong>e 次方</strong>：logit 還原：勝算 \(e^\eta\)，機率 \(e^\eta/(1+e^\eta)\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-6"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.6 題</b><small>・講義 p.203・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For a binary response, there is an underlying linear model. The variable in the underlying linear model has the following density function:
 \[f(x)=\frac{e^{-|x|}}{2}\qquad-\infty&lt;x&lt;\infty\]
 Determine the link function \(g(\pi)\) based on the threshold interpretation of the model.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應背後有一個線性模型，其誤差的密度為 \(f(x)=\dfrac{e^{-|x|}}{2}\)，\(-\infty&lt;x&lt;\infty\)。依門檻解釋，求連結函數 \(g(\pi)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\(\pi&lt;0.5\) 時 \(g(\pi)=\ln(2\pi)\)；\(\pi\ge0.5\) 時 \(g(\pi)=-\ln(2-2\pi)\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>分配函數</strong>：\(x&lt;0\) 時 \(F(x)=\int_{-\infty}^x\tfrac12e^u\,du=\tfrac12e^x\)；\(x\ge0\) 時 \(F(x)=\tfrac12+\int_0^x\tfrac12e^{-u}du=1-\tfrac12e^{-x}\)。</p>
 <p><strong>機率</strong>：\(\pi=\Pr(\varepsilon&gt;-\eta)=1-F(-\eta)\)。</p>
@@ -295,7 +298,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <li>\(\eta&lt;0\)：\(-\eta&gt;0\)，\(\pi=1-\big(1-\tfrac12e^{\eta}\big)=\tfrac12e^{\eta}\)。</li>
 </ul>
 <p>\(\eta=0\) 時 \(\pi=0.5\)，是兩段的分界。</p>
-<p><strong>反解</strong>：\(\pi\ge0.5\) 時 \(2(1-\pi)=e^{-\eta}\)，\(\eta=-\ln\big(2(1-\pi)\big)\)；\(\pi&lt;0.5\) 時 \(\eta=\ln(2\pi)\)。</p></div></div></article><article class="exercise" id="q12-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.7 題</b><small>・講義 p.204・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:33] You are given the following output from a GLM to estimate the probability of a claim. Distribution selected is Binomial. Link selected is Logit.</p>
+<p><strong>反解</strong>：\(\pi\ge0.5\) 時 \(2(1-\pi)=e^{-\eta}\)，\(\eta=-\ln\big(2(1-\pi)\big)\)；\(\pi&lt;0.5\) 時 \(\eta=\ln(2\pi)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>\(e^{-|x|}/2\)</strong>：題目給的誤差密度，分 x&lt;0、x≥0 兩段積分得 F。</li>
+<li><strong>π＝1−F(−η)</strong>：門檻解釋下「潛在變數大於 0」的機率。</li>
+</ul></div></div></article><article class="exercise" id="q12-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.7 題</b><small>・講義 p.204・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-F15:33] You are given the following output from a GLM to estimate the probability of a claim. Distribution selected is Binomial. Link selected is Logit.</p>
 <table>
 <thead>
 <tr>
@@ -338,7 +344,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(E) 至少 0.060</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>女性是基準，不加。\(\eta=-1.485-1.175-0.101=-2.761\)。</p>
-<p>\(\pi=\frac{e^{-2.761}}{1+e^{-2.761}}=0.0595\)。</p></div></div></article><article class="exercise" id="q12-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.9 題</b><small>・講義 p.205・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:26] You are given the following output from a model constructed to predict the probability that a Homeowner's policy will retain into the next policy term:</p>
+<p>\(\pi=\frac{e^{-2.761}}{1+e^{-2.761}}=0.0595\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.485、−1.175、−0.101</strong>：截距、轎車、地區 D；女性是基準，不加 −0.025。</li>
+</ul></div></div></article><article class="exercise" id="q12-9"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.9 題</b><small>・講義 p.205・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:26] You are given the following output from a model constructed to predict the probability that a Homeowner's policy will retain into the next policy term:</p>
 <p>Response variable: retention; Response distribution: binomial; Link: probit; Pseudo \(R^2\): 0.6521</p>
 <table>
 <thead>
@@ -403,7 +411,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(E) 至少 0.90</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.4270-0.0920+0.0015(225)=0.6725\)。probit：\(\pi=\Phi(0.6725)=0.7494\)（用常態表四捨五入成 \(\Phi(0.67)=0.7486\)）。</p>
-<p>（<a href="ch11.html">第 11 章</a>習題 <a href="ch11.html#q11-17">11.17</a> 是同一張表，但連結是平方根。）</p></div></div></article><article class="exercise" id="q12-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.12 題</b><small>・講義 p.207・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:27] A statistician uses a logistic model to predict the probability of success, \(\pi\), of a binomial random variable. You are given the following information:</p>
+<p>（<a href="ch11.html">第 11 章</a>習題 <a href="ch11.html#q11-17">11.17</a> 是同一張表，但連結是平方根。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4270</strong>：截距；<strong>−0.0920</strong>：費率 +12% 屬於「&gt; 10%」；<strong>0.0015×225</strong>：保險金額以千元計。</li>
+<li><strong>Φ</strong>：probit 的反連結；年資 4 年是基準。</li>
+</ul></div></div></article><article class="exercise" id="q12-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.12 題</b><small>・講義 p.207・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S19:27] A statistician uses a logistic model to predict the probability of success, \(\pi\), of a binomial random variable. You are given the following information:</p>
 <ul>
 <li>There is one predictor variable, \(X\), and an intercept in the model.</li>
 <li>The estimates of \(\pi\) at \(x=4\) and 6 are 0.88877 and 0.96562, respectively.</li>
@@ -424,7 +435,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>取 logit：
 \[\ln\frac{0.88877}{0.11123}=2.078238=b_0+4b_1,\qquad\ln\frac{0.96562}{0.03438}=3.335295=b_0+6b_1 .\]
-相減：\(2b_1=1.257057\)，\(b_1=0.628529\)；\(b_0=2.078238-4(0.628529)=-0.43588\)。</p></div></div></article><article class="exercise" id="q12-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.13 題</b><small>・講義 p.207・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:25] A bank uses a logistic model to estimate the probability of clients defaulting on a loan, and it comes up with the following parameter estimates:</p>
+相減：\(2b_1=1.257057\)，\(b_1=0.628529\)；\(b_0=2.078238-4(0.628529)=-0.43588\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.88877、0.96562</strong>：x＝4、6 的機率，取 logit 得兩條方程式。</li>
+</ul></div></div></article><article class="exercise" id="q12-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.13 題</b><small>・講義 p.207・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F19:25] A bank uses a logistic model to estimate the probability of clients defaulting on a loan, and it comes up with the following parameter estimates:</p>
 <table>
 <thead>
 <tr>
@@ -513,7 +526,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <li>客戶 3：\(-1.679-0.588=-2.267\)，核准（機率 0.0939）。</li>
 <li>客戶 4：\(-1.679-2.205+2.313=-1.571\)，拒絕。</li>
 </ul>
-<p>三位被拒絕。</p></div></div></article><article class="exercise" id="q12-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.16 題</b><small>・講義 p.208・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:29] You are given the following information for a fitted GLM:</p>
+<p>三位被拒絕。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ln(0.1/0.9)</strong>：10% 門檻換成對數勝算 −2.197。</li>
+<li><strong>−1.6790、−0.0294、−0.3870、0.7710</strong>：截距、收入（千元）、學生、信用卡張數；例如客戶 1 是 \(-1.679-0.0294\times25-0.387+0.771\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-16"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.16 題</b><small>・講義 p.208・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:29] You are given the following information for a fitted GLM:</p>
 <p>Response variable: Occurrence of Accidents; Response distribution: Binomial; Link: Logit</p>
 <table>
 <thead>
@@ -564,7 +580,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>題目的 "odds ratio" 指的是這位駕駛人的勝算 \(\pi/(1-\pi)\)（見 <a href="ch12.html#s1">12.1 節</a>的易錯提醒）。</p>
 <p><strong>反推截距</strong>：\(\ln\frac{0.22}{0.78}=-1.2657=x+0.064+0-0.371\)，\(x=-0.9587\)。</p>
 <p><strong>年齡 3、地區 C、轎車</strong>：全是基準，\(\eta=x=-0.9587\)，勝算 \(e^{-0.9587}=0.3834\)。</p>
-<p><strong>更快的做法</strong>：兩人的對數勝算差 \(0-(0.064-0.371)=0.307\)，勝算 \(0.28205\times e^{0.307}=0.3834\)。</p></div></div></article><article class="exercise" id="q12-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.18 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:28] You are given the following information:</p>
+<p><strong>更快的做法</strong>：兩人的對數勝算差 \(0-(0.064-0.371)=0.307\)，勝算 \(0.28205\times e^{0.307}=0.3834\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.22</strong>：題目給的勝算（對應機率）；取 ln 得 −1.2657 反推截距。</li>
+<li><strong>0.064、−0.371</strong>：年齡組 2、車身「其他」的係數；地區 C、年齡 3、轎車是基準。</li>
+</ul></div></div></article><article class="exercise" id="q12-18"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.18 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:28] You are given the following information:</p>
 <div class="items">
 <p>(i) A statistician uses two models to predict the probability of success, \(\pi\), of a binomial random variable.</p>
 <p>(ii) One of the models uses a logistic link function and the other uses a probit link function.</p>
@@ -586,13 +605,19 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 至少 0.3，小於 0.4</p>
 <p>(E) 至少 0.4</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.02+0.3(4)=1.22\)。logit：\(\frac{e^{1.22}}{1+e^{1.22}}=0.7721\)。probit：\(\Phi(1.22)=0.8888\)。差 0.1167。</p></div></div></article><article class="exercise" id="q12-20"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.20 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a logit link. The fitted model is \(g(\pi)=0.24+0.57x_1\).</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.02+0.3(4)=1.22\)。logit：\(\frac{e^{1.22}}{1+e^{1.22}}=0.7721\)。probit：\(\Phi(1.22)=0.8888\)。差 0.1167。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.02、0.3×4</strong>：兩個模型共同的線性預測式 1.22，分別用 logistic 與 Φ 還原。</li>
+</ul></div></div></article><article class="exercise" id="q12-20"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.20 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a logit link. The fitted model is \(g(\pi)=0.24+0.57x_1\).</p>
 <p>Calculate the amount by which the probability of the event increases if \(x_1\) is increased from 2 to 3.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以 logit 連結建模，\(g(\pi)=0.24+0.57x_1\)。\(x_1\) 從 2 增加到 3 時，事件機率增加多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.07646</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x_1=2\)：\(\eta=1.38\)，\(\pi=0.79899\)。\(x_1=3\)：\(\eta=1.95\)，\(\pi=0.87545\)。增加 0.07646。</p>
-<p>注意：勝算乘上 \(e^{0.57}=1.768\) 是固定的，但機率的增加量取決於起點（本章「勝算」圖右）。</p></div></div></article><article class="exercise" id="q12-23"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.23 題</b><small>・講義 p.210・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a complementary log-log link: \(g(\pi)=\beta_0+\beta_1x\).</p>
+<p>注意：勝算乘上 \(e^{0.57}=1.768\) 是固定的，但機率的增加量取決於起點（本章「勝算」圖右）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.24＋0.57×2、0.24＋0.57×3</strong>：兩個 x 的線性預測式，各自換成機率再相減。</li>
+</ul></div></div></article><article class="exercise" id="q12-23"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.23 題</b><small>・講義 p.210・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a complementary log-log link: \(g(\pi)=\beta_0+\beta_1x\).</p>
 <p>The fitted value of \(\beta_0\) is −1.5. When \(x=1\), the fitted value of \(\pi\) is 0.375.</p>
 <p>Determine \(\beta_1\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以互補 log-log 連結建模，\(g(\pi)=\beta_0+\beta_1x\)。\(\beta_0\) 的配適值是 −1.5，\(x=1\) 時 \(\pi\) 的配適值是 0.375。求 \(\beta_1\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7450</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.375=1-\exp\big(-e^{-1.5+\beta_1}\big)\)。</p>
 <p>\(\ln0.625=-e^{-1.5+\beta_1}\)，\(e^{-1.5+\beta_1}=0.4700\)，\(-1.5+\beta_1=\ln0.4700=-0.7550\)，\(\beta_1=0.7450\)。</p>
-<p>也可以直接用連結：\(\eta=\ln(-\ln(1-0.375))=-0.7550\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（12 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC12-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a logistic regression, the coefficient of an indicator variable is 0.693, and all other variables are held fixed.</p>
+<p>也可以直接用連結：\(\eta=\ln(-\ln(1-0.375))=-0.7550\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.375</strong>：x＝1 的配適機率；<strong>−1.5</strong>：\(b_0\)；cloglog 連結 \(\ln(-\ln(1-\pi))\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（12 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC12-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a logistic regression, the coefficient of an indicator variable is 0.693, and all other variables are held fixed.</p>
 <p>Determine the effect of the indicator being 1 rather than 0.</p>
 <div class="opts">
 <p>(A) The odds of the event double</p>
@@ -601,7 +626,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) The odds increase by 0.693</p>
 <p>(E) The log odds are multiplied by 2</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>logistic 迴歸中某指標變數的係數是 0.693，其他變數不變。指標變數為 1（相對於 0）的效果是什麼？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>對數勝算增加 0.693，勝算乘上 \(e^{0.693}=2\)，所以勝算加倍。</p>
-<p>機率不會剛好加倍（例如原本 0.6，加倍就超過 1）；機率增加多少取決於起點。(D) 是把對數勝算的變化當成勝算的變化；(E) 錯在「乘」，對數勝算是「加」0.693。</p></div></div></article><article class="exercise concept-q" id="qC12-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>The odds of an event are 0.25.</p>
+<p>機率不會剛好加倍（例如原本 0.6，加倍就超過 1）；機率增加多少取決於起點。(D) 是把對數勝算的變化當成勝算的變化；(E) 錯在「乘」，對數勝算是「加」0.693。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.693</strong>：係數，是對數勝算的增加量；\(e^{0.693}=2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>The odds of an event are 0.25.</p>
 <p>Calculate the probability of the event.</p>
 <div class="opts">
 <p>(A) 0.20</p>
@@ -610,7 +637,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.80</p>
 <p>(E) 0.33</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>事件的勝算是 0.25，求事件的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\pi=\frac{o}{1+o}=\frac{0.25}{1.25}=0.20\)。</p>
-<p>(B) 把勝算當成機率；(D) 是不發生的機率；(E) 是 \(\frac{1}{1+2}\)，把勝算誤當 0.5。</p></div></div></article><article class="exercise concept-q" id="qC12-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about links for a binary response is/are true.</p>
+<p>(B) 把勝算當成機率；(D) 是不發生的機率；(E) 是 \(\frac{1}{1+2}\)，把勝算誤當 0.5。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.25</strong>：勝算 o；機率 \(o/(1+o)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about links for a binary response is/are true.</p>
 <div class="items">
 <p>I. The logit link is the canonical link for the binomial distribution.</p>
 <p>II. The complementary log-log mean function is symmetric about \(\pi=0.5\).</p>
@@ -644,7 +673,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.622</p>
 <p>(E) 0.731</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>logistic 迴歸 \(\eta=-1+0.5x\)，求 \(x=2\) 時的配適機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-1+1=0\)，\(\pi=\frac{e^0}{1+e^0}=0.5\)。</p>
-<p>(A) 是 \(x=0\) 的機率；(D) 是 \(\eta=0.5\)；(E) 是 \(\eta=1\)。</p></div></div></article><article class="exercise concept-q" id="qC12-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a logistic regression with one indicator variable \(x\), the fitted probability of the event is 0.10 when \(x=0\) and 0.20 when \(x=1\).</p>
+<p>(A) 是 \(x=0\) 的機率；(D) 是 \(\eta=0.5\)；(E) 是 \(\eta=1\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1、0.5×2</strong>：線性預測式 0；\(e^0/(1+e^0)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a logistic regression with one indicator variable \(x\), the fitted probability of the event is 0.10 when \(x=0\) and 0.20 when \(x=1\).</p>
 <p>Calculate the coefficient of \(x\).</p>
 <div class="opts">
 <p>(A) 0.405</p>
@@ -653,7 +684,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.811</p>
 <p>(E) 2.250</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>logistic 迴歸只有一個指標變數 \(x\)。\(x=0\) 時機率 0.10，\(x=1\) 時 0.20。求 \(x\) 的係數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>勝算：\(x=0\) 時 \(0.1/0.9=0.1111\)，\(x=1\) 時 \(0.2/0.8=0.25\)。勝算比 \(0.25/0.1111=2.25\)，係數 \(=\ln2.25=0.811\)。</p>
-<p>(B) 是 \(\ln2\)，把機率比當成勝算比；(E) 是勝算比本身，忘了取對數；(C) 是機率差。</p></div></div></article><article class="exercise concept-q" id="qC12-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A GLM for a binary response uses the complementary log-log link.</p>
+<p>(B) 是 \(\ln2\)，把機率比當成勝算比；(E) 是勝算比本身，忘了取對數；(C) 是機率差。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.10、0.20</strong>：兩組的機率，各自換成勝算 \(0.1/0.9\)、\(0.2/0.8\)，相除再取對數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-1-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-7</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A GLM for a binary response uses the complementary log-log link.</p>
 <p>Calculate the fitted probability when the linear predictor equals 0.</p>
 <div class="opts">
 <p>(A) 0.632</p>
@@ -662,7 +695,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.731</p>
 <p>(E) 1.000</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應的 GLM 用互補 log-log 連結。線性預測式為 0 時，配適機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\pi=1-\exp(-e^0)=1-e^{-1}=0.632\)。這是互補 log-log 不對稱的具體表現：logit 與 probit 在 \(\eta=0\) 都是 0.5。</p>
-<p>(C) 是 \(e^{-1}\)，忘了用 1 減。</p></div></div></article><article class="exercise concept-q" id="qC12-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a logistic regression, a continuous predictor \(x\) has coefficient \(\beta&gt;0\).</p>
+<p>(C) 是 \(e^{-1}\)，忘了用 1 減。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>η＝0</strong>：cloglog 還原 \(1-\exp(-e^0)=1-e^{-1}\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-1-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-8</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a logistic regression, a continuous predictor \(x\) has coefficient \(\beta&gt;0\).</p>
 <p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. Each one-unit increase in \(x\) adds \(\beta\) to the log odds.</p>
@@ -689,7 +724,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.6915</p>
 <p>(E) 0.4462</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>probit 連結，某觀察的線性預測式是 −0.5。求事件的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>probit 先給機率：\(\pi=\Phi(-0.5)=0.3085\)；勝算 \(\frac{0.3085}{0.6915}=0.4462\)。</p>
-<p>(A) 是 \(e^{-0.5}\)（誤用 logit 下的「勝算 \(=e^\eta\)」）；(B) 是機率；(C) 是 logit 下的機率。</p></div></div></article><article class="exercise concept-q" id="qC12-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following link functions is NOT suitable for a binomial response modeling a probability, because it does not keep fitted values between 0 and 1.</p>
+<p>(A) 是 \(e^{-0.5}\)（誤用 logit 下的「勝算 \(=e^\eta\)」）；(B) 是機率；(C) 是 logit 下的機率。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.5</strong>：線性預測式；<strong>Φ</strong>：probit 先給機率，再換成勝算。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following link functions is NOT suitable for a binomial response modeling a probability, because it does not keep fitted values between 0 and 1.</p>
 <div class="opts">
 <p>(A) Logit</p>
 <p>(B) Probit</p>
@@ -813,9 +850,13 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </table>
 <p>Calculate the odds ratio of females for vans.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logistic 模型預測買哪一種車，基準類別為「轎車」，其他兩類是廂型車與休旅車（SUV）。</p>
 <p>求女性對廂型車的勝算比。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.8353</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>指標變數的勝算比是 \(e^\beta\)：\(e^{-0.18}=0.8353\)。意思是：其他條件相同時，女性「買廂型車對買轎車」的勝算是男性的 0.8353 倍。</p></div></div></article><article class="exercise" id="q12-26"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.26 題</b><small>・講義 p.211・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the model of Exercise 12.25.</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.8353</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>指標變數的勝算比是 \(e^\beta\)：\(e^{-0.18}=0.8353\)。意思是：其他條件相同時，女性「買廂型車對買轎車」的勝算是男性的 0.8353 倍。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.18</strong>：女性在「廂型車」那一欄的係數；男性是基準。</li>
+</ul></div></div></article><article class="exercise" id="q12-26"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.26 題</b><small>・講義 p.211・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Use the model of Exercise 12.25.</p>
 <p>Calculate the probability that a male age 20 buys an SUV.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch12.html#q12-25">12.25</a> 的模型。求 20 歲男性買 SUV 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.3709</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>廂型車：\(\eta=0.10-0.11=-0.01\)；SUV：\(\eta=-0.02+0.18=0.16\)；轎車（基準）：0。
-\[\pi_{\text{SUV}}=\frac{e^{0.16}}{1+e^{-0.01}+e^{0.16}}=\frac{1.1735}{1+0.9900+1.1735}=0.3709 .\]</p></div></div></article><article class="exercise" id="q12-30"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.30 題</b><small>・講義 p.213・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>An actuarial department is estimating the probability that students will end up in one of the following areas: 1. Pricing; 2. Financial Reporting; 3. Investments.</p>
+\[\pi_{\text{SUV}}=\frac{e^{0.16}}{1+e^{-0.01}+e^{0.16}}=\frac{1.1735}{1+0.9900+1.1735}=0.3709 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.10−0.11</strong>：廂型車的 η（25 歲以下）；<strong>−0.02＋0.18</strong>：SUV 的 η；轎車是基準，貢獻 1。</li>
+</ul></div></div></article><article class="exercise" id="q12-30"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.30 題</b><small>・講義 p.213・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>An actuarial department is estimating the probability that students will end up in one of the following areas: 1. Pricing; 2. Financial Reporting; 3. Investments.</p>
 <p>A nominal logistic model is constructed. Explanatory variables are major in college and score on Exam SRM. Pricing is the reference level. The estimated parameters are:</p>
 <table>
 <thead>
@@ -876,7 +917,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(A) 0.40　(B) 0.45　(C) 0.50　(D) 0.55　(E) 0.60</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第 2 類：\(-1.5+1.2+0.5=0.2\)；第 3 類：\(-1.1+0.8+0.9=0.6\)。
-\[\pi_3=\frac{e^{0.6}}{1+e^{0.2}+e^{0.6}}=\frac{1.8221}{1+1.2214+1.8221}=0.4506 .\]</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC12-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A nominal logit model has three categories A, B, and C, with A as the base category. For an individual, the linear predictors are \(\eta_B=0.4\) and \(\eta_C=-0.2\).</p>
+\[\pi_3=\frac{e^{0.6}}{1+e^{0.2}+e^{0.6}}=\frac{1.8221}{1+1.2214+1.8221}=0.4506 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.5＋1.2＋0.5</strong>：第 2 類的 η；<strong>−1.1＋0.8＋0.9</strong>：第 3 類的 η；SRM 8 分屬於「7 分以上」。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC12-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A nominal logit model has three categories A, B, and C, with A as the base category. For an individual, the linear predictors are \(\eta_B=0.4\) and \(\eta_C=-0.2\).</p>
 <p>Calculate the probability of category A.</p>
 <div class="opts">
 <p>(A) 0.302</p>
@@ -885,7 +928,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.401</p>
 <p>(E) 0.550</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logit 三類 A、B、C，A 為基準。某人的 \(\eta_B=0.4\)、\(\eta_C=-0.2\)。求類別 A 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\pi_A=\frac{1}{1+e^{0.4}+e^{-0.2}}=\frac{1}{1+1.4918+0.8187}=0.302\)。</p>
-<p>(B) 是 \(\pi_B\)；(C) 是 \(\pi_C\)；(D) 是 \(\frac{1}{1+1.4918}\)（只用了 A、B 兩類）。</p></div></div></article><article class="exercise concept-q" id="qC12-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A nominal (generalized) logit model is fitted to a response with 4 categories, using 3 explanatory variables and an intercept.</p>
+<p>(B) 是 \(\pi_B\)；(C) 是 \(\pi_C\)；(D) 是 \(\frac{1}{1+1.4918}\)（只用了 A、B 兩類）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4、−0.2</strong>：\(\eta_B\)、\(\eta_C\)；<strong>1</strong>：基準類別 A 自己的 \(e^0\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A nominal (generalized) logit model is fitted to a response with 4 categories, using 3 explanatory variables and an intercept.</p>
 <p>Calculate the number of parameters in the model.</p>
 <div class="opts">
 <p>(A) 4</p>
@@ -894,7 +939,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 16</p>
 <p>(E) 9</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 類的名目 logit 模型，3 個解釋變數加截距。參數有幾個？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>每個非基準類別一組係數，每組 \(k+1=4\) 個；非基準類別 \(c-1=3\) 個；共 \(4\times3=12\)。</p>
-<p>(D) 把基準類別也算進去。</p></div></div></article><article class="exercise concept-q" id="qC12-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the nominal logit model is/are true.</p>
+<p>(D) 把基準類別也算進去。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4</strong>：每個非基準類別的係數個數（3 個變數加截距）；<strong>3</strong>：\(4-1\) 個非基準類別。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-3</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the nominal logit model is/are true.</p>
 <div class="items">
 <p>I. The ratio \(\pi_a/\pi_b\) of two categories does not depend on the linear predictors of the other categories.</p>
 <p>II. Conditional on the response being one of two categories, the model reduces to a binary logistic model.</p>
@@ -920,7 +967,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.599</p>
 <p>(E) 0.548</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logit（基準 A），某人 \(\eta_B=0.4\)、\(\eta_C=-0.2\)。已知屬於 B 或 C，屬於 B 的機率是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac{e^{0.4}}{e^{0.4}+e^{-0.2}}=\frac{1}{1+e^{-0.6}}=0.646\)，就是以 \(\eta_B-\eta_C=0.6\) 為線性預測式的二元 logistic。</p>
-<p>(A) 是 C 的條件機率；(C) 是沒有條件的 \(\pi_B\)；(D) 是 \(\frac{e^{0.4}}{1+e^{0.4}}\)（對 A 的條件機率）。</p></div></div></article><article class="exercise concept-q" id="qC12-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In a nominal logit model, the coefficient of the indicator variable "female" for category "SUV" (base category "sedan") is 0.3.</p>
+<p>(A) 是 C 的條件機率；(C) 是沒有條件的 \(\pi_B\)；(D) 是 \(\frac{e^{0.4}}{1+e^{0.4}}\)（對 A 的條件機率）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4、−0.2</strong>：\(\eta_B\)、\(\eta_C\)；只在 B、C 之間比，A 不出現在分母。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-5</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In a nominal logit model, the coefficient of the indicator variable "female" for category "SUV" (base category "sedan") is 0.3.</p>
 <p>Calculate the odds ratio of females relative to males for buying an SUV rather than a sedan.</p>
 <div class="opts">
 <p>(A) 0.300</p>
@@ -928,7 +977,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(C) 1.300</p>
 <p>(D) 0.574</p>
 <p>(E) 1.350</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logit 中，「女性」這個指標變數在「SUV」類別（基準為轎車）的係數是 0.3。求女性相對於男性「買 SUV 而不買轎車」的勝算比。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>勝算比 \(=e^{0.3}=1.350\)。(B) 是 \(e^{-0.3}\)，方向反了；(C) 是 \(1+\beta\) 的近似。</p></div></div></article><article class="exercise concept-q" id="qC12-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In a nominal logit model, an individual has linear predictors \(\eta_1=0.5\) and \(\eta_2=-0.3\) for categories 1 and 2 (category 3 is the base).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logit 中，「女性」這個指標變數在「SUV」類別（基準為轎車）的係數是 0.3。求女性相對於男性「買 SUV 而不買轎車」的勝算比。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>勝算比 \(=e^{0.3}=1.350\)。(B) 是 \(e^{-0.3}\)，方向反了；(C) 是 \(1+\beta\) 的近似。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.3</strong>：女性在 SUV 欄的係數；勝算比 \(e^{0.3}\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-2-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-6</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>In a nominal logit model, an individual has linear predictors \(\eta_1=0.5\) and \(\eta_2=-0.3\) for categories 1 and 2 (category 3 is the base).</p>
 <p>Calculate the relative odds \(\pi_1/\pi_2\).</p>
 <div class="opts">
 <p>(A) 2.226</p>
@@ -937,7 +988,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 1.649</p>
 <p>(E) 0.800</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logit 中某人類別 1、2 的線性預測式為 0.5、−0.3（類別 3 為基準）。求相對勝算 \(\pi_1/\pi_2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\pi_1/\pi_2=e^{0.5-(-0.3)}=e^{0.8}=2.226\)。基準類別與分母都消掉了。</p>
-<p>(E) 是指數裡的 0.8 本身；(C) 方向反了。</p></div></div></article><article class="exercise concept-q" id="qC12-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-7</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following correctly distinguishes the generalized logit model from the multinomial logit model.</p>
+<p>(E) 是指數裡的 0.8 本身；(C) 方向反了。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.5、−0.3</strong>：類別 1、2 的線性預測式；相除時基準類別消掉，剩 \(e^{0.5-(-0.3)}\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.2-7</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following correctly distinguishes the generalized logit model from the multinomial logit model.</p>
 <div class="opts">
 <p>(A) The generalized logit model is for ordinal responses; the multinomial logit model is for nominal responses</p>
 <p>(B) The generalized logit model uses a probit link; the multinomial logit model uses a logit link</p>
@@ -1057,14 +1110,22 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>求 65 歲以上男性駕駛人是中風險的機率。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.05124</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>累積的線性預測式：\(\Pr(Y\le1)\) 是 \(1.30+0.23=1.53\)；\(\Pr(Y\le2)\) 是 \(2.05-0.12=1.93\)。</p>
 <p>累積勝算 \(e^{1.53}=4.61818\)、\(e^{1.93}=6.88951\)；累積機率 \(0.82201\)、\(0.87325\)。</p>
-<p>中風險的機率 \(=0.87325-0.82201=0.05124\)。</p></div></div></article><article class="exercise" id="q12-34"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.34 題</b><small>・講義 p.214・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the model of Exercise 12.33.</p>
+<p>中風險的機率 \(=0.87325-0.82201=0.05124\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.30＋0.23、2.05−0.12</strong>：兩條累積 logit 的線性預測式（65 歲以上、男性是基準）。</li>
+<li><strong>相減</strong>：中風險的機率是 \(\Pr(Y\le2)-\Pr(Y\le1)\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-34"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.34 題</b><small>・講義 p.214・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the model of Exercise 12.33.</p>
 <p>Calculate the probability of an injury for someone with \(x_1=0\), \(x_2=5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch12.html#q12-33">12.33</a> 的模型。求 \(x_1=0\)、\(x_2=5\) 的人受傷的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.04091</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\Pr(Y\le1)\)：\(\eta=0.4+0.082(5)=0.81\)，勝算 \(e^{0.81}=2.2479\)，機率 \(0.692110\)。</p>
 <p>\(\Pr(Y\le2)\)：\(\eta=0.6+0.41=1.01\)，勝算 \(2.7456\)，機率 \(0.733020\)。</p>
-<p>受傷（第 2 類）\(=0.733020-0.692110=0.04091\)。</p></div></div></article><article class="exercise" id="q12-36"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.36 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative proportional odds model is used for a 4-category ordinal response variable. There is one explanatory variable. Therefore, the form of the model is \(g(\pi_j)=\beta_{0j}+\beta_1x_1\).</p>
+<p>受傷（第 2 類）\(=0.733020-0.692110=0.04091\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4、0.6</strong>：兩個切點的截距；<strong>0.082×5</strong>：\(x_2\) 的貢獻；\(x_1=0\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-36"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.36 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative proportional odds model is used for a 4-category ordinal response variable. There is one explanatory variable. Therefore, the form of the model is \(g(\pi_j)=\beta_{0j}+\beta_1x_1\).</p>
 <p>When \(x_1=1\), the probabilities of categories 1 and 2 are 0.627148 and 0.126841 respectively.</p>
 <p>Determine \(\beta_{02}-\beta_{01}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四類次序反應的累積比例勝算模型，一個解釋變數：\(g(\pi_j)=\beta_{0j}+\beta_1x_1\)（\(g\) 為累積 logit）。\(x_1=1\) 時，類別 1、2 的機率分別為 0.627148、0.126841。求 \(\beta_{02}-\beta_{01}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.6</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>累積機率：\(\Pr(Y\le1)=0.627148\)，\(\Pr(Y\le2)=0.753989\)。</p>
 <p>對數累積勝算：\(\ln\frac{0.627148}{0.372852}=0.52=\beta_{01}+\beta_1\)；\(\ln\frac{0.753989}{0.246011}=1.12=\beta_{02}+\beta_1\)。</p>
-<p>相減：\(\beta_{02}-\beta_{01}=0.6\)。</p></div></div></article><article class="exercise" id="q12-38"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.38 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A survey is done among drivers to determine the importance of rear window wipers on cars. The response variable has the following values: 1 Not important; 2 Important; 3 Very important.</p>
+<p>相減：\(\beta_{02}-\beta_{01}=0.6\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.627148、0.126841</strong>：類別 1、2 的機率，相加 0.753989 是 \(\Pr(Y\le2)\)。</li>
+<li><strong>相減</strong>：兩條累積 logit 的 \(\beta_1\) 相同，相減只剩截距差。</li>
+</ul></div></div></article><article class="exercise" id="q12-38"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.38 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A survey is done among drivers to determine the importance of rear window wipers on cars. The response variable has the following values: 1 Not important; 2 Important; 3 Very important.</p>
 <p>A cumulative proportional odds model is used to predict the response. The model has an intercept and one explanatory variable: number of inches of rain per year in the driver's region. The fitted coefficients are</p>
 <table>
 <thead>
@@ -1086,7 +1147,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </table>
 <p>A driver lives in a region with 40 inches of rain per year.</p>
 <p>Calculate the probability that this driver responds "Very important".</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>問卷調查後窗雨刷的重要性：1 不重要、2 重要、3 非常重要。累積比例勝算模型的係數：截距（不重要）0.14、截距（重要）−0.07、年雨量（吋）−0.01。某駕駛人所在地區年雨量 40 吋。求他回答「非常重要」的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.6154</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>需要 \(\Pr(Y\le2)\)：\(\eta=-0.07-0.01(40)=-0.47\)，累積勝算 \(e^{-0.47}=0.6250\)，累積機率 \(0.6250/1.6250=0.3846\)。</p>
-<p>\(\pi_3=1-0.3846=0.6154\)。</p></div></div></article><article class="exercise" id="q12-39"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.39 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>An ordinal variable classifies drivers as follows: 1 Low risk; 2 Medium risk; 3 High risk.</p>
+<p>\(\pi_3=1-0.3846=0.6154\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.07</strong>：「重要」切點的截距（\(Y\le2\)）；<strong>−0.01×40</strong>：年雨量 40 吋。</li>
+<li><strong>1−</strong>：「非常重要」是 \(Y=3\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-39"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 12.39 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>An ordinal variable classifies drivers as follows: 1 Low risk; 2 Medium risk; 3 High risk.</p>
 <p>A cumulative proportional odds model estimates category using several explanatory variables. One of the explanatory variables is city.</p>
 <p>For two insureds, values of all explanatory variables except for city are identical. The values of city, along with the probabilities of the three categories, are as follows:</p>
 <table>
@@ -1117,7 +1181,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>求芝加哥被保險人是中風險的機率。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.239</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>第一個切點的勝算比</strong>（芝加哥／紐約）：\(\frac{0.698/0.302}{0.724/0.276}=\frac{2.31126}{2.62319}=0.88109\)。</p>
 <p><strong>比例勝算</strong>：第二個切點的勝算比也是 0.88109。紐約 \(\Pr(Y\le2)=0.944\)，勝算 \(16.85714\)；芝加哥的勝算 \(16.85714\times0.88109=14.85262\)，累積機率 \(\frac{14.85262}{15.85262}=0.93692\)。</p>
-<p><strong>相減</strong>：\(0.93692-0.698=0.239\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不能把紐約的中風險機率 0.220 直接搬過來，也不能拿勝算相減。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC12-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the cumulative logit proportional odds model is/are true.</p>
+<p><strong>相減</strong>：\(0.93692-0.698=0.239\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.724、0.220、0.056</strong>：紐約三類的機率；<strong>0.698</strong>：芝加哥類別 1 的機率。</li>
+<li><strong>比例勝算</strong>：兩個切點的勝算比相同，第一個切點算出來直接用在第二個。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>不能把紐約的中風險機率 0.220 直接搬過來，也不能拿勝算相減。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC12-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the cumulative logit proportional odds model is/are true.</p>
 <div class="items">
 <p>I. The slope coefficients are the same for every cumulative category; only the intercepts differ.</p>
 <p>II. The intercepts must increase with the category index.</p>
@@ -1144,7 +1211,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(E) 0.269</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三類次序反應的累積 logit 模型，截距 −1、1，斜率 0.5。求 \(x=2\) 時類別 2 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\Pr(Y\le1)\)：\(\eta=-1+1=0\)，機率 0.5。\(\Pr(Y\le2)\)：\(\eta=1+1=2\)，機率 \(\frac{e^2}{1+e^2}=0.881\)。</p>
 <p>\(\pi_2=0.881-0.5=0.381\)。</p>
-<p>(B) 是 \(\pi_1\)；(C) 是 \(\Pr(Y\le2)\)；(D) 是 \(\pi_3\)。</p></div></div></article><article class="exercise concept-q" id="qC12-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For an ordinal response, the cumulative odds of \(Y\le1\) are 1 and the cumulative odds of \(Y\le2\) are 3.</p>
+<p>(B) 是 \(\pi_1\)；(C) 是 \(\Pr(Y\le2)\)；(D) 是 \(\pi_3\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1、1</strong>：兩個切點的截距；<strong>0.5×2</strong>：斜率乘 x，兩條共用。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>For an ordinal response, the cumulative odds of \(Y\le1\) are 1 and the cumulative odds of \(Y\le2\) are 3.</p>
 <p>Calculate the probability that \(Y=2\).</p>
 <div class="opts">
 <p>(A) 2.000</p>
@@ -1153,7 +1222,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.500</p>
 <p>(E) 0.750</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>次序反應 \(Y\le1\) 的累積勝算是 1，\(Y\le2\) 的累積勝算是 3。求 \(\Pr(Y=2)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>換成機率：\(\Pr(Y\le1)=\frac{1}{2}\)，\(\Pr(Y\le2)=\frac34\)。\(\Pr(Y=2)=0.75-0.5=0.25\)。</p>
-<p>(A) 是勝算相減 \(3-1\)；(C) 是把差 2 換成機率 \(2/3\)；(E) 是 \(\Pr(Y\le2)\)。</p></div></div></article><article class="exercise concept-q" id="qC12-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>In a cumulative logit proportional odds model, the coefficient of an indicator variable \(x\) is 0.5. For an individual with \(x=0\), \(\Pr(Y\le1)=0.4\).</p>
+<p>(A) 是勝算相減 \(3-1\)；(C) 是把差 2 換成機率 \(2/3\)；(E) 是 \(\Pr(Y\le2)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1、3</strong>：兩個累積勝算，各自換成機率 \(1/2\)、\(3/4\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>In a cumulative logit proportional odds model, the coefficient of an indicator variable \(x\) is 0.5. For an individual with \(x=0\), \(\Pr(Y\le1)=0.4\).</p>
 <p>Calculate \(\Pr(Y\le1)\) for an otherwise identical individual with \(x=1\).</p>
 <div class="opts">
 <p>(A) 0.400</p>
@@ -1162,7 +1233,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.659</p>
 <p>(E) 0.900</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>累積 logit 比例勝算模型中指標變數 \(x\) 的係數是 0.5。\(x=0\) 的人 \(\Pr(Y\le1)=0.4\)。其他條件相同、\(x=1\) 的人 \(\Pr(Y\le1)\) 是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>累積勝算 \(0.4/0.6=0.6667\)，乘上 \(e^{0.5}=1.6487\) 得 1.0991，換回機率 \(\frac{1.0991}{2.0991}=0.524\)。</p>
-<p>(E) 是機率直接加 0.5；(D) 是 \(0.4\times1.6487\)，把機率當勝算乘。</p></div></div></article><article class="exercise concept-q" id="qC12-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A cumulative logit proportional odds model is fitted to an ordinal response with 4 categories, using 3 explanatory variables.</p>
+<p>(E) 是機率直接加 0.5；(D) 是 \(0.4\times1.6487\)，把機率當勝算乘。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.4</strong>：x＝0 的 \(\Pr(Y\le1)\)，勝算 \(0.4/0.6\)；<strong>e^0.5</strong>：x 加 1 時累積勝算相乘。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A cumulative logit proportional odds model is fitted to an ordinal response with 4 categories, using 3 explanatory variables.</p>
 <p>Calculate the number of parameters.</p>
 <div class="opts">
 <p>(A) 4</p>
@@ -1170,7 +1243,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(C) 9</p>
 <p>(D) 6</p>
 <p>(E) 16</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 類的次序反應，3 個解釋變數，累積 logit 比例勝算模型有幾個參數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>截距 \(c-1=3\) 個，斜率共用 \(k=3\) 個，合計 6。不是比例勝算（斜率隨類別變）時才是 \((k+1)(c-1)=12\)，即 (B)。</p></div></div></article><article class="exercise concept-q" id="qC12-3-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-6</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A cumulative probit model for accident severity (1 property damage, 2 injury, 3 fatality) gives, for a driver, a linear predictor of 1.0 for the cumulative probability of categories 1 and 2.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 類的次序反應，3 個解釋變數，累積 logit 比例勝算模型有幾個參數？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>截距 \(c-1=3\) 個，斜率共用 \(k=3\) 個，合計 6。不是比例勝算（斜率隨類別變）時才是 \((k+1)(c-1)=12\)，即 (B)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：\(4-1\) 個截距；<strong>3</strong>：共用的斜率個數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-3-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-6</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A cumulative probit model for accident severity (1 property damage, 2 injury, 3 fatality) gives, for a driver, a linear predictor of 1.0 for the cumulative probability of categories 1 and 2.</p>
 <p>Calculate the probability of a fatality.</p>
 <div class="opts">
 <p>(A) 0.500</p>
@@ -1179,7 +1254,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 0.368</p>
 <p>(E) 0.159</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>事故嚴重度的累積 probit 模型，某駕駛人 \(\Pr(Y\le2)\) 的線性預測式為 1.0。求死亡的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\Pr(Y\le2)=\Phi(1.0)=0.841\)，死亡 \(=1-0.841=0.159\)。</p>
-<p>(B) 是 \(\Pr(Y\le2)\)；(C) 是用 logit 算的 \(1-\frac{e}{1+e}\)。</p></div></div></article><article class="exercise concept-q" id="qC12-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following is the best reason to use an ordinal (cumulative) model rather than a nominal model for a response such as underwriting class (preferred, standard, substandard).</p>
+<p>(B) 是 \(\Pr(Y\le2)\)；(C) 是用 logit 算的 \(1-\frac{e}{1+e}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.0</strong>：\(\Pr(Y\le2)\) 的線性預測式；<strong>Φ(1.0)＝0.841</strong>，死亡是 1 減它。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC12-3-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C12.3-7</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following is the best reason to use an ordinal (cumulative) model rather than a nominal model for a response such as underwriting class (preferred, standard, substandard).</p>
 <div class="opts">
 <p>(A) It uses the natural ordering of the categories and needs fewer parameters</p>
 <p>(B) It allows the probabilities of the categories to sum to more than 1</p>
@@ -1216,7 +1293,10 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 用 Poisson 的典型連結轉換線性模型，讓預測值只落在 0 和 1 之間。</p>
 <p>(E) 以上皆非。</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>logit 的反函數把任何實數送到 \((0,1)\)。(A) 刪資料、(B) 截斷預測值都會造成偏誤；(D) Poisson 的典型連結是 log，只保證預測值為正，不保證小於 1。</p></div></div></article><article class="exercise" id="q12-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.8 題</b><small>・講義 p.204・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Use the GLM output of Exercise 12.7, but the link selected is Probit.</p>
-<p>Calculate the estimated probability of a claim for: Driver Gender: Male; Vehicle Body: Roadster; Area: A.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch12.html#q12-7">12.7</a> 的係數，但連結改為 probit。求男性、敞篷車、地區 A 的理賠機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0053</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-1.485-1.047-0.025=-2.557\)（地區 A 是基準）。\(\pi=\Phi(-2.557)=0.0053\)。</p></div></div></article><article class="exercise" id="q12-10"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.10 題</b><small>・講義 p.206・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:33] You are given the following information for a GLM of customer retention:</p>
+<p>Calculate the estimated probability of a claim for: Driver Gender: Male; Vehicle Body: Roadster; Area: A.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch12.html#q12-7">12.7</a> 的係數，但連結改為 probit。求男性、敞篷車、地區 A 的理賠機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0053</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-1.485-1.047-0.025=-2.557\)（地區 A 是基準）。\(\pi=\Phi(-2.557)=0.0053\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.485、−1.047、−0.025</strong>：截距、敞篷車、男性；地區 A 是基準。</li>
+<li><strong>Φ</strong>：probit 的反連結。</li>
+</ul></div></div></article><article class="exercise" id="q12-10"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.10 題</b><small>・講義 p.206・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:33] You are given the following information for a GLM of customer retention:</p>
 <p>Response variable: Retention; Response distribution: Binomial; Link: Logit</p>
 <table>
 <thead>
@@ -1274,7 +1354,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 至少 0.890，小於 0.910</p>
 <p>(E) 至少 0.910</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=1.530+0.735-0.031=2.234\)，勝算 \(e^{2.234}=9.3371\)，機率 \(9.3371/10.3371=0.9033\)。</p></div></div></article><article class="exercise" id="q12-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.11 題</b><small>・講義 p.206・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:28] In a study 100 subjects were asked to choose one of three election candidates (A, B, or C). The subjects were organized into four age categories: (18–30, 31–45, 45–61, 61+).</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=1.530+0.735-0.031=2.234\)，勝算 \(e^{2.234}=9.3371\)，機率 \(9.3371/10.3371=0.9033\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.530、0.735、−0.031</strong>：截距、駕駛人數 &gt;1、費率調整 0～10%（5% 落在這一級）。</li>
+</ul></div></div></article><article class="exercise" id="q12-11"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.11 題</b><small>・講義 p.206・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-F18:28] In a study 100 subjects were asked to choose one of three election candidates (A, B, or C). The subjects were organized into four age categories: (18–30, 31–45, 45–61, 61+).</p>
 <p>A logistic regression was fitted to the subject responses to predict their preferred candidate, with age group (18–30) and Candidate A as the reference categories.</p>
 <p>For age group (18–30), the log-odds for preference of Candidate B and Candidate C were −0.535 and −1.489 respectively.</p>
 <p>Calculate the modeled probability of someone from age group (18–30) preferring Candidate B.</p>
@@ -1293,8 +1375,12 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>這是三類的名目 logit，基準類別 A 的 \(e^\eta=1\)：
 \[\pi_B=\frac{e^{-0.535}}{1+e^{-0.535}+e^{-1.489}}=\frac{0.5857}{1+0.5857+0.2256}=0.3233 .\]
-<strong>講義更正</strong>：講義只用 B 與 A 兩類算成 \(\frac{0.5857}{1.5857}=0.3694\)，那其實是「已知選 A 或 B，選 B 的條件機率」。兩者都落在 (B)，答案不受影響。</p></div></div></article><article class="exercise" id="q12-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.14 題</b><small>・講義 p.207・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a logit link. The fitted model is \(g(\pi)=3.56+0.42x_1\).</p>
-<p>Determine the odds of the event occurring if \(x_1=5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以 logit 連結的 GLM 建模，配適模型為 \(g(\pi)=3.56+0.42x_1\)。求 \(x_1=5\) 時事件發生的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>287.15</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>logit 下勝算就是 \(e^\eta\)：\(e^{3.56+0.42(5)}=e^{5.66}=287.15\)。</p></div></div></article><article class="exercise" id="q12-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.15 題</b><small>・講義 p.208・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:27] You are given the following information about an insurance policy:</p>
+<strong>講義更正</strong>：講義只用 B 與 A 兩類算成 \(\frac{0.5857}{1.5857}=0.3694\)，那其實是「已知選 A 或 B，選 B 的條件機率」。兩者都落在 (B)，答案不受影響。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.535、−1.489</strong>：18–30 歲偏好 B、C 相對 A 的對數勝算；A 是基準，\(e^0=1\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-14"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.14 題</b><small>・講義 p.207・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a logit link. The fitted model is \(g(\pi)=3.56+0.42x_1\).</p>
+<p>Determine the odds of the event occurring if \(x_1=5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以 logit 連結的 GLM 建模，配適模型為 \(g(\pi)=3.56+0.42x_1\)。求 \(x_1=5\) 時事件發生的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>287.15</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>logit 下勝算就是 \(e^\eta\)：\(e^{3.56+0.42(5)}=e^{5.66}=287.15\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3.56、0.42×5</strong>：線性預測式；logit 下勝算就是 \(e^\eta\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-15"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.15 題</b><small>・講義 p.208・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[MAS-I-S18:27] You are given the following information about an insurance policy:</p>
 <div class="items">
 <p>(i) The probability of a policy renewal, \(p(X)\), follows a logistic model with an intercept and one explanatory variable.</p>
 <p>(ii) \(\beta_0=5\)</p>
@@ -1314,14 +1400,18 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(D) 至少 6，小於 8</p>
 <p>(E) 至少 8</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>勝算 \(=e^{5-0.65(5)}=e^{1.75}=5.755\)。</p></div></div></article><article class="exercise" id="q12-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.17 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following information about an insurance policy:</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>勝算 \(=e^{5-0.65(5)}=e^{1.75}=5.755\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5、−0.65×5</strong>：\(\beta_0+\beta_1x\)；勝算 \(e^\eta\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-17"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.17 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following information about an insurance policy:</p>
 <div class="items">
 <p>(i) The probability of a policy renewal is modeled using a generalized linear model with a probit link.</p>
 <p>(ii) The model has an intercept and one explanatory variable.</p>
 <p>(iii) \(\beta_0=-3\)</p>
 <p>(iv) \(\beta_1=0.8\)</p>
 </div>
-<p>Calculate the odds of renewal at \(x=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>續保機率用 probit 連結的 GLM 建模，有截距與一個解釋變數，\(\beta_0=-3\)、\(\beta_1=0.8\)。求 \(x=2\) 時續保的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0879</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>probit 給的是機率，不是勝算。\(\eta=-3+0.8(2)=-1.4\)，\(\pi=\Phi(-1.4)=0.0808\)，勝算 \(\frac{0.0808}{0.9192}=0.0879\)。</p></div></div></article><article class="exercise" id="q12-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.19 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are modeling the probability that a policy will be renewed. You use a generalized linear model and a logit link. The output of the model is:</p>
+<p>Calculate the odds of renewal at \(x=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>續保機率用 probit 連結的 GLM 建模，有截距與一個解釋變數，\(\beta_0=-3\)、\(\beta_1=0.8\)。求 \(x=2\) 時續保的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0879</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>probit 給的是機率，不是勝算。\(\eta=-3+0.8(2)=-1.4\)，\(\pi=\Phi(-1.4)=0.0808\)，勝算 \(\frac{0.0808}{0.9192}=0.0879\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−3、0.8×2</strong>：線性預測式 −1.4；<strong>Φ</strong>：probit 給機率，再換成勝算。</li>
+</ul></div></div></article><article class="exercise" id="q12-19"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.19 題</b><small>・講義 p.209・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are modeling the probability that a policy will be renewed. You use a generalized linear model and a logit link. The output of the model is:</p>
 <table>
 <thead>
 <tr>
@@ -1356,9 +1446,15 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </tr>
 </tbody>
 </table>
-<p>Calculate the predicted probability that a 55-year old policyholder for whom the policy was in force for 5 years and who has not submitted any claims will renew the policy.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>續保機率用 logit 連結的 GLM：截距 0.22、保單有效年數 0.15、已提出理賠次數 −0.25、保戶年齡 30 以下 −0.30、30–49 為 0、50 以上 0.18。求 55 歲、保單已有效 5 年、沒有提出過理賠的保戶續保的預測機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7595</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.22+0.15(5)+0+0.18=1.15\)，\(\pi=\frac{e^{1.15}}{1+e^{1.15}}=0.7595\)。</p></div></div></article><article class="exercise" id="q12-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.21 題</b><small>・講義 p.210・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a probit link. The fitted model is \(g(\pi)=0.2+0.4x_1+0.6x_2\).</p>
-<p>Determine the probability of an event when \(x_1=1\) and \(x_2=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以 probit 連結建模，\(g(\pi)=0.2+0.4x_1+0.6x_2\)。求 \(x_1=1\)、\(x_2=2\) 時事件的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.9641</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.2+0.4+1.2=1.8\)，\(\pi=\Phi(1.8)=0.9641\)。</p></div></div></article><article class="exercise" id="q12-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.22 題</b><small>・講義 p.210・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a complementary log-log link. The fitted model is \(g(\pi)=0.02+0.04x_1+0.06x_2\).</p>
-<p>Determine the odds of an event when \(x_1=1\) and \(x_2=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以互補 log-log 連結建模，\(g(\pi)=0.02+0.04x_1+0.06x_2\)。求 \(x_1=1\)、\(x_2=2\) 時事件的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2.3109</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.02+0.04+0.12=0.18\)。\(\pi=1-\exp(-e^{0.18})=1-e^{-1.1972}=0.6980\)。勝算 \(\frac{0.6980}{0.3020}=2.311\)。</p></div></div></article><article class="exercise" id="q12-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.24 題</b><small>・講義 p.210・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A nominal logit model is used to predict the political party of a person. The base category is "Democratic". The fitted model is</p>
+<p>Calculate the predicted probability that a 55-year old policyholder for whom the policy was in force for 5 years and who has not submitted any claims will renew the policy.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>續保機率用 logit 連結的 GLM：截距 0.22、保單有效年數 0.15、已提出理賠次數 −0.25、保戶年齡 30 以下 −0.30、30–49 為 0、50 以上 0.18。求 55 歲、保單已有效 5 年、沒有提出過理賠的保戶續保的預測機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7595</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.22+0.15(5)+0+0.18=1.15\)，\(\pi=\frac{e^{1.15}}{1+e^{1.15}}=0.7595\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.22、0.15×5、0.18</strong>：截距、有效 5 年、50 歲以上；沒有理賠，理賠次數項為 0。</li>
+</ul></div></div></article><article class="exercise" id="q12-21"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.21 題</b><small>・講義 p.210・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a probit link. The fitted model is \(g(\pi)=0.2+0.4x_1+0.6x_2\).</p>
+<p>Determine the probability of an event when \(x_1=1\) and \(x_2=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以 probit 連結建模，\(g(\pi)=0.2+0.4x_1+0.6x_2\)。求 \(x_1=1\)、\(x_2=2\) 時事件的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.9641</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.2+0.4+1.2=1.8\)，\(\pi=\Phi(1.8)=0.9641\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.2、0.4×1、0.6×2</strong>：線性預測式 1.8；<strong>Φ</strong>：probit 的反連結。</li>
+</ul></div></div></article><article class="exercise" id="q12-22"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.22 題</b><small>・講義 p.210・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A binary response is modeled with a generalized linear model and a complementary log-log link. The fitted model is \(g(\pi)=0.02+0.04x_1+0.06x_2\).</p>
+<p>Determine the odds of an event when \(x_1=1\) and \(x_2=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二元反應以互補 log-log 連結建模，\(g(\pi)=0.02+0.04x_1+0.06x_2\)。求 \(x_1=1\)、\(x_2=2\) 時事件的勝算。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2.3109</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.02+0.04+0.12=0.18\)。\(\pi=1-\exp(-e^{0.18})=1-e^{-1.1972}=0.6980\)。勝算 \(\frac{0.6980}{0.3020}=2.311\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.02、0.04×1、0.06×2</strong>：線性預測式 0.18；cloglog 還原 \(\pi=1-\exp(-e^\eta)\)，再換成勝算。</li>
+</ul></div></div></article><article class="exercise" id="q12-24"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.24 題</b><small>・講義 p.210・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A nominal logit model is used to predict the political party of a person. The base category is "Democratic". The fitted model is</p>
 <table>
 <thead>
 <tr>
@@ -1415,7 +1511,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </table>
 <p>Calculate the odds, relative to the base category, that a person who completed college but not graduate school and has an income of 100,000 or more is Republican.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>名目 logit 模型預測一個人的政黨，基準類別為「民主黨」。</p>
 <p>求大學畢業（沒有念研究所）、收入 100,000 以上的人，相對於基準類別是共和黨的勝算。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.9937</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>共和黨對民主黨的對數勝算：\(-0.33+0.37+0.65=0.69\)，勝算 \(e^{0.69}=1.9937\)。</p></div></div></article><article class="exercise" id="q12-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.27 題</b><small>・講義 p.211・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a nominal response variable with 3 categories, a logistic model with 1 explanatory variable and an intercept is fitted: \(g(\pi_j)=\beta_{0j}+\beta_{1j}x_1\).</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.9937</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>共和黨對民主黨的對數勝算：\(-0.33+0.37+0.65=0.69\)，勝算 \(e^{0.69}=1.9937\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.33、0.37、0.65</strong>：共和黨的截距、收入 100,000 以上、大學；勝算是 \(e^\eta\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-27"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.27 題</b><small>・講義 p.211・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For a nominal response variable with 3 categories, a logistic model with 1 explanatory variable and an intercept is fitted: \(g(\pi_j)=\beta_{0j}+\beta_{1j}x_1\).</p>
 <p>The estimated parameters for the two non-base categories are</p>
 <table>
 <thead>
@@ -1439,7 +1537,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 </tbody>
 </table>
 <p>Calculate the probability of the base category (category 3) if \(x_1=2\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>三類的名目反應，logistic 模型有一個解釋變數與截距：\(g(\pi_j)=\beta_{0j}+\beta_{1j}x_1\)。兩個非基準類別的估計值：類別 1 \(b_{01}=0.613\)、\(b_{11}=0.027\)；類別 2 \(b_{02}=0.307\)、\(b_{12}=0.135\)。求 \(x_1=2\) 時基準類別（類別 3）的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.2115</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\pi_1/\pi_3=e^{0.613+0.054}=1.94838\)，\(\pi_2/\pi_3=e^{0.307+0.270}=1.78069\)。</p>
-<p>\(\pi_3=\frac{1}{1+1.94838+1.78069}=0.2115\)。</p></div></div></article><article class="exercise" id="q12-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.28 題</b><small>・講義 p.212・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Vacations are categorized as follows: 1. Active; 2. Beach; 3. Visiting family.</p>
+<p>\(\pi_3=\frac{1}{1+1.94838+1.78069}=0.2115\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.613＋0.027×2、0.307＋0.135×2</strong>：類別 1、2 的 η；基準類別 3 的比值是 1。</li>
+</ul></div></div></article><article class="exercise" id="q12-28"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.28 題</b><small>・講義 p.212・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>Vacations are categorized as follows: 1. Active; 2. Beach; 3. Visiting family.</p>
 <p>Vacation category is modeled as a function of two explanatory variables: number of family members and length of vacation. A nominal logit model is constructed. Category 3 is the reference category. The following are the fitted coefficients:</p>
 <table>
 <thead>
@@ -1490,7 +1590,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>Calculate the predicted probability that a 2-week vacation for a family of 4 is active.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>假期分成 1. 活動型、2. 海灘、3. 探親。名目 logit 模型，類別 3 為基準，解釋變數為家庭人數與假期長度：</p>
 <p>求 4 人家庭、為期 2 週的假期是活動型的預測機率。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.3449</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>活動型：\(-0.15-0.05+0.13=-0.07\)；海灘：\(-0.20-0.14+0.08=-0.26\)。
-\[\pi_1=\frac{e^{-0.07}}{1+e^{-0.07}+e^{-0.26}}=\frac{0.9324}{1+0.9324+0.7711}=0.3449 .\]</p></div></div></article><article class="exercise" id="q12-29"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.29 題</b><small>・講義 p.212・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A nominal generalized logit model is used to model income level as a function of education. Income level of 50,000–99,999 is the reference category. The fitted model is:</p>
+\[\pi_1=\frac{e^{-0.07}}{1+e^{-0.07}+e^{-0.26}}=\frac{0.9324}{1+0.9324+0.7711}=0.3449 .\]</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.15−0.05＋0.13</strong>：活動型的 η（3 或 4 人、8 天到 2 週）；<strong>−0.20−0.14＋0.08</strong>：海灘的 η。</li>
+</ul></div></div></article><article class="exercise" id="q12-29"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.29 題</b><small>・講義 p.212・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>A nominal generalized logit model is used to model income level as a function of education. Income level of 50,000–99,999 is the reference category. The fitted model is:</p>
 <table>
 <thead>
 <tr>
@@ -1526,7 +1628,9 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>求研究所畢業者收入 100,000 以上的機率。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.4911</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>50,000 以下：\(-0.10-0.37=-0.47\)；100,000 以上：\(0.04+0.41=0.45\)。
 \[\pi=\frac{e^{0.45}}{1+e^{-0.47}+e^{0.45}}=\frac{1.5683}{1+0.6250+1.5683}=0.4911 .\]
-（收入等級其實有順序，也可以用次序模型。）</p></div></div></article><article class="exercise" id="q12-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.31 題</b><small>・講義 p.213・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F19:25] A book of 122 commercial policies are observed for one year. The observed claim counts distribution is shown below:</p>
+（收入等級其實有順序，也可以用次序模型。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.10−0.37</strong>：50,000 以下的 η；<strong>0.04＋0.41</strong>：100,000 以上的 η；研究所是兩欄的同一列。</li>
+</ul></div></div></article><article class="exercise" id="q12-31"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.31 題</b><small>・講義 p.213・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>[MAS-II-F19:25] A book of 122 commercial policies are observed for one year. The observed claim counts distribution is shown below:</p>
 <table>
 <thead>
 <tr>
@@ -1566,17 +1670,23 @@ Determine the link function \(g(\pi)\) based on the threshold interpretation of 
 <p>(E) 至少 4.0</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\Pr(Y\le3)=\frac{45+32+27+10}{122}=\frac{114}{122}=0.934426\)。</p>
-<p>對數累積勝算 \(=\ln\frac{114}{8}=2.657\)。</p></div></div></article><article class="exercise" id="q12-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.33 題</b><small>・講義 p.214・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative proportional odds model models an ordinal variable with 3 possible values: 1 Non-casualty; 2 Injury; 3 Fatal. The fitted model is
+<p>對數累積勝算 \(=\ln\frac{114}{8}=2.657\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>45、32、27、10</strong>：理賠 0～3 次的保單數，相加 114；<strong>122</strong>：總數，\(122-114=8\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-33"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.33 題</b><small>・講義 p.214・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative proportional odds model models an ordinal variable with 3 possible values: 1 Non-casualty; 2 Injury; 3 Fatal. The fitted model is
 \[\ln\frac{\sum_{i\le j}\pi_i}{1-\sum_{i\le j}\pi_i}=b_{0j}+0.056x_1+0.082x_2\]
 The fitted values of the intercept are \(b_{01}=0.4\), \(b_{02}=0.6\). \(x_1\) is a binary variable.</p>
 <p>Calculate the relative odds of an injury or non-casualty for someone with \(x_1=1\) relative to someone with \(x_1=0\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>累積比例勝算模型，三類（1 無傷亡、2 受傷、3 死亡）：
 \(b_{01}=0.4\)、\(b_{02}=0.6\)，\(x_1\) 是二元變數。求 \(x_1=1\) 相對於 \(x_1=0\) 的人，「受傷或無傷亡」的相對勝算。</p>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.0576</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比例勝算模型中，累積勝算的比是 \(e^{\beta}\)，和切點無關：\(e^{0.056}=1.0576\)。</p></div></div></article><article class="exercise" id="q12-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.35 題</b><small>・講義 p.214・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>In a cumulative proportional odds model for an ordinal variable, the fitted model is
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.0576</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比例勝算模型中，累積勝算的比是 \(e^{\beta}\)，和切點無關：\(e^{0.056}=1.0576\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.056</strong>：\(x_1\) 的係數；比例勝算模型中切點不同的截距在相比時消掉。</li>
+</ul></div></div></article><article class="exercise" id="q12-35"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.35 題</b><small>・講義 p.214・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>In a cumulative proportional odds model for an ordinal variable, the fitted model is
 \[\ln\frac{\sum_{i\le j}\pi_i}{1-\sum_{i\le j}\pi_i}=b_{0j}+b_1x_1\]
 and \(b_{0j}=0.05j\) for \(j=1,2,3,4\).</p>
 <p>For \(x_1=1\), the odds that the response is 1 relative to \(x_1=0\) are 1.5.</p>
 <p>Calculate the odds that the response is 1 or 2 for \(x_1=1\) relative to \(x_1=0\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>次序變數的累積比例勝算模型 \(\ln\frac{\sum_{i\le j}\pi_i}{1-\sum_{i\le j}\pi_i}=b_{0j}+b_1x_1\)，\(b_{0j}=0.05j\)（\(j=1,2,3,4\)）。\(x_1=1\) 時「反應為 1」的勝算是 \(x_1=0\) 時的 1.5 倍。求「反應為 1 或 2」時 \(x_1=1\) 相對於 \(x_1=0\) 的勝算比。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.5</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>比例勝算模型中，兩組人的累積勝算比 \(e^{b_1}\) 在每一個切點都相同，所以仍是 1.5。截距的值用不到。</p></div></div></article><article class="exercise" id="q12-37"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.37 題</b><small>・講義 p.215・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>Use the information of Exercise 12.36. When \(x_1=2\), the probability of category 1 is 0.719100.</p>
-<p>Determine \(\beta_{01}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch12.html#q12-36">12.36</a>。\(x_1=2\) 時類別 1 的機率是 0.719100。求 \(\beta_{01}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ln\frac{0.7191}{0.2809}=0.94=\beta_{01}+2\beta_1\)。和 \(\beta_{01}+\beta_1=0.52\) 相減：\(\beta_1=0.42\)，\(\beta_{01}=0.10\)。</p></div></div></article><article class="exercise" id="q12-40"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.40 題</b><small>・講義 p.216・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative probit model of the form \(\Phi^{-1}(\pi_j)=b_{0j}+\sum_{i=1}^kb_{ij}x_i\) is used as a model for severity of accident. The categories are 1. Property damage only; 2. Non-fatal bodily injury; 3. Fatality.</p>
+<p>Determine \(\beta_{01}\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch12.html#q12-36">12.36</a>。\(x_1=2\) 時類別 1 的機率是 0.719100。求 \(\beta_{01}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ln\frac{0.7191}{0.2809}=0.94=\beta_{01}+2\beta_1\)。和 \(\beta_{01}+\beta_1=0.52\) 相減：\(\beta_1=0.42\)，\(\beta_{01}=0.10\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.719100</strong>：x＝2 時 \(\Pr(Y\le1)\)，logit 得 0.94；<strong>0.52</strong>：上一題的 \(\beta_{01}+\beta_1\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-40"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.40 題</b><small>・講義 p.216・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative probit model of the form \(\Phi^{-1}(\pi_j)=b_{0j}+\sum_{i=1}^kb_{ij}x_i\) is used as a model for severity of accident. The categories are 1. Property damage only; 2. Non-fatal bodily injury; 3. Fatality.</p>
 <p>The explanatory variables are size of car and speed of car at time of accident. The fitted parameters are</p>
 <table>
 <thead>
@@ -1620,11 +1730,19 @@ and \(b_{0j}=0.05j\) for \(j=1,2,3,4\).</p>
 </tr>
 </tbody>
 </table>
-<p>Calculate the probability of a fatality for a driver in a full size car driving at 40 mph who has an accident.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>事故嚴重度（1 只有財損、2 非致命傷害、3 死亡）用累積 probit 模型 \(\Phi^{-1}(\Pr(Y\le j))=b_{0j}+\sum b_ix_i\)。係數：截距（類別 1）0.45、截距（類別 2）0.62；車型 小型 0、中型 0.35、大型 0.71；車速 30 mph 以下 0、30–59 mph −0.12、60 mph 以上 −0.64。求開大型車、時速 40 英里的駕駛人發生事故時有人死亡的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1131</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\Pr(Y\le2)\)：\(\eta=0.62+0.71-0.12=1.21\)，\(\Phi(1.21)=0.8869\)。死亡機率 \(=1-0.8869=0.1131\)。</p></div></div></article><article class="exercise" id="q12-41"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.41 題</b><small>・講義 p.216・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative probit model for a categorical variable with 4 categories results in the following fit: \(\Phi^{-1}(\pi_j)=b_{0j}+0.1x_1+0.5x_2\) with \(b_{01}=0.060\), \(b_{02}=0.150\), and \(b_{03}=0.370\).</p>
-<p>Calculate the probability of category 3 for someone with \(x_1=2\), \(x_2=1.5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四類的累積 probit 模型：\(\Phi^{-1}(\Pr(Y\le j))=b_{0j}+0.1x_1+0.5x_2\)，\(b_{01}=0.060\)、\(b_{02}=0.150\)、\(b_{03}=0.370\)。求 \(x_1=2\)、\(x_2=1.5\) 的人屬於類別 3 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0423</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.1(2)+0.5(1.5)=0.95\)。\(\Pr(Y\le2)=\Phi(1.10)=0.8643\)，\(\Pr(Y\le3)=\Phi(1.32)=0.9066\)。類別 3 的機率 \(=0.0423\)。</p></div></div></article><article class="exercise" id="q12-42"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.42 題</b><small>・講義 p.216・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>The grade a student gets on an actuarial exam (0–10) is predicted using a cumulative complementary log-log model. Explanatory variables are hours of study (\(x_1\), a continuous variable) and use of the ASM manual (\(x_2\), a binary variable). The base category for \(x_2\) is that the ASM manual was not used. The form of the model is \(g(\pi_j)=\beta_{0j}+\beta_1x_1+\beta_2x_2\).</p>
+<p>Calculate the probability of a fatality for a driver in a full size car driving at 40 mph who has an accident.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>事故嚴重度（1 只有財損、2 非致命傷害、3 死亡）用累積 probit 模型 \(\Phi^{-1}(\Pr(Y\le j))=b_{0j}+\sum b_ix_i\)。係數：截距（類別 1）0.45、截距（類別 2）0.62；車型 小型 0、中型 0.35、大型 0.71；車速 30 mph 以下 0、30–59 mph −0.12、60 mph 以上 −0.64。求開大型車、時速 40 英里的駕駛人發生事故時有人死亡的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1131</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\Pr(Y\le2)\)：\(\eta=0.62+0.71-0.12=1.21\)，\(\Phi(1.21)=0.8869\)。死亡機率 \(=1-0.8869=0.1131\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.62</strong>：類別 2 的截距（\(Y\le2\)）；<strong>0.71</strong>：大型車；<strong>−0.12</strong>：車速 30–59 mph。</li>
+</ul></div></div></article><article class="exercise" id="q12-41"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.41 題</b><small>・講義 p.216・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A cumulative probit model for a categorical variable with 4 categories results in the following fit: \(\Phi^{-1}(\pi_j)=b_{0j}+0.1x_1+0.5x_2\) with \(b_{01}=0.060\), \(b_{02}=0.150\), and \(b_{03}=0.370\).</p>
+<p>Calculate the probability of category 3 for someone with \(x_1=2\), \(x_2=1.5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>四類的累積 probit 模型：\(\Phi^{-1}(\Pr(Y\le j))=b_{0j}+0.1x_1+0.5x_2\)，\(b_{01}=0.060\)、\(b_{02}=0.150\)、\(b_{03}=0.370\)。求 \(x_1=2\)、\(x_2=1.5\) 的人屬於類別 3 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0423</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.1(2)+0.5(1.5)=0.95\)。\(\Pr(Y\le2)=\Phi(1.10)=0.8643\)，\(\Pr(Y\le3)=\Phi(1.32)=0.9066\)。類別 3 的機率 \(=0.0423\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.150、0.370</strong>：\(b_{02}\)、\(b_{03}\)；<strong>0.1×2＋0.5×1.5</strong>：共同的 0.95。</li>
+<li><strong>相減</strong>：類別 3 是 \(\Phi(1.32)-\Phi(1.10)\)。</li>
+</ul></div></div></article><article class="exercise" id="q12-42"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.42 題</b><small>・講義 p.216・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>The grade a student gets on an actuarial exam (0–10) is predicted using a cumulative complementary log-log model. Explanatory variables are hours of study (\(x_1\), a continuous variable) and use of the ASM manual (\(x_2\), a binary variable). The base category for \(x_2\) is that the ASM manual was not used. The form of the model is \(g(\pi_j)=\beta_{0j}+\beta_1x_1+\beta_2x_2\).</p>
 <p>The fitted values are \(\beta_{0j}=-2+0.5j\), \(\beta_1=-0.01\), \(\beta_2=-0.40\), where \(j\) is the grade. As usual, a grade of at least 6 is needed to pass.</p>
 <p>Calculate the predicted probability that someone who studies for 200 hours and uses the ASM manual passes the exam.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>精算考試成績（0～10）用累積互補 log-log 模型預測：\(g(\Pr(Y\le j))=\beta_{0j}+\beta_1x_1+\beta_2x_2\)，\(x_1\) 是讀書時數，\(x_2\) 是有沒有用 ASM 講義（沒用為基準）。\(\beta_{0j}=-2+0.5j\)、\(\beta_1=-0.01\)、\(\beta_2=-0.40\)。6 分以上及格。求讀 200 小時、用了 ASM 講義的人及格的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.8611</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>不及格是 \(Y\le5\)：\(\eta=-2+2.5-2-0.4=-1.9\)。</p>
-<p>\(\Pr(Y\le5)=1-\exp(-e^{-1.9})=1-e^{-0.14957}=0.13892\)。及格機率 \(=0.8611\)。</p></div></div></article><article class="exercise" id="q12-43"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.43 題</b><small>・講義 p.217・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model uses a complementary log-log link. The form of the model is \(g(\pi)=\beta_0+\beta_1x_1\). The estimated values are \(b_0=0.6\), \(b_1=0.4\).</p>
+<p>\(\Pr(Y\le5)=1-\exp(-e^{-1.9})=1-e^{-0.14957}=0.13892\)。及格機率 \(=0.8611\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−2＋0.5×5</strong>：不及格是 \(Y\le5\)，j＝5 的截距；<strong>−0.01×200、−0.40</strong>：讀書時數與 ASM。</li>
+<li><strong>cloglog</strong>：\(\Pr(Y\le5)=1-\exp(-e^\eta)\)，及格是 1 減它。</li>
+</ul></div></div></article><article class="exercise" id="q12-43"><div class="ex-head"><span class="ex-tag">練習</span><b>第 12.43 題</b><small>・講義 p.217・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model uses a complementary log-log link. The form of the model is \(g(\pi)=\beta_0+\beta_1x_1\). The estimated values are \(b_0=0.6\), \(b_1=0.4\).</p>
 <p>Calculate the estimated mean when \(x_1=0.8\).</p>
 <div class="opts">
 <p>(A) 0.92</p>
@@ -1635,4 +1753,6 @@ and \(b_{0j}=0.05j\) for \(j=1,2,3,4\).</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 使用互補 log-log 連結 \(g(\pi)=\beta_0+\beta_1x_1\)，\(b_0=0.6\)、\(b_1=0.4\)。求 \(x_1=0.8\) 時的估計平均數。</p>
 <div class="opts">
 <p>(A) 0.92　(B) 0.93　(C) 0.94　(D) 0.95　(E) 0.96</p>
-</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.6+0.32=0.92\)，\(\pi=1-\exp(-e^{0.92})=1-e^{-2.5093}=0.9187\)。</p></div></div></article></section><div class="navfoot"><a href="ch11.html">← 第 11 章</a><a href="ch13.html">第 13 章 →</a></div></main></body></html>
+</div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.6+0.32=0.92\)，\(\pi=1-\exp(-e^{0.92})=1-e^{-2.5093}=0.9187\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6、0.4×0.8</strong>：線性預測式 0.92；cloglog 還原 \(1-\exp(-e^\eta)\)。</li>
+</ul></div></div></article></section><div class="navfoot"><a href="ch11.html">← 第 11 章</a><a href="ch13.html">第 13 章 →</a></div></main></body></html>

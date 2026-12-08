@@ -212,7 +212,11 @@
 <p><strong>還原 \(S_{xx}\)</strong>：簡單迴歸的 Regression SS \(=b_1^2S_{xx}\)，所以 \(S_{xx}=23{,}958{,}920/25=958{,}356.8\)。</p>
 <p><strong>預測的標準差</strong>：
 \[15.101\sqrt{1+\frac1{25}+\frac{(100-223)^2}{958{,}356.8}}=15.101\sqrt{1.055786}=15.517 .\]</p>
-<p><strong>區間</strong>：\(t_{23,\,0.975}=2.069\)，上界 \(547.26+2.069(15.517)=579.4\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>Regression SS 除以的是 \(b_1^2=25\)，不是 \(b_1=5\)。這裡 \(x=100\) 離 \(\bar x=223\) 很遠，但因為 \(S_{xx}\) 非常大，那一項只有 0.016，區間主要由根號裡的 1 決定。</p></div></div></article><article class="exercise" id="q9-4"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 9.4 題</b><small>・講義 p.156・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For the linear model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) based on 10 observations, you are given:</p>
+<p><strong>區間</strong>：\(t_{23,\,0.975}=2.069\)，上界 \(547.26+2.069(15.517)=579.4\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>47.26、5.00、100</strong>：\(b_0\)、\(b_1\) 與要預測的 x；<strong>5,245、23</strong>：Error SS 與 \(25-2\)。</li>
+<li><strong>23,958,920</strong>：Regression SS，簡單迴歸時等於 \(b_1^2S_{xx}\)，除以 \(5^2\) 得 \(S_{xx}\)。</li>
+<li><strong>223</strong>：\(\bar x\)；<strong>2.069</strong>：\(t_{23}\) 的 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>Regression SS 除以的是 \(b_1^2=25\)，不是 \(b_1=5\)。這裡 \(x=100\) 離 \(\bar x=223\) 很遠，但因為 \(S_{xx}\) 非常大，那一項只有 0.016，區間主要由根號裡的 1 決定。</p></div></div></article><article class="exercise" id="q9-4"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 9.4 題</b><small>・講義 p.156・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>For the linear model \(y_i=\beta_0+\beta_1x_i+\varepsilon_i\) based on 10 observations, you are given:</p>
 <div class="items">
 <p>(i) \(\bar x=7.1\)</p>
 <p>(ii) The standard error of the regression is 3.7981.</p>
@@ -227,7 +231,10 @@
 <p>求 \(x\) 的不偏樣本變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>18.10</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>預測變異數 \(s^2\Big(1+\dfrac1n+\dfrac{(x^*-\bar x)^2}{S_{xx}}\Big)\)，倒著解出 \(S_{xx}\)：
 \[3.7981^2\Big(1+\frac1{10}+\frac{(3-7.1)^2}{S_{xx}}\Big)=17.3568 .\]
 \(3.7981^2=14.4256\)，兩邊除以它：\(1.1+\dfrac{16.81}{S_{xx}}=1.2032\)，所以 \(\dfrac{16.81}{S_{xx}}=0.1032\)，\(S_{xx}=162.89\)。</p>
-<p>不偏樣本變異數 \(=S_{xx}/(n-1)=162.89/9=18.10\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「不偏」樣本變異數分母是 \(n-1=9\)；除以 10 得 16.29 是錯的。</p></div></div></article><article class="exercise" id="q9-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 9.5 題</b><small>・講義 p.156・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #13] Determine which of the following statements is/are true for a simple linear relationship, \(y=\beta_0+\beta_1x+\varepsilon\).</p>
+<p>不偏樣本變異數 \(=S_{xx}/(n-1)=162.89/9=18.10\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3.7981</strong>：迴歸標準誤 s，平方 14.4256；<strong>17.3568</strong>：題目給的預測變異數。</li>
+<li><strong>10、7.1、3</strong>：n、\(\bar x\) 與 \(x^*\)；<strong>9</strong>：\(n-1\)，\(S_{xx}\) 除以它得樣本變異數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>「不偏」樣本變異數分母是 \(n-1=9\)；除以 10 得 16.29 是錯的。</p></div></div></article><article class="exercise" id="q9-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 9.5 題</b><small>・講義 p.156・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #13] Determine which of the following statements is/are true for a simple linear relationship, \(y=\beta_0+\beta_1x+\varepsilon\).</p>
 <div class="items">
 <p>I. If \(\varepsilon=0\), the 95% confidence interval is equal to the 95% prediction interval.</p>
 <p>II. The prediction interval is always at least as wide as the confidence interval.</p>
@@ -347,7 +354,11 @@
 <p><strong>需要的量</strong>：\(s^2=\mathrm{MSE}=6.993\)；\(\bar x=1998/30=66.6\)；\(S_{xx}=(n-1)s_x^2=29(13.3147572)^2=5141.2\)。</p>
 <p><strong>預測的標準差</strong>：
 \[\sqrt{6.993\Big(1+\frac1{30}+\frac{(50-66.6)^2}{5141.2}\Big)}=\sqrt{6.993(1.08693)}=2.757 .\]</p>
-<p><strong>區間</strong>：自由度 28，\(t=2.048\)，上界 \(52.107+2.048(2.757)=57.75\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>表裡很多數字用不到（Rating 的標準差、中位數、最大最小值、係數的標準誤）。要的是 MSE、Complaints 的平均與樣本標準差。</p></div></div></article><article class="exercise" id="q9-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 9.8 題</b><small>・講義 p.157・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #49] Trish runs a regression on a data set of \(n\) observations. She then calculates a 95% confidence interval \((t,u)\) on \(y\) for a given set of predictors. She also calculates a 95% prediction interval \((v,w)\) for the same set of predictors.</p>
+<p><strong>區間</strong>：自由度 28，\(t=2.048\)，上界 \(52.107+2.048(2.757)=57.75\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>14.37632、0.75461、50</strong>：\(b_0\)、\(b_1\) 與 Complaints；<strong>6.993</strong>：MSE 就是 \(s^2\)。</li>
+<li><strong>1998、30</strong>：Complaints 的總和與 n，平均 66.6；<strong>13.3147572、29</strong>：樣本標準差與 \(n-1\)，得 \(S_{xx}\)。</li>
+<li><strong>2.048</strong>：\(t_{28}\) 的 97.5% 分位數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>表裡很多數字用不到（Rating 的標準差、中位數、最大最小值、係數的標準誤）。要的是 MSE、Complaints 的平均與樣本標準差。</p></div></div></article><article class="exercise" id="q9-8"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 9.8 題</b><small>・講義 p.157・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #49] Trish runs a regression on a data set of \(n\) observations. She then calculates a 95% confidence interval \((t,u)\) on \(y\) for a given set of predictors. She also calculates a 95% prediction interval \((v,w)\) for the same set of predictors.</p>
 <p>Determine which of the following must be true.</p>
 <div class="items">
 <p>I. \(\lim_{n\to\infty}(u-t)=0\)</p>
@@ -422,7 +433,10 @@ After fitting the model, the following plot with the original data (points) and 
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>12 筆觀察的簡單迴歸：\(b_0=3\)、\(b_1=1.5\)、\(s=2\)、\(\bar x=5\)、\(S_{xx}=40\)。求 \(x^*=9\) 時 \(y\) 的 95% 預測區間上界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：21.93</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>點預測</strong>：\(3+1.5(9)=16.5\)。</p>
 <p><strong>標準差</strong>：\(2\sqrt{1+\frac1{12}+\frac{(9-5)^2}{40}}=2\sqrt{1+0.0833+0.4}=2\sqrt{1.4833}=2.4358\)。</p>
 <p><strong>區間</strong>：自由度 \(12-2=10\)，\(t=2.228\)，上界 \(16.5+2.228(2.4358)=21.93\)。</p>
-<p>(B) 19.60 是<strong>信賴區間</strong>的上界（根號裡少了 1）；(C) 21.27 是用 \(z=1.96\) 代替 \(t_{10}\)；(A) 19.23 兩個錯誤都犯了。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>預測區間根號裡有 1；自由度是 \(n-2=10\)。</p></div></div></article><article class="exercise concept-q" id="qC9-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 20 observations, and \(s^2=9\).</p>
+<p>(B) 19.60 是<strong>信賴區間</strong>的上界（根號裡少了 1）；(C) 21.27 是用 \(z=1.96\) 代替 \(t_{10}\)；(A) 19.23 兩個錯誤都犯了。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3、1.5、9</strong>：\(b_0\)、\(b_1\)、\(x^*\)；<strong>2</strong>：s；<strong>1/12</strong>：\(1/n\)；<strong>(9−5)²/40</strong>：\((x^*-\bar x)^2/S_{xx}\)。</li>
+<li><strong>2.228</strong>：\(t_{10}\) 的 97.5% 分位數，自由度 \(12-2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>預測區間根號裡有 1；自由度是 \(n-2=10\)。</p></div></div></article><article class="exercise concept-q" id="qC9-1-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-3</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 20 observations, and \(s^2=9\).</p>
 <p>Calculate the estimated variance of the prediction error \(y^*-\hat y^*\) at \(x^*=\bar x\).</p>
 <div class="opts">
 <p>(A) 0.45</p>
@@ -431,7 +445,9 @@ After fitting the model, the following plot with the original data (points) and 
 <p>(D) 9.45</p>
 <p>(E) 9.47</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆觀察的簡單迴歸，\(s^2=9\)。求在 \(x^*=\bar x\) 時預測誤差 \(y^*-\hat y^*\) 的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：9.45</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x^*=\bar x\) 時 \((x^*-\bar x)^2/S_{xx}=0\)，預測誤差的變異數 \(s^2(1+\frac1n)=9(1+0.05)=9.45\)。</p>
-<p>(A) 0.45 是平均反應的變異數 \(s^2/n\)；(C) 9.00 是忘了 \(\frac1n\)。</p></div></div></article><article class="exercise concept-q" id="qC9-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 16 observations with \(s^2=12\) and \(\bar x=4\). The estimated variance of the prediction error at \(x^*=10\) is 15.75.</p>
+<p>(A) 0.45 是平均反應的變異數 \(s^2/n\)；(C) 9.00 是忘了 \(\frac1n\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>9</strong>：\(s^2\)；<strong>1/20</strong>：\(1/n\)；\(x^*=\bar x\) 讓最後一項為 0。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 16 observations with \(s^2=12\) and \(\bar x=4\). The estimated variance of the prediction error at \(x^*=10\) is 15.75.</p>
 <p>Calculate \(\sum(x_i-\bar x)^2\).</p>
 <div class="opts">
 <p>(A) 36</p>
@@ -440,7 +456,9 @@ After fitting the model, the following plot with the original data (points) and 
 <p>(D) 192</p>
 <p>(E) 576</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>16 筆觀察，\(s^2=12\)、\(\bar x=4\)，\(x^*=10\) 時預測誤差的變異數是 15.75。求 \(S_{xx}\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：144</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(12\Big(1+\frac1{16}+\frac{36}{S_{xx}}\Big)=15.75\Rightarrow1.0625+\frac{36}{S_{xx}}=1.3125\Rightarrow\frac{36}{S_{xx}}=0.25\Rightarrow S_{xx}=144\)。</p>
-<p>(B) 96 是漏了 \(\frac1n\)（\(36/0.375\)）。</p></div></div></article><article class="exercise concept-q" id="qC9-1-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-5</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a simple linear regression based on 21 observations, the sample standard deviation of \(x\) (with divisor \(n-1\)) is 3 and \(s^2=4\).</p>
+<p>(B) 96 是漏了 \(\frac1n\)（\(36/0.375\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>12、15.75</strong>：\(s^2\) 與題目給的變異數；<strong>1/16</strong>：\(1/n\)；<strong>36</strong>：\((10-4)^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-1-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-5</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In a simple linear regression based on 21 observations, the sample standard deviation of \(x\) (with divisor \(n-1\)) is 3 and \(s^2=4\).</p>
 <p>Calculate the estimated variance of the prediction error at a point \(x^*\) that is 6 units above \(\bar x\).</p>
 <div class="opts">
 <p>(A) 4.19</p>
@@ -450,7 +468,9 @@ After fitting the model, the following plot with the original data (points) and 
 <p>(E) 6.59</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>21 筆觀察，\(x\) 的樣本標準差（分母 \(n-1\)）是 3，\(s^2=4\)。求比 \(\bar x\) 大 6 的點上，預測誤差的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：4.99</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>還原 \(S_{xx}\)</strong>：\(S_{xx}=(n-1)s_x^2=20\times9=180\)。</p>
 <p><strong>變異數</strong>：\(4\Big(1+\frac1{21}+\frac{36}{180}\Big)=4(1.2476)=4.99\)。</p>
-<p>(B) 4.80 是忘了 \(\frac1{21}\)；(A) 4.19 是漏了 \((x^*-\bar x)^2/S_{xx}\) 那一項；(E) 6.59 是忘了把標準差平方（\(S_{xx}=20\times3=60\)）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(S_{xx}=(n-1)s_x^2\)，標準差要平方、再乘 \(n-1\)。</p></div></div></article><article class="exercise concept-q" id="qC9-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true for a simple linear regression.</p>
+<p>(B) 4.80 是忘了 \(\frac1{21}\)；(A) 4.19 是漏了 \((x^*-\bar x)^2/S_{xx}\) 那一項；(E) 6.59 是忘了把標準差平方（\(S_{xx}=20\times3=60\)）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20×9</strong>：\(S_{xx}=(n-1)s_x^2\)；<strong>4</strong>：\(s^2\)；<strong>1/21</strong>：\(1/n\)；<strong>36</strong>：\(6^2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\(S_{xx}=(n-1)s_x^2\)，標準差要平方、再乘 \(n-1\)。</p></div></div></article><article class="exercise concept-q" id="qC9-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true for a simple linear regression.</p>
 <div class="items">
 <p>I. The confidence interval for the mean response is narrowest at \(x^*=\bar x\).</p>
 <p>II. The prediction interval has the same width for every value of \(x^*\).</p>
@@ -490,7 +510,9 @@ After fitting the model, the following plot with the original data (points) and 
 <p>(C) 5</p>
 <p>(D) 4.9</p>
 <p>(E) It grows without bound</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>誤差標準差 \(\sigma=5\) 的簡單迴歸，在固定的 \(x^*\) 計算 95% 區間。觀察數趨近無限大（\(S_{xx}\) 與 \(n\) 成比例增加），預測區間半寬的極限是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac1n\) 與 \(\frac{(x^*-\bar x)^2}{S_{xx}}\) 都趨近 0，\(t\) 趨近 \(z=1.96\)，半寬趨近 \(1.96\sigma=9.8\)。信賴區間的半寬才會趨近 0，選項 (B)（樣題 49）。</p></div></div></article><article class="exercise concept-q" id="qC9-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 25 observations with \(s^2=10\).</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>誤差標準差 \(\sigma=5\) 的簡單迴歸，在固定的 \(x^*\) 計算 95% 區間。觀察數趨近無限大（\(S_{xx}\) 與 \(n\) 成比例增加），預測區間半寬的極限是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\frac1n\) 與 \(\frac{(x^*-\bar x)^2}{S_{xx}}\) 都趨近 0，\(t\) 趨近 \(z=1.96\)，半寬趨近 \(1.96\sigma=9.8\)。信賴區間的半寬才會趨近 0，選項 (B)（樣題 49）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.96</strong>：n 很大時 t 趨近常態；<strong>5</strong>：σ，預測區間永遠保留這一項。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-1-10"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-10</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 25 observations with \(s^2=10\).</p>
 <p>Calculate the estimated variance of the estimated mean response at \(x^*=\bar x\).</p>
 <div class="opts">
 <p>(A) 10.4</p>
@@ -498,7 +520,9 @@ After fitting the model, the following plot with the original data (points) and 
 <p>(C) 0.4</p>
 <p>(D) 0.2</p>
 <p>(E) 2</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>25 筆觀察，\(s^2=10\)。在 \(x^*=\bar x\) 時，平均反應估計值的估計變異數是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x^*=\bar x\) 時 \(\hat y^*=\bar y\)，變異數 \(s^2/n=0.4\)。(A) 是預測誤差的變異數 \(s^2(1+1/n)\)。</p></div></div></article><article class="exercise concept-q" id="qC9-1-11"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-11</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 9 observations. At \(x^*=\bar x\), a 95% confidence interval for the mean response and a 95% prediction interval are computed.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>25 筆觀察，\(s^2=10\)。在 \(x^*=\bar x\) 時，平均反應估計值的估計變異數是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(x^*=\bar x\) 時 \(\hat y^*=\bar y\)，變異數 \(s^2/n=0.4\)。(A) 是預測誤差的變異數 \(s^2(1+1/n)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10、25</strong>：\(s^2\) 與 n；在平均點只剩 \(s^2/n\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-1-11"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-11</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A simple linear regression is fitted to 9 observations. At \(x^*=\bar x\), a 95% confidence interval for the mean response and a 95% prediction interval are computed.</p>
 <p>Calculate the ratio of the width of the prediction interval to the width of the confidence interval.</p>
 <div class="opts">
 <p>(A) 1.054</p>
@@ -506,7 +530,9 @@ After fitting the model, the following plot with the original data (points) and 
 <p>(C) 9</p>
 <p>(D) 10</p>
 <p>(E) 3.162</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>9 筆觀察的簡單迴歸，在 \(x^*=\bar x\) 計算 95% 信賴區間與預測區間。預測區間寬度除以信賴區間寬度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩者用相同的 \(t\)。變異數比 \(\frac{s^2(1+1/9)}{s^2/9}=10\)，寬度比 \(\sqrt{10}=3.162\)。(D) 是變異數的比。</p></div></div></article><article class="exercise concept-q" id="qC9-1-12"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-12</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In simple linear regression, \(\hat y^*=\bar y+b_1(x^*-\bar x)\), and
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>9 筆觀察的簡單迴歸，在 \(x^*=\bar x\) 計算 95% 信賴區間與預測區間。預測區間寬度除以信賴區間寬度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩者用相同的 \(t\)。變異數比 \(\frac{s^2(1+1/9)}{s^2/9}=10\)，寬度比 \(\sqrt{10}=3.162\)。(D) 是變異數的比。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1＋1/9、1/9</strong>：預測與信賴區間在 \(\bar x\) 的變異數因子；寬度比是比值開根號。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-1-12"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.1-12</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>In simple linear regression, \(\hat y^*=\bar y+b_1(x^*-\bar x)\), and
 \[\mathrm{Var}(\hat y^*)=\sigma^2\Big(\frac1n+\frac{(x^*-\bar x)^2}{\sum(x_i-\bar x)^2}\Big).\]
 Determine the fact that allows the two variances to be simply added.</p>
 <div class="opts">
@@ -540,7 +566,10 @@ Determine the fact that allows the two variances to be simply added.</p>
 <p>(D) 38.32</p>
 <p>(E) 33.61</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>27 筆觀察：\(b_0=10\)、\(b_1=2\)、\(s=3\)、\(\bar x=6\)、\(S_{xx}=100\)。求 \(x^*=11\) 時平均反應 95% 信賴區間的上界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y^*=32\)。標準誤 \(3\sqrt{\frac1{27}+\frac{25}{100}}=3\sqrt{0.2870}=1.607\)。\(t_{25}=2.060\)，上界 \(32+2.060(1.607)=35.31\)。</p>
-<p>(B) 是用 \(z=1.96\)；(D) 是預測區間（根號內加 1）的上界。</p></div></div></article></div></section><section class="unit" id="s2"><h2>9.2 多元迴歸的預測</h2><h3>一、矩陣公式</h3>
+<p>(B) 是用 \(z=1.96\)；(D) 是預測區間（根號內加 1）的上界。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10＋2×11</strong>：點預測 32；<strong>3</strong>：s；<strong>1/27、25/100</strong>：\(1/n\) 與 \((11-6)^2/S_{xx}\)。</li>
+<li><strong>2.060</strong>：\(t_{25}\) 的 97.5% 分位數，自由度 \(27-2\)。</li>
+</ul></div></div></article></div></section><section class="unit" id="s2"><h2>9.2 多元迴歸的預測</h2><h3>一、矩陣公式</h3>
 <p>多元迴歸時，新的一組解釋變數寫成向量 \(\mathbf x^*=(1,x_1^*,\ldots,x_k^*)&#x27;\)（第一個 1 對應截距），點預測 \(\hat y^*=\mathbf x^{*\prime}\mathbf b\)。</p>
 <div class="box derive">
 <div class="box-t">推導：\(\mathrm{Var}(\hat y^*)=\sigma^2\,\mathbf x^{*\prime}(X&#x27;X)^{-1}\mathbf x^*\)</div>
@@ -600,7 +629,10 @@ Determine the fact that allows the two variances to be simply added.</p>
 </div>
 <p>求 \(z\) 的 95% 預測區間。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>\((19.17,\ 33.83)\)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p><strong>自由度</strong>：\(n-k-1=15-3-1=11\)，\(t_{11,\,0.975}=2.201\)。</p>
 <p><strong>預測的標準差</strong>：\(1.290\sqrt{1+5.662}=1.290\sqrt{6.662}=3.330\)。</p>
-<p><strong>區間</strong>：\(26.500\pm2.201(3.330)=26.500\pm7.329=(19.17,\ 33.83)\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>自由度要扣掉截距：4 個係數，\(15-4=11\)。這裡 \(\mathbf x_z\) 的槓桿 5.662 非常大（遠大於 1），代表這一點離資料中心很遠，預測區間因此很寬。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（10 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC9-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-1</b><small>仿 SOA 樣題・跨章：第 3 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression with an intercept and one predictor has
+<p><strong>區間</strong>：\(26.500\pm2.201(3.330)=26.500\pm7.329=(19.17,\ 33.83)\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>11</strong>：\(15-3-1\)；<strong>2.201</strong>：\(t_{11}\) 的 97.5% 分位數。</li>
+<li><strong>5.662</strong>：\(\mathbf x_z&#x27;(X&#x27;X)^{-1}\mathbf x_z\)；<strong>1.290</strong>：s；<strong>26.500</strong>：點預測。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>自由度要扣掉截距：4 個係數，\(15-4=11\)。這裡 \(\mathbf x_z\) 的槓桿 5.662 非常大（遠大於 1），代表這一點離資料中心很遠，預測區間因此很寬。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（10 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC9-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-1</b><small>仿 SOA 樣題・跨章：第 3 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression with an intercept and one predictor has
 \[(X&#x27;X)^{-1}=\begin{pmatrix}0.50&amp;-0.10\\-0.10&amp;0.04\end{pmatrix}\]
 and \(s^2=8\). A prediction is made at \(x^*=5\).</p>
 <p>Calculate the estimated variance of the prediction error.</p>
@@ -611,7 +643,10 @@ and \(s^2=8\). A prediction is made at \(x^*=5\).</p>
 <p>(D) 12</p>
 <p>(E) 16</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\((X&#x27;X)^{-1}\) 如上、\(s^2=8\)，在 \(x^*=5\) 預測。求預測誤差的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)：12</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mathbf x^*=(1,5)&#x27;\)，二次式 \(0.50(1)+0.04(25)+2(-0.10)(1)(5)=0.5+1-1=0.5\)。</p>
-<p>預測誤差的變異數 \(8(1+0.5)=12\)；平均反應的變異數 \(8(0.5)=4\)，是選項 (A)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>交叉項要乘 2；\(\mathbf x^*\) 的第一個元素是 1。</p></div></div></article><article class="exercise concept-q" id="qC9-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A multiple regression with 4 predictors and an intercept is fitted to 30 observations. A 95% prediction interval is constructed for a new observation.</p>
+<p>預測誤差的變異數 \(8(1+0.5)=12\)；平均反應的變異數 \(8(0.5)=4\)，是選項 (A)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1, 5)</strong>：\(\mathbf x^*\)；<strong>0.50、0.04、−0.10</strong>：\((X&#x27;X)^{-1}\) 的三個元素，交叉項乘 2。</li>
+<li><strong>8</strong>：\(s^2\)；<strong>1＋0.5</strong>：預測新觀察值多一個 1。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>交叉項要乘 2；\(\mathbf x^*\) 的第一個元素是 1。</p></div></div></article><article class="exercise concept-q" id="qC9-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A multiple regression with 4 predictors and an intercept is fitted to 30 observations. A 95% prediction interval is constructed for a new observation.</p>
 <p>Determine the degrees of freedom of the \(t\) distribution used.</p>
 <div class="opts">
 <p>(A) 4</p>
@@ -619,7 +654,9 @@ and \(s^2=8\). A prediction is made at \(x^*=5\).</p>
 <p>(C) 26</p>
 <p>(D) 29</p>
 <p>(E) 30</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>30 筆觀察、4 個解釋變數加截距的多元迴歸，預測區間用的 \(t\) 分配自由度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：25</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度是殘差的自由度 \(n-k-1=30-4-1=25\)，和 \(s^2\) 的分母相同。(C) 26 是忘了扣截距。</p></div></div></article><article class="exercise concept-q" id="qC9-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-3</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the quantity \(h^*=\mathbf x^{*\prime}(X&#x27;X)^{-1}\mathbf x^*\) is/are true.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>30 筆觀察、4 個解釋變數加截距的多元迴歸，預測區間用的 \(t\) 分配自由度是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)：25</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度是殘差的自由度 \(n-k-1=30-4-1=25\)，和 \(s^2\) 的分母相同。(C) 26 是忘了扣截距。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>30−4−1</strong>：n 減去 4 個解釋變數與截距。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-2-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-3</b><small>仿 SOA 樣題・跨章：第 5 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about the quantity \(h^*=\mathbf x^{*\prime}(X&#x27;X)^{-1}\mathbf x^*\) is/are true.</p>
 <div class="items">
 <p>I. It equals the leverage the new point would have.</p>
 <p>II. For a simple linear regression it equals \(\frac1n+\frac{(x^*-\bar x)^2}{\sum(x_i-\bar x)^2}\).</p>
@@ -646,7 +683,10 @@ and \(s^2=8\). A prediction is made at \(x^*=5\).</p>
 <p>(D) 46.08</p>
 <p>(E) 47.88</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆觀察、3 個解釋變數加截距。新點 \(\hat y^*=50\)、\(s=4\)、\(h^*=0.25\)。求平均反應 95% 信賴區間的下界。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)：45.76</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>自由度 \(20-3-1=16\)，\(t_{16,\,0.975}=2.120\)。信賴區間（沒有 1）：\(50-2.120\times4\sqrt{0.25}=50-2.120\times2=45.76\)。</p>
-<p>(A) 40.52 是<strong>預測區間</strong>的下界（根號裡多了 1：\(50-2.120\times4\sqrt{1.25}\)）；(D) 46.08 是用 \(z=1.96\) 代替 \(t_{16}\)；(B) 41.23 兩個錯誤都犯了。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>信賴區間根號裡沒有 1。</p></div></div></article><article class="exercise concept-q" id="qC9-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-5</b><small>仿 SOA 樣題・跨章：第 10 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression model is used to predict the claim cost for a new policy whose predictor values lie well outside the range of the data used to fit the model. Determine which of the following statements is/are true.</p>
+<p>(A) 40.52 是<strong>預測區間</strong>的下界（根號裡多了 1：\(50-2.120\times4\sqrt{1.25}\)）；(D) 46.08 是用 \(z=1.96\) 代替 \(t_{16}\)；(B) 41.23 兩個錯誤都犯了。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>16</strong>：\(20-3-1\)；<strong>2.120</strong>：\(t_{16}\) 的 97.5% 分位數。</li>
+<li><strong>50、4、0.25</strong>：點預測、s、\(h^*\)；信賴區間的標準誤是 \(s\sqrt{h^*}\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>信賴區間根號裡沒有 1。</p></div></div></article><article class="exercise concept-q" id="qC9-2-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-5</b><small>仿 SOA 樣題・跨章：第 10 章・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A regression model is used to predict the claim cost for a new policy whose predictor values lie well outside the range of the data used to fit the model. Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. The prediction interval will be wider than at the center of the data.</p>
 <p>II. The prediction may be unreliable even beyond what the interval indicates, because the model form may not hold outside the data range.</p>
@@ -674,14 +714,18 @@ and \(s^2=50\). A prediction is made at \(x^*=4\).</p>
 <p>(D) 50</p>
 <p>(E) 93</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>\((X&#x27;X)^{-1}\) 如上、\(s^2=50\)，在 \(x^*=4\) 預測。求預測誤差的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(h^*=0.30+0.01(16)+2(-0.05)(4)=0.06\)。預測誤差變異數 \(50(1.06)=53\)。</p>
-<p>(B) 是平均反應的變異數 \(50(0.06)\)；(C) 交叉項沒有乘 2（\(h^*=0.26\)）；(E) 交叉項的負號弄丟（\(h^*=0.86\)）；(D) 忘了加 \(s^2h^*\)。</p></div></div></article><article class="exercise concept-q" id="qC9-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-7</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Using the information in the previous question, calculate the estimated variance of the estimated mean response at \(x^*=4\).</p>
+<p>(B) 是平均反應的變異數 \(50(0.06)\)；(C) 交叉項沒有乘 2（\(h^*=0.26\)）；(E) 交叉項的負號弄丟（\(h^*=0.86\)）；(D) 忘了加 \(s^2h^*\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.30、0.01、−0.05</strong>：\((X&#x27;X)^{-1}\) 的元素；<strong>16、4</strong>：\(x^{*2}\) 與 \(x^*\)；<strong>50</strong>：\(s^2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-2-7"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-7</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Using the information in the previous question, calculate the estimated variance of the estimated mean response at \(x^*=4\).</p>
 <div class="opts">
 <p>(A) 53</p>
 <p>(B) 3</p>
 <p>(C) 0.06</p>
 <p>(D) 50</p>
 <p>(E) 6</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題，求 \(x^*=4\) 時平均反應估計值的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2h^*=50(0.06)=3\)。(C) 忘了乘 \(s^2\)。</p></div></div></article><article class="exercise concept-q" id="qC9-2-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-8</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine why the \(t\) distribution used for prediction intervals in multiple regression has \(n-k-1\) degrees of freedom.</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>承上題，求 \(x^*=4\) 時平均反應估計值的估計變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(s^2h^*=50(0.06)=3\)。(C) 忘了乘 \(s^2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>50×0.06</strong>：\(s^2h^*\)，平均反應只有這一項。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC9-2-8"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C9.2-8</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Determine why the \(t\) distribution used for prediction intervals in multiple regression has \(n-k-1\) degrees of freedom.</p>
 <div class="opts">
 <p>(A) Because there are \(k\) predictors</p>
 <p>(B) Because the new observation is independent of the data</p>
@@ -713,8 +757,12 @@ and \(s^2=50\). A prediction is made at \(x^*=4\).</p>
 <p>(C) 0</p>
 <p>(D) 1</p>
 <p>(E) 0.5</p>
-</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>40 筆觀察、有截距的多元迴歸，\(s^2=20\)。在所有解釋變數都等於樣本平均的點預測，平均反應估計值的變異數是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>在平均點 \(\hat y^*=\bar y\)，\(h^*=1/n\)，變異數 \(s^2/n=0.5\)。(A) 是預測誤差的變異數。</p></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（4 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q9-1"><div class="ex-head"><span class="ex-tag">練習</span><b>第 9.1 題</b><small>・講義 p.156・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For the linear model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\), you are given that \(b_0=10.29\), \(b_1=-0.29\), and \(b_2=0.91\).</p>
-<p>Calculate the forecasted value when \(x_1=10\) and \(x_2=5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>線性模型 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\) 的估計值為 \(b_0=10.29\)、\(b_1=-0.29\)、\(b_2=0.91\)。求 \(x_1=10\)、\(x_2=5\) 時的預測值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>11.94</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y^*=10.29-0.29(10)+0.91(5)=10.29-2.9+4.55=11.94\)。</p></div></div></article><article class="exercise" id="q9-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 9.2 題</b><small>・講義 p.156・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You have the following data:</p>
+</div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>40 筆觀察、有截距的多元迴歸，\(s^2=20\)。在所有解釋變數都等於樣本平均的點預測，平均反應估計值的變異數是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>在平均點 \(\hat y^*=\bar y\)，\(h^*=1/n\)，變異數 \(s^2/n=0.5\)。(A) 是預測誤差的變異數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>20、40</strong>：\(s^2\) 與 n；在平均點 \(h^*=1/n\)。</li>
+</ul></div></div></article></div></section><section class="unit" id="exercises"><h2>章末其餘習題（4 題，★ 精選題已放在各節後面）</h2><article class="exercise" id="q9-1"><div class="ex-head"><span class="ex-tag">練習</span><b>第 9.1 題</b><small>・講義 p.156・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>For the linear model \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\), you are given that \(b_0=10.29\), \(b_1=-0.29\), and \(b_2=0.91\).</p>
+<p>Calculate the forecasted value when \(x_1=10\) and \(x_2=5\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>線性模型 \(y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\varepsilon_i\) 的估計值為 \(b_0=10.29\)、\(b_1=-0.29\)、\(b_2=0.91\)。求 \(x_1=10\)、\(x_2=5\) 時的預測值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>11.94</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\hat y^*=10.29-0.29(10)+0.91(5)=10.29-2.9+4.55=11.94\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>10.29、−0.29、0.91</strong>：\(b_0,b_1,b_2\)；<strong>10、5</strong>：要預測的 \(x_1,x_2\)。</li>
+</ul></div></div></article><article class="exercise" id="q9-2"><div class="ex-head"><span class="ex-tag">練習</span><b>第 9.2 題</b><small>・講義 p.156・<a href="#s2">回到對應概念</a></small></div><div class="prompt"><p>You have the following data:</p>
 <table>
 <thead>
 <tr>
@@ -756,7 +804,10 @@ and \(s^2=50\). A prediction is made at \(x^*=4\).</p>
 \[b_0=0.9254(54)-0.1503(248)-0.0068(289)=10.732,\]
 \[b_1=-0.1503(54)+0.1002(248)-0.0621(289)=-1.2135,\]
 \[b_2=-0.0068(54)-0.0621(248)+0.0585(289)=1.1385 .\]</p>
-<p><strong>第三步：預測。</strong> \(10.732-1.2135(6)+1.1385(4)=8.005\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\((X&#x27;X)^{-1}\) 只給到小數四位，而 \(X&#x27;\mathbf y\) 的元素有好幾百，誤差會被放大：用精確的反矩陣算出的預測值是 7.955。考試照題目給的數字算（8.005），但要知道答案本身帶有這樣的誤差。</p></div></div></article><article class="exercise" id="q9-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 9.6 題</b><small>・講義 p.157・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #56] Determine which of the following statements about prediction is true.</p>
+<p><strong>第三步：預測。</strong> \(10.732-1.2135(6)+1.1385(4)=8.005\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>54、248、289</strong>：\(X&#x27;\mathbf y\)，即 \(\sum y\)、\(\sum x_1y\)、\(\sum x_2y\)，由表中逐筆相乘相加。</li>
+<li><strong>0.9254、−0.1503、…</strong>：題目給的 \((X&#x27;X)^{-1}\)；<strong>6、4</strong>：要預測的 \(x_1,x_2\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>\((X&#x27;X)^{-1}\) 只給到小數四位，而 \(X&#x27;\mathbf y\) 的元素有好幾百，誤差會被放大：用精確的反矩陣算出的預測值是 7.955。考試照題目給的數字算（8.005），但要知道答案本身帶有這樣的誤差。</p></div></div></article><article class="exercise" id="q9-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 9.6 題</b><small>・講義 p.157・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[SRM Sample Question #56] Determine which of the following statements about prediction is true.</p>
 <div class="opts">
 <p>(A) Each of several candidate regression models must produce the same prediction.</p>
 <p>(B) When making predictions, it is assumed that the new observation follows the same model as the one used in the sample.</p>
@@ -785,4 +836,7 @@ and \(s^2=50\). A prediction is made at \(x^*=4\).</p>
 </div>
 <p>求預測值的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>50.66</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mathbf x^*=(1,18,10)&#x27;\)。二次式（<a href="ch09.html#s2">9.2 節</a>例題的算法）：
 \[\mathbf x^{*\prime}(X&#x27;X)^{-1}\mathbf x^*=0.4465+0.0169(324)+0.0125(100)+2\big[-0.0426(18)-0.0064(10)-0.0112(180)\big]=1.4785 .\]
-預測（新觀察值）的變異數 \(s^2(1+1.4785)=20.439\times2.4785=50.66\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>講義把「預測值的變異數」解讀成預測誤差的變異數（含 1）。若題目問的是「配適值」或「平均反應」的變異數，答案是 \(20.439\times1.4785=30.22\)。\(\mathbf x^*\) 的第一個元素是 1（截距），別漏掉。</p></div></div></article></section><div class="navfoot"><a href="ch08.html">← 第 8 章</a><a href="ch10.html">第 10 章 →</a></div></main></body></html>
+預測（新觀察值）的變異數 \(s^2(1+1.4785)=20.439\times2.4785=50.66\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>(1, 18, 10)</strong>：\(\mathbf x^*\)，第一個 1 對應截距；<strong>324、100、180</strong>：\(18^2\)、\(10^2\)、\(18\times10\)。</li>
+<li><strong>20.439</strong>：\(s^2\)；<strong>1＋</strong>：新觀察值本身的誤差。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>講義把「預測值的變異數」解讀成預測誤差的變異數（含 1）。若題目問的是「配適值」或「平均反應」的變異數，答案是 \(20.439\times1.4785=30.22\)。\(\mathbf x^*\) 的第一個元素是 1（截距），別漏掉。</p></div></div></article></section><div class="navfoot"><a href="ch08.html">← 第 8 章</a><a href="ch10.html">第 10 章 →</a></div></main></body></html>

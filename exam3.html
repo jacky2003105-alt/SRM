@@ -54,7 +54,10 @@
 <li>\((180,40)\)：否→否→\(X_2\le60\) 是→10.4。</li>
 </ul>
 <p>\[\text{MSE}=\frac{(4-5.5)^2+(10-7.2)^2+(11-12.0)^2+(13-10.4)^2}{4}=\frac{2.25+7.84+1+6.76}{4}=4.4625\]</p>
-<p>（<a href="ch16.html#s1">第 16 章 16.1 節</a>）</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>題目開頭的「交叉驗證、\(\alpha=5\)」只是背景，這題只要讀樹算誤差。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q2" data-key="E" data-ch="17"><div class="ex-head"><span class="ex-tag">第 2 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding principal components analysis is/are true.</p>
+<p>（<a href="ch16.html#s1">第 16 章 16.1 節</a>）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5.5、7.2、12.0、10.4</strong>：每筆測試資料沿樹走到的葉子上的預測值。</li>
+<li><strong>4、10、11、13</strong>：測試資料的實際 Y；<strong>÷4</strong>：4 筆測試資料。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>題目開頭的「交叉驗證、\(\alpha=5\)」只是背景，這題只要讀樹算誤差。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q2" data-key="E" data-ch="17"><div class="ex-head"><span class="ex-tag">第 2 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding principal components analysis is/are true.</p>
 <div class="items">
 <p>I. The first two principal components span the plane that is closest to the data.</p>
 <p>II. The coordinates of the projected values of the data are the principal component scores.</p>
@@ -102,7 +105,11 @@ MARITAL STATUS (single, married)</p>
 <p>(D) Reject at 5% significance but not at 2.5% significance.</p>
 <p>(E) Do not reject at 5% significance.</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>卜瓦松迴歸，全是類別變數。模型 1 不含年齡層，偏差 4865.0；模型 2 加上年齡層（4 級），偏差 4856.6。用概似比檢定，關於模型 1（較小的模型）哪個敘述正確？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>巢狀模型的概似比統計量就是兩者偏差之差：\(4865.0-4856.6=8.4\)。年齡層 4 級，多出 3 個指標變數，自由度 3。</p>
-<p>\(\chi^2_3\) 的臨界值：5% 為 7.815、2.5% 為 9.348。\(7.815&lt;8.4&lt;9.348\)，所以 5% 下拒絕模型 1（年齡層顯著），2.5% 下不拒絕（<a href="ch14.html#s2">第 14 章 14.2 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q4" data-key="E" data-ch="6"><div class="ex-head"><span class="ex-tag">第 4 題</span><span class="q-state"></span></div><div class="prompt"><p>Which of the following statements are true regarding cross-validation?</p>
+<p>\(\chi^2_3\) 的臨界值：5% 為 7.815、2.5% 為 9.348。\(7.815&lt;8.4&lt;9.348\)，所以 5% 下拒絕模型 1（年齡層顯著），2.5% 下不拒絕（<a href="ch14.html#s2">第 14 章 14.2 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4865.0、4856.6</strong>：模型 1、2 的離差；巢狀模型的 LRT 統計量就是兩者相減。</li>
+<li><strong>3</strong>：年齡層 4 級，加進模型多 3 個指標，所以自由度 3。</li>
+<li><strong>7.815、9.348</strong>：\(\chi^2_3\) 的 5% 與 2.5% 臨界值。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q4" data-key="E" data-ch="6"><div class="ex-head"><span class="ex-tag">第 4 題</span><span class="q-state"></span></div><div class="prompt"><p>Which of the following statements are true regarding cross-validation?</p>
 <div class="items">
 <p>I. 5-fold cross-validation has higher variance than 10-fold cross-validation.</p>
 <p>II. 5-fold cross-validation is more computationally efficient than 10-fold cross-validation.</p>
@@ -129,7 +136,10 @@ MARITAL STATUS (single, married)</p>
 <p>(E) 0.97</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>20 筆資料的線性迴歸，反應變數的不偏樣本變異數 88，偏差 44，3 個解釋變數加截距。求調整 \(R^2\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>兩個翻譯：常態線性模型的偏差就是 RSS（\(\sigma^2\) 尺度之前），不偏樣本變異數就是 \(\text{TSS}/(n-1)\)。</p>
 <p>\[\bar R^2=1-\frac{\text{RSS}/(n-p-1)}{\text{TSS}/(n-1)}=1-\frac{44/16}{88}=0.96875\]</p>
-<p>（<a href="ch07.html#s2">第 7 章 7.2 節</a>）</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch07.html">第 7 章 線性迴歸：選擇預測變數</a></p></div></div></article><article class="exam-q" id="q6" data-key="A" data-ch="20"><div class="ex-head"><span class="ex-tag">第 6 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements are true with regard to AR(1) processes.</p>
+<p>（<a href="ch07.html#s2">第 7 章 7.2 節</a>）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>44</strong>：常態線性模型的離差就是 RSS；<strong>16</strong>：\(20-3-1\)。</li>
+<li><strong>88</strong>：不偏樣本變異數已經是 \(\text{TSS}/(n-1)\)，直接當分母。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch07.html">第 7 章 線性迴歸：選擇預測變數</a></p></div></div></article><article class="exam-q" id="q6" data-key="A" data-ch="20"><div class="ex-head"><span class="ex-tag">第 6 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements are true with regard to AR(1) processes.</p>
 <div class="items">
 <p>I. A random walk is a special case of an AR(1) process.</p>
 <p>II. White noise is a special case of an AR(1) process.</p>
@@ -152,7 +162,10 @@ MARITAL STATUS (single, married)</p>
 <p>(E) At least 0.08</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>逆高斯迴歸，\(\operatorname{Var}(Y)=\mu^3/5\)。\(y_1=68.5\)、\(\hat y_1=57.3\)。求第 1 筆的 Pearson 殘差。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Pearson 殘差 \(=\dfrac{y_i-\hat\mu_i}{\sqrt{\widehat{\operatorname{Var}}(Y_i)}}\)，分母用配適值代入變異數函數：</p>
 <p>\[\frac{68.5-57.3}{\sqrt{57.3^3/5}}=\frac{11.2}{193.97}=0.0577\]</p>
-<p>（<a href="ch14.html">第 14 章 14.6 節</a>）</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>變異數要用 \(\hat\mu\) 代入，不是 \(y\)；用 \(68.5^3/5\) 會得 0.0442，跑到 (A)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q8" data-key="A" data-ch="4"><div class="ex-head"><span class="ex-tag">第 8 題</span><span class="q-state"></span></div><div class="prompt"><p>Claim severity is modeled with a normal linear model. The current model does not have AGE as an explanatory variable. You are considering adding AGE as an explanatory variable.</p>
+<p>（<a href="ch14.html">第 14 章 14.6 節</a>）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>68.5、57.3</strong>：\(y_1\) 與 \(\hat y_1\)，差 11.2。</li>
+<li><strong>\(57.3^3/5\)</strong>：變異數函數 \(\mu^3/5\) 用配適值代入，開根號是 193.97。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>變異數要用 \(\hat\mu\) 代入，不是 \(y\)；用 \(68.5^3/5\) 會得 0.0442，跑到 (A)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q8" data-key="A" data-ch="4"><div class="ex-head"><span class="ex-tag">第 8 題</span><span class="q-state"></span></div><div class="prompt"><p>Claim severity is modeled with a normal linear model. The current model does not have AGE as an explanatory variable. You are considering adding AGE as an explanatory variable.</p>
 <p>The model is run both with and without AGE. You are given the following excerpt from an ANOVA table compiled from the two runs:</p>
 <table>
 <thead>
@@ -193,7 +206,10 @@ MARITAL STATUS (single, married)</p>
 <p>(D) 2.524</p>
 <p>(E) 2.568</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>常態線性模型，考慮加入年齡變數（3 個自由度）。ANOVA 表見上，求檢定年齡顯著性的 \(F\) 比。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，補殘差自由度：總自由度 38 拆成「不含年齡的模型 12」「年齡帶來的改善 3」「殘差」，殘差自由度 \(=38-12-3=23\)。</p>
-<p>第二步，\(F=\dfrac{92.55/3}{302.88/23}=\dfrac{30.85}{13.169}=2.343\)，自由度 \((3,23)\)（<a href="ch04.html">第 4 章</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>表中的 302.88 已經是<strong>加入年齡後</strong>的殘差平方和，直接當分母用。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch04.html">第 4 章 線性迴歸：F 檢定與巢狀模型</a></p></div></div></article><article class="exam-q" id="q9" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 9 題</span><span class="q-state"></span></div><div class="prompt"><p>A decision regression tree has one predictor. We are considering splitting a node. At that node, there are 6 observations:</p>
+<p>第二步，\(F=\dfrac{92.55/3}{302.88/23}=\dfrac{30.85}{13.169}=2.343\)，自由度 \((3,23)\)（<a href="ch04.html">第 4 章</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>38</strong>：總自由度；<strong>12、3</strong>：不含年齡的模型與年齡改善的自由度，剩下 23 是殘差自由度。</li>
+<li><strong>92.55</strong>：加入年齡減少的平方和，除以 3；<strong>302.88</strong>：殘差平方和，除以 23。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>表中的 302.88 已經是<strong>加入年齡後</strong>的殘差平方和，直接當分母用。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch04.html">第 4 章 線性迴歸：F 檢定與巢狀模型</a></p></div></div></article><article class="exam-q" id="q9" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 9 題</span><span class="q-state"></span></div><div class="prompt"><p>A decision regression tree has one predictor. We are considering splitting a node. At that node, there are 6 observations:</p>
 <table>
 <thead>
 <tr>
@@ -281,7 +297,10 @@ MARITAL STATUS (single, married)</p>
 </tr>
 </tbody>
 </table>
-<p>\(k=8\) 最小（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>講義解答把 \(k=6\) 的右側 RSS 印成 243（應為 24.67），不影響結論。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q10" data-key="B" data-ch="8"><div class="ex-head"><span class="ex-tag">第 10 題</span><span class="q-state"></span></div><div class="prompt"><p>With regard to dimension reduction methods, determine which of the following statements are applicable to principal component regression but not to partial least squares.</p>
+<p>\(k=8\) 最小（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>k＝2、4、6、8、10</strong>：相鄰 X 之間的切點。</li>
+<li><strong>每側的平均</strong>：例如 k＝8 時左側 \(\{8,13,12,14\}\) 平均 11.75，RSS \(=3.75^2+1.25^2+0.25^2+2.25^2=20.75\)。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>講義解答把 \(k=6\) 的右側 RSS 印成 243（應為 24.67），不影響結論。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q10" data-key="B" data-ch="8"><div class="ex-head"><span class="ex-tag">第 10 題</span><span class="q-state"></span></div><div class="prompt"><p>With regard to dimension reduction methods, determine which of the following statements are applicable to principal component regression but not to partial least squares.</p>
 <div class="items">
 <p>I. The new predictors are linear combinations of the original predictors.</p>
 <p>II. The method of creating predictors is unsupervised.</p>
@@ -356,7 +375,11 @@ MARITAL STATUS (single, married)</p>
 </tr>
 </tbody>
 </table>
-<p>\(\text{MAE}=(1.4+0.8+0.2+0)/4=0.6\)（<a href="ch19.html">第 19 章 19.6 節</a>、<a href="ch20.html">第 20 章</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>「最後 5 筆」多給了一筆 \(y_6=7\)，它不在驗證集裡，但預測 \(y_7\) 時要用到它。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch20.html">第 20 章 自迴歸：記憶、估計與多步預測</a>、<a href="ch19.html">第 19 章 時間數列：從平穩性到預測誤差</a></p></div></div></article><article class="exam-q" id="q13" data-key="C" data-ch="16"><div class="ex-head"><span class="ex-tag">第 13 題</span><span class="q-state"></span></div><div class="prompt"><p>A classification response variable has three possible values: A, B, and C.</p>
+<p>\(\text{MAE}=(1.4+0.8+0.2+0)/4=0.6\)（<a href="ch19.html">第 19 章 19.6 節</a>、<a href="ch20.html">第 20 章</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>6、−0.2</strong>：配適式的常數與係數。</li>
+<li><strong>7、6、4、5</strong>：前一期的實際值 \(y_6,\ldots,y_9\)，一步預測用實際值，不用預測值。</li>
+<li><strong>÷4</strong>：驗證集 4 筆。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>「最後 5 筆」多給了一筆 \(y_6=7\)，它不在驗證集裡，但預測 \(y_7\) 時要用到它。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch20.html">第 20 章 自迴歸：記憶、估計與多步預測</a>、<a href="ch19.html">第 19 章 時間數列：從平穩性到預測誤差</a></p></div></div></article><article class="exam-q" id="q13" data-key="C" data-ch="16"><div class="ex-head"><span class="ex-tag">第 13 題</span><span class="q-state"></span></div><div class="prompt"><p>A classification response variable has three possible values: A, B, and C.</p>
 <p>A split of a node with 100 observations in a classification tree resulted in the following two groups:</p>
 <table>
 <thead>
@@ -394,7 +417,10 @@ MARITAL STATUS (single, married)</p>
 <li>組 I（60 筆）：比例 \(\tfrac23,\tfrac16,\tfrac16\)，\(G=1-\left(\tfrac49+\tfrac1{36}+\tfrac1{36}\right)=0.5\)。</li>
 <li>組 II（40 筆）：比例 \(\tfrac18,\tfrac58,\tfrac14\)，\(G=1-\left(\tfrac1{64}+\tfrac{25}{64}+\tfrac4{64}\right)=0.53125\)。</li>
 </ul>
-<p>加權：\(0.6(0.5)+0.4(0.53125)=0.5125\)（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q14" data-key="D" data-ch="13"><div class="ex-head"><span class="ex-tag">第 14 題</span><span class="q-state"></span></div><div class="prompt"><p>A count variable is modeled as a function of two predictors using Poisson regression with a log link. The model has an intercept. There are 5 observations. The results of the model are</p>
+<p>加權：\(0.6(0.5)+0.4(0.53125)=0.5125\)（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>60、40</strong>：兩組的筆數，權數 0.6、0.4。</li>
+<li><strong>2/3、1/6、1/6</strong>：組 I 的 A、B、C 比例（40、10、10 除以 60）；<strong>1/8、5/8、1/4</strong>：組 II 的（5、25、10 除以 40）。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q14" data-key="D" data-ch="13"><div class="ex-head"><span class="ex-tag">第 14 題</span><span class="q-state"></span></div><div class="prompt"><p>A count variable is modeled as a function of two predictors using Poisson regression with a log link. The model has an intercept. There are 5 observations. The results of the model are</p>
 <table>
 <thead>
 <tr>
@@ -441,7 +467,11 @@ MARITAL STATUS (single, married)</p>
 <p>(E) 1.6</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>兩個解釋變數加截距的卜瓦松迴歸，5 筆配適結果見表。懷疑變異數大於平均（過度離散），求離散參數 \(\phi\) 的估計。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>用 Pearson 統計量除以殘差自由度：</p>
 <p>\[\hat\phi=\frac{1}{n-(k+1)}\sum\frac{(y_i-\hat\mu_i)^2}{\hat\mu_i}=\frac12\left(\frac{0.64}{1.2}+\frac{0.04}{2.2}+\frac{0.64}{1.8}+\frac{1}{4.0}+\frac{1.44}{0.8}\right)=\frac{2.957}{2}=1.479\]</p>
-<p>自由度 \(5-3=2\)（<a href="ch13.html#s2">第 13 章 13.2 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>除以 \(n=5\) 會得 0.59。卜瓦松的變異數函數是 \(\mu\)，分母不平方。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q15" data-key="B" data-ch="16"><div class="ex-head"><span class="ex-tag">第 15 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following are advantages of regression trees over linear models.</p>
+<p>自由度 \(5-3=2\)（<a href="ch13.html#s2">第 13 章 13.2 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2、2、1、3、2</strong>：實際值 \(y_i\)；<strong>1.2、2.2、1.8、4.0、0.8</strong>：配適值 \(\hat\mu_i\)。</li>
+<li><strong>分母 \(\hat\mu_i\)</strong>：卜瓦松的變異數等於平均。</li>
+<li><strong>5−3</strong>：5 筆觀察減去 3 個參數（截距加兩個解釋變數）。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>除以 \(n=5\) 會得 0.59。卜瓦松的變異數函數是 \(\mu\)，分母不平方。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q15" data-key="B" data-ch="16"><div class="ex-head"><span class="ex-tag">第 15 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following are advantages of regression trees over linear models.</p>
 <div class="items">
 <p>I. Easier to interpret</p>
 <p>II. More robust</p>
@@ -472,7 +502,10 @@ MARITAL STATUS (single, married)</p>
 <li>TSS：樣本標準差平方乘 \(n-1\)，\(49(2.204^2)=238.02\)。</li>
 <li>RSS：標準誤平方乘殘差自由度 \(n-2=48\)，\(48(1.284^2)=79.14\)。</li>
 </ul>
-<p>\(\text{VIF}_2=238.02/79.14=3.008\)（<a href="ch05.html#s3">第 5 章 5.3 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>兩個自由度不同（49 與 48），不能直接用 \((2.204/1.284)^2=2.95\)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch05.html">第 5 章 線性迴歸：模型診斷</a></p></div></div></article><article class="exam-q" id="q17" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 17 題</span><span class="q-state"></span></div><div class="prompt"><p>A model for insurance rating is built using decision trees with bagging. There are three rating variables under consideration: previous experience, territory, and credit rating. Three decision trees are built. The decrease in RSS for each variable is:</p>
+<p>\(\text{VIF}_2=238.02/79.14=3.008\)（<a href="ch05.html#s3">第 5 章 5.3 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>49</strong>：\(n-1=50-1\)；樣本標準差 2.204 平方後乘它是 \(x_2\) 的 TSS。</li>
+<li><strong>48</strong>：輔助迴歸 \(x_2\) 對 \(x_1\) 的殘差自由度 \(50-2\)；標準誤 1.284 平方後乘它是 RSS。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>兩個自由度不同（49 與 48），不能直接用 \((2.204/1.284)^2=2.95\)。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch05.html">第 5 章 線性迴歸：模型診斷</a></p></div></div></article><article class="exam-q" id="q17" data-key="D" data-ch="16"><div class="ex-head"><span class="ex-tag">第 17 題</span><span class="q-state"></span></div><div class="prompt"><p>A model for insurance rating is built using decision trees with bagging. There are three rating variables under consideration: previous experience, territory, and credit rating. Three decision trees are built. The decrease in RSS for each variable is:</p>
 <table>
 <thead>
 <tr>
@@ -512,7 +545,10 @@ MARITAL STATUS (single, married)</p>
 <p>(D) 55</p>
 <p>(E) 56</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>bagging 建了 3 棵樹，各變數在各樹造成的 RSS 下降見表。把最重要的「過去經驗」的重要性定為 100，求「地區」的變數重要性。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>bagging 的變數重要性＝該變數在所有樹的 RSS 下降平均（加總也一樣，比例相同）。</p>
-<p>過去經驗平均 \((372+249+330)/3=317\)；地區平均 \((165+185+172)/3=174\)。相對重要性 \(100\times174/317=54.9\)（<a href="ch16.html#s5">第 16 章 16.5 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q18" data-key="A" data-ch="1,17"><div class="ex-head"><span class="ex-tag">第 18 題</span><span class="q-state"></span></div><div class="prompt"><p>An insurance company is studying its field force, the agents that sell its products. There are many factors that may characterize agents: age, sex, number of years at the company, number of years of experience as an agent, annual production, region, etc. The insurance company would like to summarize all of these characteristics into a small number of variables.</p>
+<p>過去經驗平均 \((372+249+330)/3=317\)；地區平均 \((165+185+172)/3=174\)。相對重要性 \(100\times174/317=54.9\)（<a href="ch16.html#s5">第 16 章 16.5 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>372、249、330</strong>：過去經驗在三棵樹的 RSS 下降；<strong>165、185、172</strong>：地區的。</li>
+<li><strong>100</strong>：題目把最重要變數的重要性定為 100，其他變數按比例換算。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q18" data-key="A" data-ch="1,17"><div class="ex-head"><span class="ex-tag">第 18 題</span><span class="q-state"></span></div><div class="prompt"><p>An insurance company is studying its field force, the agents that sell its products. There are many factors that may characterize agents: age, sex, number of years at the company, number of years of experience as an agent, annual production, region, etc. The insurance company would like to summarize all of these characteristics into a small number of variables.</p>
 <p>Determine which of the following characteristics of statistical learning that this study has.</p>
 <div class="items">
 <p>I. Classification setting</p>
@@ -586,7 +622,10 @@ MARITAL STATUS (single, married)</p>
 <li>II：左 4 筆 Yes 1 筆，Gini \(=2\cdot\tfrac14\cdot\tfrac34=0.375\)；右 5 筆 Yes 4 筆，Gini \(=2\cdot\tfrac45\cdot\tfrac15=0.32\)。加權 \(\tfrac49(0.375)+\tfrac59(0.32)=0.344\)。</li>
 <li>III：左 5 筆 Yes 2 筆，Gini \(0.48\)；右 4 筆 Yes 3 筆，Gini \(0.375\)。加權 \(\tfrac59(0.48)+\tfrac49(0.375)=0.433\)。</li>
 </ul>
-<p>II 最小（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q21" data-key="E" data-ch="6"><div class="ex-head"><span class="ex-tag">第 21 題</span><span class="q-state"></span></div><div class="prompt"><p>For cross-validation, determine which of the following are advantages of \(k\)-fold cross-validation with \(k&lt;n\) over LOOCV.</p>
+<p>II 最小（<a href="ch16.html#s1">第 16 章 16.1 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>4/9、5/9</strong>：切點兩邊的筆數比例（共 9 筆）。</li>
+<li><strong>\(\hat p\)</strong>：每邊 Yes 的比例，例如 II 的左邊 4 筆中 Yes 1 筆。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch16.html">第 16 章 決策樹與集成學習</a></p></div></div></article><article class="exam-q" id="q21" data-key="E" data-ch="6"><div class="ex-head"><span class="ex-tag">第 21 題</span><span class="q-state"></span></div><div class="prompt"><p>For cross-validation, determine which of the following are advantages of \(k\)-fold cross-validation with \(k&lt;n\) over LOOCV.</p>
 <div class="items">
 <p>I. \(k\)-fold cross-validation does not overestimate the test error rate as much as LOOCV.</p>
 <p>II. \(k\)-fold cross-validation has lower bias than LOOCV.</p>
@@ -611,7 +650,10 @@ MARITAL STATUS (single, married)</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>3 筆二維資料 \((1,0.4)\)、\((0,0.4)\)、\((-1,-0.8)\)。某主成分負荷量為 \((0.836,0.549)\)。求它的變異解釋比例（PVE）。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>第一步，確認已置中：兩欄平均都是 0，所以變異數就是平方和除以 \(n\)（分子分母的 \(1/n\) 會相消）。</p>
 <p>第二步，總變異 \(=\sum_{i,j}x_{ij}^2=1+0+1+0.16+0.16+0.64=2.96\)。</p>
 <p>第三步，分數 \(z_i=0.836x_{i1}+0.549x_{i2}\)：\(1.0556\)、\(0.2196\)、\(-1.2752\)，平方和 \(2.7887\)。</p>
-<p>第四步，\(\text{PVE}=2.7887/2.96=0.942\)（<a href="ch17.html#s5">第 17 章 17.5 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch17.html">第 17 章 主成分分析：把多變數資料投影到少數方向</a></p></div></div></article><article class="exam-q" id="q23" data-key="C" data-ch="19"><div class="ex-head"><span class="ex-tag">第 23 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following are drawbacks of regression models for time series that fit trends in time.</p>
+<p>第四步，\(\text{PVE}=2.7887/2.96=0.942\)（<a href="ch17.html#s5">第 17 章 17.5 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2.96</strong>：所有座標的平方和 \(1^2+0^2+(-1)^2+0.4^2+0.4^2+(-0.8)^2\)；資料已置中，平方和就是總變異。</li>
+<li><strong>0.836、0.549</strong>：題目給的負荷量，乘上每筆資料的兩個座標得到分數。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch17.html">第 17 章 主成分分析：把多變數資料投影到少數方向</a></p></div></div></article><article class="exam-q" id="q23" data-key="C" data-ch="19"><div class="ex-head"><span class="ex-tag">第 23 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following are drawbacks of regression models for time series that fit trends in time.</p>
 <div class="items">
 <p>I. Too much weight is placed on early observations.</p>
 <p>II. Seasonal patterns cannot be incorporated.</p>
@@ -643,7 +685,10 @@ MARITAL STATUS (single, married)</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>4 筆資料、一個解釋變數加截距，殘差與帽子矩陣見上，\(\hat\sigma^2=14.1\)。求第 3 筆的 Cook 距離。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Cook 距離 \(D_i=\dfrac{e_i^2}{(p+1)s^2}\cdot\dfrac{h_{ii}}{(1-h_{ii})^2}\)，前半是「殘差多大」，後半是「槓桿多高」。</p>
 <p>\(h_{33}=0.7\)（對角線第 3 個），\(p+1=2\)（也可由對角線和 \(0.3+0.7+0.7+0.3=2\) 驗證）。</p>
 <p>\[D_3=\frac{(-2.1)^2}{2(14.1)}\cdot\frac{0.7}{0.3^2}=0.15638\times7.778=1.216\]</p>
-<p>（<a href="ch05.html#s2">第 5 章 5.2 節</a>）</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch05.html">第 5 章 線性迴歸：模型診斷</a></p></div></div></article><article class="exam-q" id="q25" data-key="C" data-ch="11,13"><div class="ex-head"><span class="ex-tag">第 25 題</span><span class="q-state"></span></div><div class="prompt"><p>A Poisson regression model is of the form</p>
+<p>（<a href="ch05.html#s2">第 5 章 5.2 節</a>）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−2.1</strong>：第 3 筆的殘差；<strong>0.7</strong>：帽子矩陣第 (3,3) 元素 \(h_{33}\)；<strong>0.3</strong>：\(1-h_{33}\)。</li>
+<li><strong>14.1</strong>：\(\hat\sigma^2\)；<strong>2</strong>：\(p+1\)，一個解釋變數加截距（帽子矩陣的跡也是 2）。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch05.html">第 5 章 線性迴歸：模型診斷</a></p></div></div></article><article class="exam-q" id="q25" data-key="C" data-ch="11,13"><div class="ex-head"><span class="ex-tag">第 25 題</span><span class="q-state"></span></div><div class="prompt"><p>A Poisson regression model is of the form</p>
 <p>\[g(\mu)=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}\]</p>
 <p>and uses the log link.</p>
 <p>The fitted values of \(\boldsymbol\beta\) are (0.15, 0.04, 0.12).</p>
@@ -654,7 +699,10 @@ MARITAL STATUS (single, married)</p>
 <p>(C) 1.2</p>
 <p>(D) 1.3</p>
 <p>(E) 1.4</p>
-</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>對數連結的卜瓦松迴歸，\(\mathbf b=(0.15,0.04,0.12)\)。求 \(x_1=1\)、\(x_2=0\) 時的配適平均。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.15+0.04(1)+0.12(0)=0.19\)，反連結 \(\mu=e^{0.19}=1.209\)（<a href="ch11.html#s1">第 11 章 11.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch11.html">第 11 章 廣義線性模型：分配、連結與估計</a>、<a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q26" data-key="D" data-ch="1"><div class="ex-head"><span class="ex-tag">第 26 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following methods may be used in a classification setting.</p>
+</div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>對數連結的卜瓦松迴歸，\(\mathbf b=(0.15,0.04,0.12)\)。求 \(x_1=1\)、\(x_2=0\) 時的配適平均。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.15+0.04(1)+0.12(0)=0.19\)，反連結 \(\mu=e^{0.19}=1.209\)（<a href="ch11.html#s1">第 11 章 11.1 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.15、0.04、0.12</strong>：\(b_0,b_1,b_2\)；代入 \(x_1=1\)、\(x_2=0\)。</li>
+<li><strong>e 次方</strong>：log 連結的反函數。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch11.html">第 11 章 廣義線性模型：分配、連結與估計</a>、<a href="ch13.html">第 13 章 計數反應：暴險量、過度離散與零件數</a></p></div></div></article><article class="exam-q" id="q26" data-key="D" data-ch="1"><div class="ex-head"><span class="ex-tag">第 26 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following methods may be used in a classification setting.</p>
 <div class="items">
 <p>I. Logistic regression</p>
 <p>II. K-nearest neighbors</p>
@@ -726,7 +774,10 @@ MARITAL STATUS (single, married)</p>
 <li>\(X=37\)：39、43、30（距離 2、6、7）→ 2、1、2，預測 2，對。</li>
 <li>\(X=50\)：45、43、39 → 2、1、2，預測 2，對。</li>
 </ul>
-<p>全部正確，錯誤率 0（<a href="ch15.html">第 15 章</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch15.html">第 15 章 K 最近鄰：從最佳分類到局部預測</a></p></div></div></article><article class="exam-q" id="q28" data-key="C" data-ch="14"><div class="ex-head"><span class="ex-tag">第 28 題</span><span class="q-state"></span></div><div class="prompt"><p>A binomial generalized linear model for the probability of a claim has an intercept and the following variables:</p>
+<p>全部正確，錯誤率 0（<a href="ch15.html">第 15 章</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>距離</strong>：一維資料直接相減取絕對值，例如 15 到 10 是 5。</li>
+<li><strong>K＝3</strong>：取最近 3 個訓練點的多數類別。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch15.html">第 15 章 K 最近鄰：從最佳分類到局部預測</a></p></div></div></article><article class="exam-q" id="q28" data-key="C" data-ch="14"><div class="ex-head"><span class="ex-tag">第 28 題</span><span class="q-state"></span></div><div class="prompt"><p>A binomial generalized linear model for the probability of a claim has an intercept and the following variables:</p>
 <div class="items">
 <p>(i) Deductible: can be 250, 500, or 1000.</p>
 <p>(ii) Gender: can be male or female.</p>
@@ -743,7 +794,10 @@ MARITAL STATUS (single, married)</p>
 <p>(E) 285</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>二項 GLM，有截距，自負額 3 級、性別 2 級、年齡層 5 級（皆為類別），85 筆資料，AIC 為 261.53。求 BIC。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>AIC 與 BIC 只差懲罰項：AIC \(=-2\ln L+2k\)，BIC \(=-2\ln L+k\ln n\)。</p>
 <p>第一步，數參數：截距 1、自負額 2、性別 1、年齡 4，\(k=8\)。</p>
-<p>第二步，\(\text{BIC}=261.53-2(8)+8\ln85=261.53-16+35.54=281.07\)（<a href="ch14.html#s4">第 14 章 14.4 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q29" data-key="A" data-ch="21"><div class="ex-head"><span class="ex-tag">第 29 題</span><span class="q-state"></span></div><div class="prompt"><p>You are given the time series</p>
+<p>第二步，\(\text{BIC}=261.53-2(8)+8\ln85=261.53-16+35.54=281.07\)（<a href="ch14.html#s4">第 14 章 14.4 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>261.53</strong>：題目給的 AIC；<strong>8</strong>：截距 1 ＋ 自負額 \(3-1\) ＋ 性別 \(2-1\) ＋ 年齡 \(5-1\)。</li>
+<li><strong>2×8</strong>：AIC 的懲罰，扣掉；<strong>ln 85</strong>：BIC 每個參數罰 \(\ln n\)。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q29" data-key="A" data-ch="21"><div class="ex-head"><span class="ex-tag">第 29 題</span><span class="q-state"></span></div><div class="prompt"><p>You are given the time series</p>
 <p>\[y_2=105,\quad y_3=109,\quad y_4=122,\quad y_5=104\]</p>
 <p>Exponential smoothing with smoothing parameter \(w=0.4\) is performed on this series. The resulting value of \(\hat s_5\) is 108.78.</p>
 <p>Determine \(\hat s_1\).</p>
@@ -756,7 +810,11 @@ MARITAL STATUS (single, married)</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>指數平滑，\(w=0.4\)（舊平滑值的權重）。已知 \(y_2,\ldots,y_5\) 與 \(\hat s_5=108.78\)，反推 \(\hat s_1\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>遞迴式 \(\hat s_t=(1-w)y_t+w\hat s_{t-1}\) 展開四次：</p>
 <p>\[\hat s_5=0.6y_5+0.6(0.4)y_4+0.6(0.4)^2y_3+0.6(0.4)^3y_2+0.4^4\hat s_1\]</p>
 <p>代入：\(108.78=0.6(104)+0.24(122)+0.096(109)+0.0384(105)+0.0256\,\hat s_1=106.176+0.0256\,\hat s_1\)。</p>
-<p>所以 \(\hat s_1=2.604/0.0256=101.7\)（<a href="ch21.html#s3">第 21 章 21.3 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>講義的 \(w\) 是<strong>舊值</strong>的權重，新觀察值的權重是 \(1-w=0.6\)。弄反的話整個展開式都會錯。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch21.html">第 21 章 預測模型：平滑、季節、單根與波動</a></p></div></div></article><article class="exam-q" id="q30" data-key="D" data-ch="18"><div class="ex-head"><span class="ex-tag">第 30 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding K-means clustering is/are true.</p>
+<p>所以 \(\hat s_1=2.604/0.0256=101.7\)（<a href="ch21.html#s3">第 21 章 21.3 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6、0.4</strong>：\(w=0.4\) 是舊平滑值的權重，新觀察的權重 \(1-w=0.6\)。</li>
+<li><strong>0.24、0.096、0.0384</strong>：\(0.6\times0.4\)、\(0.6\times0.4^2\)、\(0.6\times0.4^3\)，越舊的觀察權重越小。</li>
+<li><strong>0.0256</strong>：\(0.4^4\)，\(\hat s_1\) 被乘了四次 w。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>講義的 \(w\) 是<strong>舊值</strong>的權重，新觀察值的權重是 \(1-w=0.6\)。弄反的話整個展開式都會錯。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch21.html">第 21 章 預測模型：平滑、季節、單根與波動</a></p></div></div></article><article class="exam-q" id="q30" data-key="D" data-ch="18"><div class="ex-head"><span class="ex-tag">第 30 題</span><span class="q-state"></span></div><div class="prompt"><p>Determine which of the following statements regarding K-means clustering is/are true.</p>
 <div class="items">
 <p>I. Clusters are selected to maximize the sum of the distances between points of different clusters.</p>
 <p>II. A simple algorithm finds a local optimum.</p>
@@ -830,7 +888,10 @@ MARITAL STATUS (single, married)</p>
 <p>(E) 14.87</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>伽瑪 GLM，8 筆配適結果見表，離散參數 \(\phi=1.4\)。求 Pearson 卡方統計量。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>伽瑪的變異數 \(\operatorname{Var}(Y)=\phi\mu^2\)，Pearson 卡方 \(=\sum\dfrac{(y_i-\hat\mu_i)^2}{\phi\hat\mu_i^2}\)：</p>
 <p>\[\frac{1}{1.4}\left(\frac{4}{9}+\frac{64}{225}+\frac{4}{100}+\frac{36}{25}+\frac{25}{324}+\frac{25}{100}+\frac{9}{400}+\frac{4}{324}\right)=\frac{2.5709}{1.4}=1.836\]</p>
-<p>（<a href="ch14.html#s1">第 14 章 14.1 節</a>）</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>伽瑪的變異數函數是 \(\mu^2\)，不是 \(\mu\)；用 \(\mu\) 會得到大得多的數。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q32" data-key="C" data-ch="18"><div class="ex-head"><span class="ex-tag">第 32 題</span><span class="q-state"></span></div><div class="prompt"><p>K-means clustering is performed on the following six observations:</p>
+<p>（<a href="ch14.html#s1">第 14 章 14.1 節</a>）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.4</strong>：離散參數 φ；伽瑪的變異數是 \(\phi\mu^2\)。</li>
+<li><strong>4/9</strong>：第 1 筆 \((5-3)^2/3^2\)，其餘依表格同理。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>伽瑪的變異數函數是 \(\mu^2\)，不是 \(\mu\)；用 \(\mu\) 會得到大得多的數。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch14.html">第 14 章 廣義線性模型：如何判斷配適及選模</a></p></div></div></article><article class="exam-q" id="q32" data-key="C" data-ch="18"><div class="ex-head"><span class="ex-tag">第 32 題</span><span class="q-state"></span></div><div class="prompt"><p>K-means clustering is performed on the following six observations:</p>
 <p>\[(5,15)\quad(6,11)\quad(7,10)\quad(5,18)\quad(6,14)\quad(7,7)\]</p>
 <p>The observations are to be grouped into two clusters. Initially, the first three points are grouped into one cluster and the last three points into the other cluster.</p>
 <p>Determine the number of points that move between clusters in the first iteration of the algorithm.</p>
@@ -874,7 +935,10 @@ MARITAL STATUS (single, married)</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Tweedie 分配，已知兩組平均與變異數，求 \(\mathbf E[Y_3]=2.5\) 時的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Tweedie 的變異數是平均的冪次：\(\operatorname{Var}(Y)=a\mu^p\)。兩個未知數、兩組資料，取對數變成線性方程：</p>
 <p>\[\ln7.0711=\ln a+p\ln2,\qquad \ln12.9904=\ln a+p\ln3\]</p>
 <p>相減得 \(p=\dfrac{\ln(12.9904/7.0711)}{\ln1.5}=1.5\)，回代 \(a=7.0711/2^{1.5}=2.5\)。</p>
-<p>\(\operatorname{Var}(Y_3)=2.5(2.5^{1.5})=9.882\)（<a href="ch11.html#s1">第 11 章 11.1 節</a>）。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch11.html">第 11 章 廣義線性模型：分配、連結與估計</a></p></div></div></article><article class="exam-q" id="q35" data-key="C" data-ch="8"><div class="ex-head"><span class="ex-tag">第 35 題</span><span class="q-state"></span></div><div class="prompt"><p>For a set of data with 40 observations, 2 predictors (\(X_1\) and \(X_2\)), and one response (\(Y\)), the residual sum of squares has been calculated for several different estimates of a linear model with no intercept. Only integer values from 1 to 5 were considered for estimates of \(\beta_1\) and \(\beta_2\).</p>
+<p>\(\operatorname{Var}(Y_3)=2.5(2.5^{1.5})=9.882\)（<a href="ch11.html#s1">第 11 章 11.1 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>7.0711、12.9904</strong>：\(\mu=2\)、3 時的變異數；兩個未知數 a、p，兩條方程式。</li>
+<li><strong>1.5</strong>：\(\ln(12.9904/7.0711)/\ln(3/2)\)；<strong>2.5</strong>：\(a=7.0711/2^{1.5}\)。</li>
+</ul></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch11.html">第 11 章 廣義線性模型：分配、連結與估計</a></p></div></div></article><article class="exam-q" id="q35" data-key="C" data-ch="8"><div class="ex-head"><span class="ex-tag">第 35 題</span><span class="q-state"></span></div><div class="prompt"><p>For a set of data with 40 observations, 2 predictors (\(X_1\) and \(X_2\)), and one response (\(Y\)), the residual sum of squares has been calculated for several different estimates of a linear model with no intercept. Only integer values from 1 to 5 were considered for estimates of \(\beta_1\) and \(\beta_2\).</p>
 <p>The grid below shows the residual sum of squares for every combination of the parameter estimates, after standardization:</p>
 <table>
 <thead>
@@ -943,4 +1007,7 @@ MARITAL STATUS (single, married)</p>
 </div></div><div class="exam-sol" hidden><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>無截距的兩變數模型，\(\beta_1,\beta_2\) 只考慮 1～5 的整數，各組合的 RSS 見表。用預算形式的脊迴歸（\(\beta_1^2+\beta_2^2\le25\)），求 \(\hat\beta_1^R/\hat\beta_2^R\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>脊迴歸的預算形式：在 \(\beta_1^2+\beta_2^2\le s\) 的範圍內，挑 RSS 最小的組合。</p>
 <p>第一步，劃出可行範圍：任一係數為 5 時平方和至少 \(25+1=26\)，不行；\((4,4)\) 是 32，不行；\((4,3)\) 與 \((3,4)\) 剛好 25，可以。</p>
 <p>第二步，在可行格子裡找最小 RSS：\((4,3)\) 的 60.5 最小（\((4,2)\) 65.1、\((3,3)\) 81.6 次之）。全表最小的 23.7 在 \((5,2)\)，但不在預算內。</p>
-<p>所以 \(\hat\beta_1^R/\hat\beta_2^R=4/3=1.33\)（<a href="ch08.html#s1">第 8 章 8.1 節</a>）。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>脊迴歸的限制是<strong>平方和</strong>；lasso 才是絕對值和 \(|\beta_1|+|\beta_2|\le s\)，兩者可行範圍不同。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch08.html">第 8 章 線性迴歸：收縮與降維</a></p></div></div></article></section><div class="navfoot"><a href="exams.html">← 練習測驗列表</a><a href="exam4.html">練習測驗 4 →</a></div></main></body></html>
+<p>所以 \(\hat\beta_1^R/\hat\beta_2^R=4/3=1.33\)（<a href="ch08.html#s1">第 8 章 8.1 節</a>）。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>25</strong>：預算 s，可行的組合要 \(\beta_1^2+\beta_2^2\le25\)。</li>
+<li><strong>60.5</strong>：表中 (4,3) 格的 RSS，是可行格子裡最小的。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯</div><p>脊迴歸的限制是<strong>平方和</strong>；lasso 才是絕對值和 \(|\beta_1|+|\beta_2|\le s\)，兩者可行範圍不同。</p></div><div class="sol-part 章節"><div class="sol-t">對應章節</div><p><a href="ch08.html">第 8 章 線性迴歸：收縮與降維</a></p></div></div></article></section><div class="navfoot"><a href="exams.html">← 練習測驗列表</a><a href="exam4.html">練習測驗 4 →</a></div></main></body></html>

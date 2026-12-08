@@ -159,7 +159,10 @@
 </tbody>
 </table>
 <p>Calculate the probability that a preferred driver who drives 10,000 miles submits at least 1 claim.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>理賠次數的 GLM：Poisson、log 連結；截距 −1.512、評等類別優體 −0.301（標準為基準）、里程（千英里）0.020。求一年開 10,000 英里的優體駕駛人至少提出 1 次理賠的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1807</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-1.512-0.301+0.020(10)=-1.613\)，\(\mu=e^{-1.613}=0.199289\)。</p>
-<p>\(\Pr(Y\ge1)=1-e^{-0.199289}=1-0.819313=0.1807\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>里程單位是千英里，代 10 不是 10,000。</p></div></div></article><article class="exercise" id="q13-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.3 題</b><small>・講義 p.230・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:41] A Poisson regression model with log link is used to estimate the number of diabetes deaths. The parameter estimates for the model are:</p>
+<p>\(\Pr(Y\ge1)=1-e^{-0.199289}=1-0.819313=0.1807\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.512、−0.301</strong>：截距與優體；<strong>0.020×10</strong>：里程以千英里計。</li>
+<li><strong>1−e^{−μ}</strong>：至少 1 次是 1 減去 0 次的機率。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>里程單位是千英里，代 10 不是 10,000。</p></div></div></article><article class="exercise" id="q13-3"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.3 題</b><small>・講義 p.230・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S16:41] A Poisson regression model with log link is used to estimate the number of diabetes deaths. The parameter estimates for the model are:</p>
 <table>
 <thead>
 <tr>
@@ -230,7 +233,10 @@
 <p>(E) 至少 9</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-15.000-1.200+0.15(25)+0.004(25^2)+0.012(25)=-15-1.2+3.75+2.5+0.3=-9.65\)。</p>
-<p>每人 \(e^{-9.65}=0.000064426\)，100,000 人：6.44。</p></div></div></article><article class="exercise" id="q13-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.5 題</b><small>・講義 p.231・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S17:37] Let \(Y_1,\ldots,Y_n\) be independent Poisson random variables, each with respective mean \(\mu_i\) for \(i=1,2,\ldots,n\), where \(\ln\mu_i=\alpha\) for \(i=1,2,\ldots,m\) and \(\ln\mu_i=\beta\) for \(i=m+1,m+2,\ldots,n\).</p>
+<p>每人 \(e^{-9.65}=0.000064426\)，100,000 人：6.44。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−15、−1.2</strong>：截距與女性；<strong>0.15×25、0.004×25²</strong>：年齡與年齡平方；<strong>0.012×25</strong>：年齡×女性。</li>
+<li><strong>100,000</strong>：人數，乘上每人的期望值。</li>
+</ul></div></div></article><article class="exercise" id="q13-5"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.5 題</b><small>・講義 p.231・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S17:37] Let \(Y_1,\ldots,Y_n\) be independent Poisson random variables, each with respective mean \(\mu_i\) for \(i=1,2,\ldots,n\), where \(\ln\mu_i=\alpha\) for \(i=1,2,\ldots,m\) and \(\ln\mu_i=\beta\) for \(i=m+1,m+2,\ldots,n\).</p>
 <p>The claims experience for a portfolio of insurance policies with \(m=50\) and \(n=100\) is: \(\sum_{i=1}^{50}y_i=563\) and \(\sum_{i=51}^{100}y_i=1{,}261\).</p>
 <p>Denote by \(\hat\alpha\) and \(\hat\beta\) the maximum likelihood estimates of \(\alpha\) and \(\beta\) respectively.</p>
 <p>Calculate the ratio \(\hat\alpha/\hat\beta\).</p>
@@ -248,7 +254,9 @@
 <p>(E) 至少 1.00</p>
 </div>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>每組只有一個參數，Poisson 平均的 MLE 是樣本平均：第一組 \(563/50=11.26\)，第二組 \(1261/50=25.22\)。</p>
-<p>MLE 具有不變性，\(\hat\alpha=\ln11.26=2.4213\)、\(\hat\beta=\ln25.22=3.2277\)。比值 \(0.7502\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>問的是 \(\ln\) 尺度的參數比，不是平均數的比（\(11.26/25.22=0.446\) 會選 (B)）。</p></div></div></article><article class="exercise" id="q13-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.7 題</b><small>・講義 p.232・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model for claim counts uses a Poisson distribution. You are given:</p>
+<p>MLE 具有不變性，\(\hat\alpha=\ln11.26=2.4213\)、\(\hat\beta=\ln25.22=3.2277\)。比值 \(0.7502\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>563、1261、50</strong>：兩組的總和與筆數，平均 11.26、25.22；log 連結，參數是平均取對數。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>問的是 \(\ln\) 尺度的參數比，不是平均數的比（\(11.26/25.22=0.446\) 會選 (B)）。</p></div></div></article><article class="exercise" id="q13-7"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.7 題</b><small>・講義 p.232・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>A generalized linear model for claim counts uses a Poisson distribution. You are given:</p>
 <div class="items">
 <p>(i) The link function is log.</p>
 <p>(ii) The output of the model is</p>
@@ -303,7 +311,10 @@
 <p>(A) 0.09　(B) 0.11　(C) 0.13　(D) 0.15　(E) 0.17</p>
 </div></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>交互作用是「男性×單身」，只對單身男性有效；已婚男性不加。</p>
 <p>\(\eta=-0.73+0.07-0.04=-0.70\)，\(\mu=0.496585\)。</p>
-<p>\(\Pr(0)+\Pr(1)=e^{-\mu}(1+\mu)=0.608605\times1.496585=0.910830\)；2 次以上：\(0.0892\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC13-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson regression with a log link has coefficient 0.1 for a continuous predictor \(x\).</p>
+<p>\(\Pr(0)+\Pr(1)=e^{-\mu}(1+\mu)=0.608605\times1.496585=0.910830\)；2 次以上：\(0.0892\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.73、0.07、−0.04</strong>：截距、男性、地區 D；已婚所以「單身」與交互作用都是 0。</li>
+<li><strong>e^{−μ}(1＋μ)</strong>：0 次與 1 次的機率和，1 減它是 2 次以上。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（9 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC13-1-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-1</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson regression with a log link has coefficient 0.1 for a continuous predictor \(x\).</p>
 <p>Calculate the percentage change in the expected count when \(x\) increases by 2, holding other predictors fixed.</p>
 <div class="opts">
 <p>(A) 20.0% increase</p>
@@ -312,7 +323,9 @@
 <p>(D) 18.1% increase</p>
 <p>(E) 2.0% increase</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>log 連結的 Poisson 迴歸中連續變數 \(x\) 的係數是 0.1。\(x\) 增加 2，期望次數變化幾 %？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>期望次數乘上 \(e^{0.1\times2}=e^{0.2}=1.2214\)，增加 22.1%。</p>
-<p>(A) 是 \(2\times0.1\) 的近似；(C) 是只增加 1 單位的 \(e^{0.1}\)；(D) 是 \(1-e^{-0.2}\)。</p></div></div></article><article class="exercise concept-q" id="qC13-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson GLM with a log link models claim counts for groups of different sizes, with \(\ln(\text{exposure})\) included as an offset.</p>
+<p>(A) 是 \(2\times0.1\) 的近似；(C) 是只增加 1 單位的 \(e^{0.1}\)；(D) 是 \(1-e^{-0.2}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.1×2</strong>：係數乘 x 的增加量；期望次數相乘 \(e^{0.2}\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-1-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-2</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson GLM with a log link models claim counts for groups of different sizes, with \(\ln(\text{exposure})\) included as an offset.</p>
 <p>Determine which statement about the offset is correct.</p>
 <div class="opts">
 <p>(A) Its coefficient is fixed at 1 and is not estimated</p>
@@ -330,7 +343,9 @@
 <p>(D) 48.00</p>
 <p>(E) 0.271</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>log 連結、偏移項為 ln(人數) 的 Poisson GLM。某 50 人群組的線性預測式（不含偏移項）是 −2。求該群組的期望理賠次數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\ln\mu=\ln50-2=1.912\)，\(\mu=e^{1.912}=50e^{-2}=6.767\)。</p>
-<p>(A) 是每人的頻率；(B) 是含偏移項的 \(\eta\) 本身，忘了取指數；(D) 是 \(50-2\)。</p></div></div></article><article class="exercise concept-q" id="qC13-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An intercept-only Poisson GLM with a log link is fitted to the observations 3, 0, 2, 5.</p>
+<p>(A) 是每人的頻率；(B) 是含偏移項的 \(\eta\) 本身，忘了取指數；(D) 是 \(50-2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>ln 50</strong>：偏移項，50 人是暴險量；<strong>−2</strong>：不含偏移項的線性預測式。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-1-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-4</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An intercept-only Poisson GLM with a log link is fitted to the observations 3, 0, 2, 5.</p>
 <p>Calculate the maximum likelihood estimate of the intercept.</p>
 <div class="opts">
 <p>(A) 0.916</p>
@@ -339,7 +354,9 @@
 <p>(D) 0.398</p>
 <p>(E) 12.18</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>只有截距的 Poisson GLM（log 連結）配適觀察值 3、0、2、5，求截距的 MLE。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>Poisson 平均的 MLE 是樣本平均 2.5。log 連結下截距 \(=\ln2.5=0.916\)。</p>
-<p>(B) 是平均數本身；(E) 是 \(e^{2.5}\)。</p></div></div></article><article class="exercise concept-q" id="qC13-1-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-5</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a Poisson GLM with a log link, the fitted mean for a policy is 1.</p>
+<p>(B) 是平均數本身；(E) 是 \(e^{2.5}\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3、0、2、5</strong>：觀察值，平均 2.5；log 連結，截距是平均取對數。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-1-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-5</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>For a Poisson GLM with a log link, the fitted mean for a policy is 1.</p>
 <p>Calculate the probability that the policy has 2 or more claims.</p>
 <div class="opts">
 <p>(A) 0.368</p>
@@ -348,7 +365,9 @@
 <p>(D) 0.264</p>
 <p>(E) 0.080</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson GLM（log 連結）中某保單的配適平均是 1。求 2 次以上理賠的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(1-\Pr(0)-\Pr(1)=1-e^{-1}(1+1)=1-0.7358=0.264\)。</p>
-<p>(B) 是至少 1 次；(A) 是 0 次（也是 1 次）的機率；(C) 是恰好 2 次。</p></div></div></article><article class="exercise concept-q" id="qC13-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about Poisson regression is/are true.</p>
+<p>(B) 是至少 1 次；(A) 是 0 次（也是 1 次）的機率；(C) 是恰好 2 次。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1</strong>：配適平均 μ；<strong>e^{−1}(1＋1)</strong>：0 次與 1 次的機率和。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-1-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-6</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements about Poisson regression is/are true.</p>
 <div class="items">
 <p>I. The variance of each response equals its mean.</p>
 <p>II. The canonical link is the log link.</p>
@@ -383,7 +402,9 @@
 <p>(D) 0.741</p>
 <p>(E) 0.400</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>log 連結的 Poisson GLM：截距 −1.0、男性 0.2、都市 0.3、男性×都市 0.1（女性、鄉村為基準）。求都市男性的期望次數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-1+0.2+0.3+0.1=-0.4\)，\(\mu=e^{-0.4}=0.670\)。</p>
-<p>(B) 漏了交互作用（\(e^{-0.5}\)）；(C) 只加了都市（\(e^{-0.6}\)）；(E) 是 \(-\eta\)。</p></div></div></article><article class="exercise concept-q" id="qC13-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-9</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An analyst wants to model claim frequency for groups of very different sizes. Determine the best reason to fit a Poisson GLM to the counts with a \(\ln(\text{exposure})\) offset, rather than a normal linear regression on claims per unit of exposure.</p>
+<p>(B) 漏了交互作用（\(e^{-0.5}\)）；(C) 只加了都市（\(e^{-0.6}\)）；(E) 是 \(-\eta\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.0、0.2、0.3、0.1</strong>：截距、男性、都市、男性×都市；都市男性四項都有。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-1-9"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.1-9</b><small>仿 SOA 樣題・<a href="#s1">回到本節開頭</a></small></div><div class="prompt"><p>An analyst wants to model claim frequency for groups of very different sizes. Determine the best reason to fit a Poisson GLM to the counts with a \(\ln(\text{exposure})\) offset, rather than a normal linear regression on claims per unit of exposure.</p>
 <div class="opts">
 <p>(A) The normal regression cannot include categorical predictors</p>
 <p>(B) The Poisson model keeps integer counts and automatically gives more weight to larger groups</p>
@@ -463,7 +484,10 @@
 <p>Calculate the estimated overdispersion parameter \(\phi\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson 迴歸 \(\ln\mu_i=\beta_0+\beta_1x_i\)，4 筆觀察的實際值與配適值：</p>
 <p>求過度離散參數 \(\phi\) 的估計值。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.0845</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\[\sum\frac{(y_i-\hat\mu_i)^2}{\hat\mu_i}=\frac{0.0699^2}{1.0699}+\frac{0.3008^2}{2.3008}+\frac{0.6261^2}{3.3739}+\frac{0.2553^2}{7.2553}=0.00457+0.03933+0.11619+0.00898=0.16906 .\]
-\(n=4\)，參數 2 個，\(\hat\phi=0.16906/2=0.0845\)。小於 1，是離散不足。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC13-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson GLM with an intercept and one predictor is fitted to 5 observations:</p>
+\(n=4\)，參數 2 個，\(\hat\phi=0.16906/2=0.0845\)。小於 1，是離散不足。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1、2、4、7</strong>：實際值；<strong>1.0699、…</strong>：配適值，也是 Poisson 的變異數。</li>
+<li><strong>4−2</strong>：筆數減參數數。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（6 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC13-2-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.2-1</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson GLM with an intercept and one predictor is fitted to 5 observations:</p>
 <table>
 <thead>
 <tr>
@@ -494,7 +518,9 @@
 <p>(D) 0.731</p>
 <p>(E) 1.097</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>截距加一個解釋變數的 Poisson GLM 配適 5 筆觀察（如表）。求過度離散參數 \(\phi\) 的 Pearson 估計值。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>各項 \(\frac{(y-\hat\mu)^2}{\hat\mu}\)：\(1\)、\(0.5\)、\(0.25\)、\(0.3333\)、\(0.1111\)，總和 \(2.1944\)。自由度 \(5-2=3\)，\(\hat\phi=0.731\)。</p>
-<p>(C) 沒除自由度；(A) 除以 5；(B) 除以 4；(E) 除以 2。</p></div></div></article><article class="exercise concept-q" id="qC13-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson GLM shows overdispersion, and the analyst refits it as a quasi-Poisson model with \(\mathrm{Var}(y_i)=\phi\mu_i\).</p>
+<p>(C) 沒除自由度；(A) 除以 5；(B) 除以 4；(E) 除以 2。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1、0.5、0.25、0.3333、0.1111</strong>：每筆的 \((y-\hat\mu)^2/\hat\mu\)；<strong>3</strong>：\(5-2\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-2-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.2-2</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>A Poisson GLM shows overdispersion, and the analyst refits it as a quasi-Poisson model with \(\mathrm{Var}(y_i)=\phi\mu_i\).</p>
 <p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. The estimated coefficients are unchanged.</p>
@@ -521,7 +547,9 @@
 <p>(D) 6.0</p>
 <p>(E) 12.0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>負二項 GLM 的配適平均 3、形狀參數 \(r=2\)，\(\mathrm{Var}=\mu+\mu^2/r\)。求變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(3+9/2=7.5\)。</p>
-<p>(A) 是 Poisson 的變異數；(C) 只算了 \(\mu^2/r\)；(E) 是 \(\mu+\mu^2\)。</p></div></div></article><article class="exercise concept-q" id="qC13-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Each policyholder's claim count is Poisson with mean \(\Lambda\), and \(\Lambda\) varies across policyholders according to a gamma distribution.</p>
+<p>(A) 是 Poisson 的變異數；(C) 只算了 \(\mu^2/r\)；(E) 是 \(\mu+\mu^2\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>3</strong>：μ；<strong>9/2</strong>：\(\mu^2/r\)，r＝2。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-2-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.2-4</b><small>仿 SOA 樣題・<a href="#s2">回到本節開頭</a></small></div><div class="prompt"><p>Each policyholder's claim count is Poisson with mean \(\Lambda\), and \(\Lambda\) varies across policyholders according to a gamma distribution.</p>
 <p>Determine the marginal distribution of the claim count.</p>
 <div class="opts">
 <p>(A) Negative binomial</p>
@@ -545,7 +573,9 @@
 <p>(D) 0.050</p>
 <p>(E) 0.080</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>Poisson GLM 中某係數的標準誤 0.05，Pearson 過度離散估計 \(\hat\phi=2.56\)。準 Poisson 下的標準誤是多少？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(0.05\times\sqrt{2.56}=0.05\times1.6=0.08\)。</p>
-<p>(C) 乘的是 \(\phi\)；(B) 除以 \(\sqrt\phi\)（講義的說法），方向錯了；(A) 除以 \(\phi\)。</p></div></div></article></div></section><section class="unit" id="s3"><h2>13.3 0 太多或太少：零膨脹與門檻模型</h2><h3>一、零膨脹模型</h3>
+<p>(C) 乘的是 \(\phi\)；(B) 除以 \(\sqrt\phi\)（講義的說法），方向錯了；(A) 除以 \(\phi\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.05</strong>：原本的標準誤；<strong>√2.56＝1.6</strong>：準 Poisson 的標準誤乘 \(\sqrt\phi\)。</li>
+</ul></div></div></article></div></section><section class="unit" id="s3"><h2>13.3 0 太多或太少：零膨脹與門檻模型</h2><h3>一、零膨脹模型</h3>
 <p><strong>想法</strong>：有一部分人「結構上」不會有任何理賠（例如保了但根本沒開車），其他人則照 Poisson 發生理賠。資料是兩個成分的混合：</p>
 <ul>
 <li>機率 \(\pi_i\)：恆為 0；</li>
@@ -619,7 +649,10 @@
 </div>
 <p>Calculate the probability of 1.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>只有截距的零膨脹 Poisson 迴歸：log 連結、截距 \(\beta_0=-0.3\)、0 的機率為 0.8。求 1 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.1350</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mu=e^{-0.3}=0.740818\)，\(e^{-\mu}=0.476752\)。</p>
 <p><strong>反推 \(\pi\)</strong>：\(0.8=\pi+(1-\pi)(0.476752)\)，\(\pi=\frac{0.8-0.476752}{1-0.476752}=0.617793\)。</p>
-<p><strong>1 的機率</strong>：\((1-\pi)\mu e^{-\mu}=0.382207\times0.740818\times0.476752=0.1350\)。</p></div></div></article><article class="exercise" id="q13-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.12 題</b><small>・講義 p.233・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a zero-inflated Poisson regression model:</p>
+<p><strong>1 的機率</strong>：\((1-\pi)\mu e^{-\mu}=0.382207\times0.740818\times0.476752=0.1350\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.3</strong>：截距，μ＝\(e^{-0.3}\)；<strong>0.8</strong>：0 的機率，反推零的權重 π。</li>
+<li><strong>(1−π)μe^{−μ}</strong>：只有 Poisson 成分會產生 1。</li>
+</ul></div></div></article><article class="exercise" id="q13-12"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.12 題</b><small>・講義 p.233・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a zero-inflated Poisson regression model:</p>
 <p>Response variable: \(Y\); Response distribution: Poisson; Link: log</p>
 <table>
 <thead>
@@ -650,10 +683,15 @@
 <p>A zero-inflated Poisson distribution is a mixture distribution. The component of the mixture that is the constant 0 has a weight of 0.4.</p>
 <p>Calculate the variance of \(Y\) for a female.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>零膨脹 Poisson 迴歸：log 連結，截距 −0.300、女性 −0.200（男性為基準）。恆為 0 的成分權重 0.4。求女性的 \(Y\) 的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.4522</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mu=e^{-0.5}=0.606531\)。</p>
 <p>\(\mathrm{Var}=(1-\pi)\mu+\mu^2\pi(1-\pi)=0.6(0.606531)+0.367879(0.4)(0.6)=0.363918+0.088291=0.4522\)。</p>
-<p>（平均數 \((1-\pi)\mu=0.3639\)，變異數比平均數大。）</p></div></div></article><article class="exercise" id="q13-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.13 題</b><small>・講義 p.233・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a hurdle model, the base distribution of the response is Poisson and a log link is selected. The model has two variables, \(x_1\) and \(x_2\), and an intercept. The estimated parameters are \(b_0=1.5\), \(b_1=0.4\), \(b_2=0.2\). The probability of 0 is 0.25.</p>
+<p>（平均數 \((1-\pi)\mu=0.3639\)，變異數比平均數大。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−0.300−0.200</strong>：女性的線性預測式；<strong>0.4</strong>：恆為 0 的權重 π。</li>
+</ul></div></div></article><article class="exercise" id="q13-13"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.13 題</b><small>・講義 p.233・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>For a hurdle model, the base distribution of the response is Poisson and a log link is selected. The model has two variables, \(x_1\) and \(x_2\), and an intercept. The estimated parameters are \(b_0=1.5\), \(b_1=0.4\), \(b_2=0.2\). The probability of 0 is 0.25.</p>
 <p>Calculate the fitted probability of 2 when \(x_1=0.5\) and \(x_2=0.7\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>門檻模型：基底分配是 Poisson、log 連結，兩個變數與截距，\(b_0=1.5\)、\(b_1=0.4\)、\(b_2=0.2\)。0 的機率是 0.25。求 \(x_1=0.5\)、\(x_2=0.7\) 時 2 的配適機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.02745</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=1.5+0.2+0.14=1.84\)，\(\mu=e^{1.84}=6.296538\)。</p>
 <p>\(k=\frac{1-0.25}{1-e^{-6.296538}}=\frac{0.75}{0.998158}=0.751385\)。</p>
-<p>\(\Pr(2)=k\,e^{-\mu}\frac{\mu^2}{2}=0.751385\times0.001842\times19.823=0.02745\)。</p></div></div></article><article class="exercise" id="q13-14"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.14 題</b><small>・講義 p.234・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given the following information for a fitted GLM:</p>
+<p>\(\Pr(2)=k\,e^{-\mu}\frac{\mu^2}{2}=0.751385\times0.001842\times19.823=0.02745\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.5＋0.4×0.5＋0.2×0.7</strong>：線性預測式 1.84；<strong>0.25</strong>：0 的機率。</li>
+<li><strong>k</strong>：\((1-0.25)/(1-e^{-\mu})\)，把截去 0 的 Poisson 放大到總和 0.75。</li>
+</ul></div></div></article><article class="exercise" id="q13-14"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.14 題</b><small>・講義 p.234・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>You are given the following information for a fitted GLM:</p>
 <p>Response variable: Claim count; Response distribution: Poisson; Link: log</p>
 <table>
 <thead>
@@ -694,11 +732,15 @@
 <p>The model is a hurdle model. For a preferred male driver, the probability of 0 claims is 0.8.</p>
 <p>Calculate the variance of the claim count from a preferred male driver.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM：理賠次數、Poisson、log 連結。截距 −1.135；性別 女 0、男 0.408；評等 標準 0、優體 −0.677。這是門檻模型，優體男性駕駛人 0 次理賠的機率是 0.8。求優體男性駕駛人理賠次數的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.2301</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=-1.135+0.408-0.677=-1.404\)，\(\mu=0.245613\)，\(e^{-\mu}=0.782220\)。</p>
 <p>\(k=\frac{1-0.8}{1-0.782220}=0.918380\)。</p>
-<p>\(\mathrm{Var}=k\mu+k(1-k)\mu^2=0.225566+0.004522=0.2301\)。</p></div></div></article><article class="exercise" id="q13-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.15 題</b><small>・講義 p.234・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A hurdle model is used. The base distribution is Poisson and the log link is selected.</p>
+<p>\(\mathrm{Var}=k\mu+k(1-k)\mu^2=0.225566+0.004522=0.2301\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.135＋0.408−0.677</strong>：男性、優體的線性預測式；<strong>0.8</strong>：0 的機率。</li>
+</ul></div></div></article><article class="exercise" id="q13-15"><div class="ex-head"><span class="ex-tag star">★ 精選</span><b>第 13.15 題</b><small>・講義 p.234・<a href="#s3">回到對應概念</a></small></div><div class="prompt"><p>A hurdle model is used. The base distribution is Poisson and the log link is selected.</p>
 <p>For observation 1, the mean is 0.250. You wish to set the variance equal to 1.1 times the mean.</p>
 <p>Determine the probability of 0.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>門檻模型：基底分配 Poisson、log 連結。觀察 1 的平均數是 0.250，希望變異數是平均數的 1.1 倍。求 0 的機率。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>0.7891</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>「平均數」指模型的 \(E[y]=k\mu=0.25\)。</p>
 <p><strong>用變異數／平均數</strong>：\(\frac{k\mu+k(1-k)\mu^2}{k\mu}=1+(1-k)\mu=1.1\)，所以 \(\mu-k\mu=0.1\)，\(\mu=0.1+0.25=0.35\)，\(k=0.25/0.35=5/7\)。</p>
-<p><strong>反推 0 的機率</strong>：\(k=\frac{1-\pi}{1-e^{-0.35}}\)，\(1-e^{-0.35}=0.295312\)，\(\pi=1-\frac57(0.295312)=0.7891\)。</p></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC13-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A zero-inflated Poisson model has weight \(\pi=0.2\) on the constant 0 and Poisson mean \(\mu=1.5\).</p>
+<p><strong>反推 0 的機率</strong>：\(k=\frac{1-\pi}{1-e^{-0.35}}\)，\(1-e^{-0.35}=0.295312\)，\(\pi=1-\frac57(0.295312)=0.7891\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.250</strong>：模型的平均 \(k\mu\)；<strong>1.1</strong>：變異數／平均數，代入 \(1+(1-k)\mu\)。</li>
+</ul></div></div></article></div><div class="sec-ex cc"><div class="sec-ex-t">觀念題（7 題，仿 SOA 樣題的觀念判斷與小計算，含跨章節）</div><article class="exercise concept-q" id="qC13-3-1"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-1</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A zero-inflated Poisson model has weight \(\pi=0.2\) on the constant 0 and Poisson mean \(\mu=1.5\).</p>
 <p>Calculate \(\Pr(y=0)\).</p>
 <div class="opts">
 <p>(A) 0.200</p>
@@ -707,7 +749,9 @@
 <p>(D) 0.423</p>
 <p>(E) 0.179</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>零膨脹 Poisson：恆為 0 的權重 0.2，Poisson 平均 1.5。求 \(\Pr(y=0)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\pi+(1-\pi)e^{-\mu}=0.2+0.8(0.2231)=0.379\)。</p>
-<p>(A) 只算了結構性的 0；(B) 是 Poisson 本身的 0 機率；(D) 是 \(0.2+0.2231\)，忘了乘 \(1-\pi\)；(E) 是 \(0.8e^{-1.5}\)，忘了加 \(\pi\)。</p></div></div></article><article class="exercise concept-q" id="qC13-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A zero-inflated Poisson model has weight \(\pi=0.2\) on the constant 0 and Poisson mean \(\mu=1.5\).</p>
+<p>(A) 只算了結構性的 0；(B) 是 Poisson 本身的 0 機率；(D) 是 \(0.2+0.2231\)，忘了乘 \(1-\pi\)；(E) 是 \(0.8e^{-1.5}\)，忘了加 \(\pi\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.2</strong>：結構性 0 的權重；<strong>0.8×e^{−1.5}</strong>：Poisson 部分也會產生 0。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-3-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-2</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A zero-inflated Poisson model has weight \(\pi=0.2\) on the constant 0 and Poisson mean \(\mu=1.5\).</p>
 <p>Calculate \(E[y]\).</p>
 <div class="opts">
 <p>(A) 1.20</p>
@@ -716,7 +760,9 @@
 <p>(D) 0.30</p>
 <p>(E) 1.30</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的零膨脹 Poisson，求 \(E[y]\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(A)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(E[y]=(1-\pi)\mu=0.8\times1.5=1.2\)。</p>
-<p>(B) 忘了乘 \(1-\pi\)；(E) 是 \(\mu-\pi\)。</p></div></div></article><article class="exercise concept-q" id="qC13-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A zero-inflated Poisson model has weight \(\pi=0.2\) on the constant 0 and Poisson mean \(\mu=1.5\).</p>
+<p>(B) 忘了乘 \(1-\pi\)；(E) 是 \(\mu-\pi\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.8×1.5</strong>：只有 Poisson 成分有正值，平均乘它的權重。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-3-3"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-3</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A zero-inflated Poisson model has weight \(\pi=0.2\) on the constant 0 and Poisson mean \(\mu=1.5\).</p>
 <p>Calculate \(\mathrm{Var}(y)\).</p>
 <div class="opts">
 <p>(A) 1.20</p>
@@ -725,7 +771,9 @@
 <p>(D) 1.56</p>
 <p>(E) 1.65</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的零膨脹 Poisson，求 \(\mathrm{Var}(y)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(D)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\((1-\pi)\mu+\mu^2\pi(1-\pi)=1.2+2.25(0.16)=1.56\)，大於平均數 1.2。</p>
-<p>(A) 漏了第二項；(C) 只有第二項；(E) 把第二項寫成 \(\mu^2\pi\)。</p></div></div></article><article class="exercise concept-q" id="qC13-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A hurdle model has \(\Pr(y=0)=0.6\) and a base Poisson distribution with mean \(\mu=1\).</p>
+<p>(A) 漏了第二項；(C) 只有第二項；(E) 把第二項寫成 \(\mu^2\pi\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.2</strong>：上一題的平均 \((1-\pi)\mu\)；<strong>2.25×0.2×0.8</strong>：\(\mu^2\pi(1-\pi)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-3-4"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-4</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A hurdle model has \(\Pr(y=0)=0.6\) and a base Poisson distribution with mean \(\mu=1\).</p>
 <p>Calculate \(\Pr(y=1)\).</p>
 <div class="opts">
 <p>(A) 0.147</p>
@@ -734,7 +782,9 @@
 <p>(D) 0.400</p>
 <p>(E) 0.253</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>門檻模型：\(\Pr(y=0)=0.6\)，基底 Poisson 平均 1。求 \(\Pr(y=1)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(k=\frac{1-0.6}{1-e^{-1}}=\frac{0.4}{0.6321}=0.6328\)；\(\Pr(1)=k\cdot e^{-1}\cdot1=0.6328\times0.3679=0.233\)。</p>
-<p>(A) 是 \(0.4\times e^{-1}\)（零膨脹的做法，乘 \(1-\pi\) 而不是 \(k\)）；(C) 是 Poisson 本身的機率。</p></div></div></article><article class="exercise concept-q" id="qC13-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A hurdle model has \(\Pr(y=0)=0.6\) and a base Poisson distribution with mean \(\mu=1\).</p>
+<p>(A) 是 \(0.4\times e^{-1}\)（零膨脹的做法，乘 \(1-\pi\) 而不是 \(k\)）；(C) 是 Poisson 本身的機率。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.6</strong>：0 的機率；<strong>1−e^{−1}</strong>：Poisson 去掉 0 後剩下的機率，k 把它放大到 0.4。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-3-5"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-5</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>A hurdle model has \(\Pr(y=0)=0.6\) and a base Poisson distribution with mean \(\mu=1\).</p>
 <p>Calculate \(E[y]\).</p>
 <div class="opts">
 <p>(A) 0.400</p>
@@ -743,7 +793,9 @@
 <p>(D) 0.582</p>
 <p>(E) 0.633</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同上題的門檻模型，求 \(E[y]\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(E)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(E[y]=k\mu=0.6328\)。</p>
-<p>(A) 是 \((1-\pi)\mu\)，零膨脹的公式；(B) 是基底 Poisson 的平均。</p></div></div></article><article class="exercise concept-q" id="qC13-3-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-6</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
+<p>(A) 是 \((1-\pi)\mu\)，零膨脹的公式；(B) 是基底 Poisson 的平均。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>k×μ</strong>：0.6328 乘基底平均 1。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-3-6"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.3-6</b><small>仿 SOA 樣題・<a href="#s3">回到本節開頭</a></small></div><div class="prompt"><p>Determine which of the following statements is/are true.</p>
 <div class="items">
 <p>I. A zero-inflated Poisson model always has variance greater than its mean.</p>
 <p>II. A hurdle model with a Poisson base can have variance less than its mean.</p>
@@ -819,7 +871,9 @@
 <p>(D) 2.5</p>
 <p>(E) 6.0</p>
 </div></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>異質性模型：\(y_i\mid\alpha_i\) 是平均 \(e^{\alpha_i}\mu_i\) 的 Poisson，\(E[e^{\alpha_i}]=1\)、\(\mathrm{Var}(e^{\alpha_i})=0.5\)，某觀察 \(\mu_i=2\)。求 \(\mathrm{Var}(y_i)\)。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(C)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\mu+\mu^2\mathrm{Var}(e^\alpha)=2+4(0.5)=4\)。</p>
-<p>(B) 是 \(\mu+\mu\times0.5\)（漏了平方）；(D) 是 \(\mu+0.5\)；(A) 是 Poisson 的變異數。</p></div></div></article><article class="exercise concept-q" id="qC13-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>In a heterogeneity model for counts, \(y_i\mid\alpha_i\) is Poisson. Determine the choice of distribution for \(e^{\alpha_i}\) that makes the marginal distribution of \(y_i\) negative binomial.</p>
+<p>(B) 是 \(\mu+\mu\times0.5\)（漏了平方）；(D) 是 \(\mu+0.5\)；(A) 是 Poisson 的變異數。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>2</strong>：μ；<strong>4×0.5</strong>：\(\mu^2\text{Var}(e^\alpha)\)。</li>
+</ul></div></div></article><article class="exercise concept-q" id="qC13-4-2"><div class="ex-head"><span class="ex-tag cc">觀念</span><b>觀念題 C13.4-2</b><small>仿 SOA 樣題・<a href="#s4">回到本節開頭</a></small></div><div class="prompt"><p>In a heterogeneity model for counts, \(y_i\mid\alpha_i\) is Poisson. Determine the choice of distribution for \(e^{\alpha_i}\) that makes the marginal distribution of \(y_i\) negative binomial.</p>
 <div class="opts">
 <p>(A) Gamma</p>
 <p>(B) Lognormal</p>
@@ -874,7 +928,12 @@
 <p>Calculate the variance of the number of cars for a family of size 4 with 150,000 income.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>配適好的 GLM：反應變數為汽車數、Poisson 分配、log 連結。</p>
 <p>求 4 人家庭、收入 150,000 的汽車數的變異數。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.5377</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\eta=0.186+0.009\ln150{,}000+0.137=0.186+0.009(11.9184)+0.137=0.430266\)。</p>
-<p>Poisson 的變異數等於平均數：\(e^{0.430266}=1.5377\)。</p></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>解釋變數是 \(\ln\)(收入)，要先取對數；代 150,000 會得到天文數字。</p></div></div></article><article class="exercise" id="q13-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.4 題</b><small>・講義 p.230・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Use the model of Exercise 13.3. For a 60 year old, calculate the ratio of expected number of diabetes deaths for males over expected number of diabetes deaths for females.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch13.html#q13-3">13.3</a> 的模型。求 60 歲時「男性期望死亡人數 ÷ 女性期望死亡人數」。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.6161</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>年齡、年齡平方對兩性相同，相除時消掉。女性多出 \(-1.200+0.012(60)=-0.48\)，所以男性比女性多 0.48：比值 \(e^{0.48}=1.6161\)。</p></div></div></article><article class="exercise" id="q13-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.6 題</b><small>・講義 p.231・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S17:30] You are given the following information for a fitted GLM:</p>
+<p>Poisson 的變異數等於平均數：\(e^{0.430266}=1.5377\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.186、0.137</strong>：截距與「3 或 4 人」；<strong>0.009×ln 150,000</strong>：收入取對數後乘係數。</li>
+<li><strong>變異數＝平均</strong>：Poisson 的性質。</li>
+</ul></div><div class="sol-part 易錯"><div class="sol-t">易錯提醒</div><p>解釋變數是 \(\ln\)(收入)，要先取對數；代 150,000 會得到天文數字。</p></div></div></article><article class="exercise" id="q13-4"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.4 題</b><small>・講義 p.230・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>Use the model of Exercise 13.3. For a 60 year old, calculate the ratio of expected number of diabetes deaths for males over expected number of diabetes deaths for females.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>同習題 <a href="ch13.html#q13-3">13.3</a> 的模型。求 60 歲時「男性期望死亡人數 ÷ 女性期望死亡人數」。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.6161</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>年齡、年齡平方對兩性相同，相除時消掉。女性多出 \(-1.200+0.012(60)=-0.48\)，所以男性比女性多 0.48：比值 \(e^{0.48}=1.6161\)。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>−1.200＋0.012×60</strong>：女性比男性多的部分；其他項相同，相除時消掉。</li>
+</ul></div></div></article><article class="exercise" id="q13-6"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.6 題</b><small>・講義 p.231・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>[S-S17:30] You are given the following information for a fitted GLM:</p>
 <p>Response variable: \(Y\); Response distribution: Poisson; Link: log; AIC: 221.254</p>
 <table>
 <thead>
@@ -921,7 +980,9 @@
 <p>(D) 至少 2,000，小於 2,500</p>
 <p>(E) 至少 2,500</p>
 </div>
-<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\exp(5.421-0.557+0.107(22))=\exp(7.218)=1363.76\)。AIC 與標準誤都是干擾資訊。</p></div></div></article><article class="exercise" id="q13-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.8 題</b><small>・講義 p.232・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following data for 5 groups, each of which is covered by workers compensation policy.</p>
+<p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>(B)</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>\(\exp(5.421-0.557+0.107(22))=\exp(7.218)=1363.76\)。AIC 與標準誤都是干擾資訊。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>5.421、−0.557、0.107×22</strong>：截距、女性、年齡；AIC 與標準誤用不到。</li>
+</ul></div></div></article><article class="exercise" id="q13-8"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.8 題</b><small>・講義 p.232・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following data for 5 groups, each of which is covered by workers compensation policy.</p>
 <table>
 <thead>
 <tr>
@@ -968,7 +1029,9 @@
 <p>Determine the offset for the first group.</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>五個團體各有一張勞工補償保單：</p>
 <p>建立 GLM，危險等級是解釋變數，反應變數是每位員工的理賠次數，log 連結。求第一個團體的偏移項。</p>
 <p>（數據、圖表與選項見上方英文題目。）</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>2.639</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>暴險量是員工人數，偏移項是暴險量的對數：\(\ln14=2.639\)。</p>
-<p>（講義的表把第四個團體也印成 C，這裡改為 D，不影響答案。）</p></div></div></article><article class="exercise" id="q13-10"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.10 題</b><small>・講義 p.233・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following output from a generalized linear model:</p>
+<p>（講義的表把第四個團體也印成 C，這裡改為 D，不影響答案。）</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>14</strong>：A 團體的員工人數，是暴險量；log 連結下偏移項是它的對數。</li>
+</ul></div></div></article><article class="exercise" id="q13-10"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.10 題</b><small>・講義 p.233・<a href="#s1">回到對應概念</a></small></div><div class="prompt"><p>You are given the following output from a generalized linear model:</p>
 <p>Response variable: Claim frequency; Response distribution: Poisson; Link: log</p>
 <table>
 <thead>
@@ -1006,6 +1069,10 @@
 </tr>
 </tbody>
 </table>
-<p>Based on this model, if a driver drives an additional 1000 miles, what is the percentage increase of claim frequency?</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 輸出：理賠頻率、Poisson、log 連結。截距 2.50300（se 0.075）；行駛里程 0.00005（se 0.00001）；男 0；女 −0.07500（se 0.042）。依此模型，駕駛人多開 1000 英里，理賠頻率增加幾 %？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>5.13%</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>頻率乘上 \(e^{1000\times0.00005}=e^{0.05}=1.0513\)，增加 5.13%。</p></div></div></article><article class="exercise" id="q13-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.16 題</b><small>・講義 p.234・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>In a heterogeneity model for \(y\), the distribution of \(y_i\mid\alpha_i\) is Poisson and a log link is used. The fitted value of an observation \(y_i\) is \(\hat\mu_i=1.35\). The random component \(\alpha_i\) follows a gamma distribution with mean 0.4 and variance 0.3.</p>
+<p>Based on this model, if a driver drives an additional 1000 miles, what is the percentage increase of claim frequency?</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>GLM 輸出：理賠頻率、Poisson、log 連結。截距 2.50300（se 0.075）；行駛里程 0.00005（se 0.00001）；男 0；女 −0.07500（se 0.042）。依此模型，駕駛人多開 1000 英里，理賠頻率增加幾 %？</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>5.13%</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>頻率乘上 \(e^{1000\times0.00005}=e^{0.05}=1.0513\)，增加 5.13%。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>0.00005×1000</strong>：多開 1000 英里，線性預測式增加 0.05。</li>
+</ul></div></div></article><article class="exercise" id="q13-16"><div class="ex-head"><span class="ex-tag">練習</span><b>第 13.16 題</b><small>・講義 p.234・<a href="#s4">回到對應概念</a></small></div><div class="prompt"><p>In a heterogeneity model for \(y\), the distribution of \(y_i\mid\alpha_i\) is Poisson and a log link is used. The fitted value of an observation \(y_i\) is \(\hat\mu_i=1.35\). The random component \(\alpha_i\) follows a gamma distribution with mean 0.4 and variance 0.3.</p>
 <p>Calculate the variance of \(y_i\).</p></div><button class="reveal" type="button" aria-expanded="true">隱藏解答</button><div class="solution"><div class="sol-part 中文題意"><div class="sol-t">中文題意</div><p>異質性模型：\(y_i\mid\alpha_i\) 是 Poisson、log 連結。某觀察的配適值 \(\hat\mu_i=1.35\)。隨機成分 \(\alpha_i\) 服從平均數 0.4、變異數 0.3 的 gamma 分配。求 \(y_i\) 的變異數。</p></div><div class="sol-part 答案"><div class="sol-t">答案</div><p>1.8968</p></div><div class="sol-part 解析"><div class="sol-t">解析</div><p>用 (13.9)：\(\mathrm{Var}(y_i)=\mu_i+\mu_i^2\,\mathrm{Var}(e^{\alpha_i})=1.35+1.35^2(0.3)=1.8968\)。</p>
-<p><strong>注意</strong>：題目的敘述不嚴謹。公式需要的是 \(e^{\alpha_i}\) 的變異數，而且模型規定 \(E[e^{\alpha_i}]=1\)，和「平均數 0.4」不一致。講義的解答把 0.3 當成 \(\mathrm{Var}(e^{\alpha_i})\)，這裡照這個讀法。</p></div></div></article></section><div class="navfoot"><a href="ch12.html">← 第 12 章</a><a href="ch14.html">第 14 章 →</a></div></main></body></html>
+<p><strong>注意</strong>：題目的敘述不嚴謹。公式需要的是 \(e^{\alpha_i}\) 的變異數，而且模型規定 \(E[e^{\alpha_i}]=1\)，和「平均數 0.4」不一致。講義的解答把 0.3 當成 \(\mathrm{Var}(e^{\alpha_i})\)，這裡照這個讀法。</p></div><div class="sol-part 數字從哪來"><div class="sol-t">數字從哪來</div><ul>
+<li><strong>1.35</strong>：配適值 μ；<strong>0.3</strong>：當作 \(\text{Var}(e^{\alpha_i})\)；平均 0.4 用不到。</li>
+</ul></div></div></article></section><div class="navfoot"><a href="ch12.html">← 第 12 章</a><a href="ch14.html">第 14 章 →</a></div></main></body></html>
