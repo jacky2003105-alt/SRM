@@ -105,6 +105,10 @@
     const b1 = sxy / sxx, b0 = my - b1 * mx; const e = x.map((v, i) => y[i] - b0 - b1 * v);
     return { b0, b1, mx, my, sxx, e, sse: sum(e.map(v => v * v)), n }; }
 
+  // 「這張圖的假設與算法」：哪些是固定的假設、哪些可以動，以及目前這一點怎麼算出來（12/11 使用者要求，規則第 26 條）
+  const how = (fixed, moving, steps) => '<div class="w-how"><p><b>固定的假設</b>（拉不動）：' + fixed + '</p>' +
+    '<p><b>可以動</b>：' + moving + '</p><p><b>目前這一點怎麼算出來</b>：</p><ol>' + steps.map(x => '<li>' + x + '</li>').join('') + '</ol></div>';
+
   const W = {};
 
   // ===== 第 1 章：偏差與變異數 =====
@@ -125,6 +129,12 @@
       const best = D.test.indexOf(Math.min(...D.test));
       out.innerHTML = `次數 <b>${d}</b>：訓練 MSE ${f2(D.train[d], 3)}，期望測試 MSE <b>${f2(D.test[d], 3)}</b> ＝ 偏差² ${f2(D.bias2[d], 3)} ＋ 變異數 ${f2(D.var[d], 3)} ＋ 不可降低 ${f2(D.noise, 3)}。`
         + `<br>測試 MSE 在 ${best} 次最低；${d < best ? '現在偏差太大（太僵硬）。' : d > best ? '現在變異數太大（在追雜訊）。' : '這裡偏差與變異數取得平衡。'}`;
+      out.innerHTML += how('真實函數 f(x) ＝ sin(2πx) ＋ 0.6x（綠虛線）；每組訓練資料 n ＝ 25 個點，x 在 0～1 均勻抽，雜訊標準差 σ ＝ 0.35；用最小平方配適 d 次多項式。偏差²、變異數是重新抽 600 組訓練資料算出來的（預先算好）。',
+        '多項式次數 d（' + d + '）。',
+        [`不可降低的誤差 ＝ σ² ＝ 0.35² ＝ ${f2(D.noise, 4)}。`,
+         `偏差² ＝ 600 次配適的「平均曲線」和真實 f(x) 差距的平方，在 60 個測試點上取平均 ＝ ${f2(D.bias2[d], 4)}。`,
+         `變異數 ＝ 同一個 x 上 600 條配適曲線的變異數，再對測試點取平均 ＝ ${f2(D.var[d], 4)}。`,
+         `期望測試 MSE ＝ ${f2(D.bias2[d], 4)} ＋ ${f2(D.var[d], 4)} ＋ ${f2(D.noise, 4)} ＝ ${f2(D.test[d], 4)}；訓練 MSE ＝ 每組訓練資料自己的殘差平方平均 ＝ ${f2(D.train[d], 4)}。`]);
     };
     slider(ctl, { label: '多項式次數 ', min: 0, max: 12, step: 1, value: 1 }, draw); draw(1);
   };
@@ -150,6 +160,12 @@
       const sseU = sum(ex.map(v => v * v));
       out.innerHTML = `最小平方線（深藍）：ŷ ＝ ${f2(r.b0)} ＋ ${f2(r.b1)}x，SSE ＝ <b>${f2(r.sse)}</b>；一定通過 (x̄, ȳ)（金點）。`
         + (user ? `<br>你的直線（金色虛線）：SSE ＝ <b>${f2(sseU)}</b>${sseU > r.sse + 1e-6 ? `，比最小平方多 ${f2(sseU - r.sse)}。不管怎麼調，都贏不了最小平方。` : '，已經和最小平方一樣。'}` : '<br>紅色方塊的面積就是殘差平方；最小平方線讓這些面積的總和最小。拖動藍點看看線怎麼跟著變。');
+      out.innerHTML += how('只有這 6 個點，沒有別的資料；最小平方線完全由點的位置決定。',
+        '拖動任何一個藍點；按「自己調一條線」後可以拉截距與斜率。',
+        [`x̄ ＝ ${f2(r.mx, 3)}，ȳ ＝ ${f2(r.my, 3)}；S<sub>xx</sub> ＝ Σ(x − x̄)² ＝ ${f2(r.sxx, 3)}，S<sub>xy</sub> ＝ Σ(x − x̄)(y − ȳ) ＝ ${f2(r.b1 * r.sxx, 3)}。`,
+         `斜率 b₁ ＝ S<sub>xy</sub> ÷ S<sub>xx</sub> ＝ ${f2(r.b1 * r.sxx, 3)} ÷ ${f2(r.sxx, 3)} ＝ ${f2(r.b1, 4)}。`,
+         `截距 b₀ ＝ ȳ − b₁x̄ ＝ ${f2(r.my, 3)} − ${f2(r.b1, 4)} × ${f2(r.mx, 3)} ＝ ${f2(r.b0, 4)}（所以線一定通過 (x̄, ȳ)）。`,
+         `SSE ＝ Σ(y − b₀ − b₁x)²：每個點的殘差 ${r.e.map(v => f2(v, 2)).join('、')}，平方加總 ＝ ${f2(r.sse, 3)}。`]);
     };
     const sw = H('div', { class: 'w-ch' }, ctl); const tb = button(sw, '自己調一條線', () => { if (user) { user = null; tb.textContent = '自己調一條線'; s0.el.parentNode.style.display = s1.el.parentNode.style.display = 'none'; } else { const r = ols(P.map(q => q[0]), P.map(q => q[1])); user = { b0: +(r.b0 + 1).toFixed(1), b1: +(r.b1 - 0.2).toFixed(2) }; s0.set(user.b0); s1.set(user.b1); tb.textContent = '收起我的直線'; s0.el.parentNode.style.display = s1.el.parentNode.style.display = ''; } draw(); });
     const s0 = slider(ctl, { label: '截距 ', min: -3, max: 8, step: 0.1, value: 1, fmt: v => v.toFixed(1) }, v => { if (user) { user.b0 = v; draw(); } });
@@ -179,6 +195,12 @@
       out.innerHTML = `x* ＝ ${f2(xs, 1)}，槓桿 h* ＝ 1/n ＋ (x*−x̄)²/S<sub>xx</sub> ＝ ${f2(h, 3)}，s ＝ ${f2(s)}，t ＝ ${f2(t, 3)}。`
         + `<br><span style="color:${C.red}">信賴區間（平均反應）寬 ${f2(ci)}</span> ＝ 2t·s·√h*；<span style="color:${C.blue}">預測區間（新觀察值）寬 ${f2(pi)}</span> ＝ 2t·s·√(1＋h*)。`
         + `<br>把 n 拉大：信賴區間會縮到 0，預測區間停在約 2×1.96σ ＝ ${f2(3.92 * sig)}。把 x* 拉離 x̄：兩個都變寬。`;
+      out.innerHTML += how('真實模型 y ＝ 1 ＋ 1.2x ＋ σε，ε 是標準常態；x 在 2～10 均勻抽；95% 的區間。每次改 n 或 σ 都會重新抽一組資料。',
+        `樣本數 n（${n}）、雜訊 σ（${f2(sig, 1)}）、預測點 x*（${f2(xs, 1)}）。`,
+        [`先配適最小平方線：ŷ ＝ ${f2(r.b0, 3)} ＋ ${f2(r.b1, 3)}x；在 x* 的預測值 ŷ* ＝ ${f2(yh, 3)}。`,
+         `s ＝ √(SSE ÷ (n − 2)) ＝ √(${f2(r.sse, 2)} ÷ ${n - 2}) ＝ ${f2(s, 3)}；自由度 n − 2 ＝ ${n - 2} 的 t 臨界值 ＝ ${f2(t, 3)}。`,
+         `h* ＝ 1/n ＋ (x* − x̄)²/S<sub>xx</sub> ＝ 1/${n} ＋ (${f2(xs, 1)} − ${f2(r.mx, 2)})² ÷ ${f2(r.sxx, 1)} ＝ ${f2(h, 4)}。`,
+         `信賴區間 ＝ ${f2(yh, 2)} ± ${f2(t, 3)} × ${f2(s, 3)} × √${f2(h, 4)} ＝ ± ${f2(t * s * Math.sqrt(h), 3)}；預測區間 ＝ ± ${f2(t, 3)} × ${f2(s, 3)} × √(1 ＋ ${f2(h, 4)}) ＝ ± ${f2(t * s * Math.sqrt(1 + h), 3)}。`]);
     };
     slider(ctl, { label: '樣本數 n ', min: 5, max: 200, step: 1, value: n }, v => { n = v; gen(); draw(); });
     slider(ctl, { label: '雜訊 σ ', min: 0.5, max: 4, step: 0.1, value: sig, fmt: v => v.toFixed(1) }, v => { sig = v; gen(); draw(); });
@@ -204,6 +226,12 @@
       const tag = D > 1 ? `<b style="color:${C.red}">超過 1，是強影響點</b>` : D > 4 / n ? '偏大，值得檢查' : '影響不大';
       out.innerHTML = `紅點：槓桿 h ＝ <b>${f2(h, 3)}</b>（平均 ${f2(2 / n, 3)}），標準化殘差 r ＝ <b>${f2(rs)}</b>，Cook 距離 D ＝ r²/(k+1) · h/(1−h) ＝ <b>${f2(D, 3)}</b>，${tag}。`
         + `<br>斜率：不含紅點 ${f2(r1.b1, 3)}（灰虛線）→ 含紅點 ${f2(r.b1, 3)}（紅線）。試試把紅點拖到右邊遠處、再上下移動：槓桿只看水平位置，影響力要兩者都大。`;
+      out.innerHTML += how('15 個藍點固定不動（由 y ＝ 2 ＋ 0.7x ＋ 雜訊產生）；簡單迴歸，k ＝ 1 個解釋變數，所以 k ＋ 1 ＝ 2。',
+        '拖動紅點的位置。',
+        [`含紅點共 n ＝ ${n} 點，x̄ ＝ ${f2(r.mx, 3)}，S<sub>xx</sub> ＝ ${f2(r.sxx, 2)}。槓桿 h ＝ 1/n ＋ (x − x̄)²/S<sub>xx</sub> ＝ 1/${n} ＋ (${f2(red[0], 2)} − ${f2(r.mx, 3)})² ÷ ${f2(r.sxx, 2)} ＝ ${f2(h, 4)}。`,
+         `紅點的殘差 e ＝ ${f2(e, 3)}；s² ＝ SSE ÷ (n − 2) ＝ ${f2(r.sse, 3)} ÷ ${n - 2} ＝ ${f2(s2, 4)}。`,
+         `標準化殘差 r ＝ e ÷ √(s²(1 − h)) ＝ ${f2(e, 3)} ÷ √(${f2(s2, 4)} × ${f2(1 - h, 4)}) ＝ ${f2(rs, 3)}。`,
+         `Cook 距離 D ＝ r²/(k ＋ 1) × h/(1 − h) ＝ ${f2(rs * rs, 3)}/2 × ${f2(h, 4)}/${f2(1 - h, 4)} ＝ ${f2(D, 4)}。`]);
     };
     draw();
   };
@@ -240,6 +268,11 @@
       out.innerHTML = `${mode === 'ridge' ? 'Ridge：b₁²＋b₂² ≤ s（圓）' : 'Lasso：|b₁|＋|b₂| ≤ s（菱形）'}，預算 s ＝ ${f2(s)}，對應 λ ≈ ${lam ? f2(lam, 3) : '0（預算夠大，就是最小平方）'}。`
         + `<br>解（金點）：b₁ ＝ <b>${f2(b[0], 3)}</b>，b₂ ＝ <b>${f2(b[1], 3)}</b>。${zero && mode === 'lasso' ? '<b style="color:#b4232c">橢圓先碰到菱形的角，有一個係數剛好是 0：lasso 做了變數選擇。</b>' : mode === 'ridge' ? '圓沒有角，兩個係數都縮小但都不是 0。' : '預算還夠大，碰到的是菱形的邊，兩個係數都不是 0。'}`
         + `<br>黑色橢圓是 RSS 的等高線：在預算區域內 RSS 最小的點，就是等高線從紅點往外擴大、第一次碰到區域的位置。`;
+      out.innerHTML += how('最小平方解 (b̂₁, b̂₂) ＝ (2.3, 0.9)（紅點）；RSS 的等高線是斜的橢圓，因為兩個 X 有相關（設定成 0.65）。',
+        `懲罰的種類（${mode === 'ridge' ? 'Ridge' : 'Lasso'}）、預算 s（${f2(s)}）。`,
+        [`先看最小平方解在不在預算內：${mode === 'ridge' ? `2.3² ＋ 0.9² ＝ 6.10` : `|2.3| ＋ |0.9| ＝ 3.2`}${lam ? ` ＞ ${f2(s)}，不在，所以要縮小。` : ` ≤ ${f2(s)}，在預算內，答案就是最小平方。`}`,
+         mode === 'ridge' ? `Ridge 的解是 (XᵀX ＋ λI)⁻¹Xᵀy，λ 越大縮得越多；用二分法找讓 b₁² ＋ b₂² 剛好 ＝ ${f2(s)} 的 λ ≈ ${f2(lam, 3)}。` : `Lasso 用座標下降：每次固定另一個係數，把這個係數做「軟門檻」（絕對值減 λ/2，減到 0 以下就設成 0）；用二分法找讓 |b₁| ＋ |b₂| 剛好 ＝ ${f2(s)} 的 λ ≈ ${f2(lam, 3)}。`,
+         `得到 (b₁, b₂) ＝ (${f2(b[0], 3)}, ${f2(b[1], 3)})；RSS 比最小平方多 ${f2(k, 3)}（這就是穿過金點的那條等高線）。`]);
     };
     choice(ctl, '懲罰：', [['lasso', 'Lasso'], ['ridge', 'Ridge']], mode, v => { mode = v; sl.el.max = v === 'ridge' ? 6.5 : 3.4; if (s > +sl.el.max) { s = +sl.el.max; sl.set(s); } draw(); });
     const sl = slider(ctl, { label: '預算 s ', min: 0.05, max: 3.4, step: 0.01, value: s, fmt: v => v.toFixed(2) }, v => { s = v; draw(); });
@@ -263,6 +296,12 @@
       out.innerHTML = `η ＝ β₀＋β₁x ＝ ${f2(e)}；π ＝ <b>${f2(pi, 4)}</b>，勝算 π/(1−π) ＝ <b>${f2(pi / (1 - pi), 3)}</b>${link === 'logit' ? `（logit 下就是 e^η ＝ ${f2(Math.exp(e), 3)}）` : ''}。`
         + `<br>x 加 1 時：${link === 'logit' ? `勝算永遠乘上 e^β₁ ＝ <b>${f2(Math.exp(b1), 3)}</b>，` : ''}機率的變化率（金色切線斜率）＝ β₁·dπ/dη ＝ <b>${f2(sl, 4)}</b>`
         + `${link === 'logit' ? `，最大不超過 β₁/4 ＝ ${f2(b1 / 4, 3)}（π＝0.5 時）` : ''}。淡色線是另外兩種連結用同一個 η 的結果。`;
+      out.innerHTML += how('只有一個解釋變數 x；三種連結函數的公式：logit π ＝ 1/(1 ＋ e^{−η})、probit π ＝ Φ(η)、互補 log-log π ＝ 1 − exp(−e^η)。',
+        `連結函數（${link}）、β₀（${f2(b0, 1)}）、β₁（${f2(b1, 2)}）、看的點 x（${f2(x0, 1)}）。`,
+        [`線性預測 η ＝ β₀ ＋ β₁x ＝ ${f2(b0, 1)} ＋ ${f2(b1, 2)} × ${f2(x0, 1)} ＝ ${f2(e, 3)}。`,
+         link === 'logit' ? `π ＝ 1 ÷ (1 ＋ e^{−${f2(e, 3)}}) ＝ ${f2(pi, 4)}。` : link === 'probit' ? `π ＝ Φ(${f2(e, 3)}) ＝ ${f2(pi, 4)}（標準常態的累積機率）。` : `π ＝ 1 − exp(−e^{${f2(e, 3)}}) ＝ ${f2(pi, 4)}。`,
+         `勝算 ＝ π ÷ (1 − π) ＝ ${f2(pi, 4)} ÷ ${f2(1 - pi, 4)} ＝ ${f2(pi / (1 - pi), 4)}。`,
+         `切線斜率 ＝ β₁ × dπ/dη ＝ ${f2(b1, 2)} × ${f2(dF[link](e), 4)} ＝ ${f2(sl, 4)}${link === 'logit' ? `（logit 的 dπ/dη ＝ π(1 − π)）` : ''}。`]);
     };
     choice(ctl, '連結：', [['logit', 'logit'], ['probit', 'probit'], ['cloglog', '互補 log-log']], link, v => { link = v; draw(); });
     slider(ctl, { label: '截距 β₀ ', min: -6, max: 6, step: 0.1, value: b0, fmt: v => v.toFixed(1) }, v => { b0 = v; draw(); });
@@ -288,6 +327,12 @@
       out.innerHTML = (mode === 'zip' ? `零膨脹：Pr(0) ＝ π＋(1−π)e^{−μ} ＝ <b>${f2(M[0], 4)}</b>；正整數都乘上 1−π ＝ ${f2(1 - w0, 3)}。`
         : `門檻：Pr(0) 直接設成 π ＝ <b>${f2(w0, 3)}</b>；正整數乘上 k ＝ (1−π)/(1−e^{−μ}) ＝ <b>${f2(kk, 4)}</b>。`)
         + `<br>平均 ${f2(Em, 4)}，變異數 ${f2(V, 4)}，變異數／平均 ＝ <b>${f2(V / Em, 4)}</b>${V / Em > 1.0005 ? '（過度離散）' : V / Em < 0.9995 ? '（<b>離散不足</b>：只有門檻模型做得到）' : ''}。Poisson 本身的比值是 1。`;
+      out.innerHTML += how('次數 y 的基本分配是 Poisson(μ)：Pr(y ＝ k) ＝ e^{−μ}μ^k/k!；圖只畫到 10。',
+        `模型（${mode === 'zip' ? '零膨脹' : '門檻'}）、μ（${f2(mu, 1)}）、0 的參數 π（${f2(w0, 2)}）。`,
+        [`Poisson 的 Pr(0) ＝ e^{−${f2(mu, 1)}} ＝ ${f2(p0, 4)}。`,
+         mode === 'zip' ? `零膨脹：Pr(0) ＝ π ＋ (1 − π)e^{−μ} ＝ ${f2(w0, 2)} ＋ ${f2(1 - w0, 2)} × ${f2(p0, 4)} ＝ ${f2(M[0], 4)}；k ≥ 1 時 Pr(k) ＝ (1 − π) × Poisson 機率。` : `門檻：Pr(0) ＝ π ＝ ${f2(w0, 2)}；k ≥ 1 時 Pr(k) ＝ (1 − π)/(1 − e^{−μ}) × Poisson 機率 ＝ ${f2(kk, 4)} × Poisson 機率。`,
+         mode === 'zip' ? `平均 ＝ (1 − π)μ ＝ ${f2(1 - w0, 2)} × ${f2(mu, 1)} ＝ ${f2(Em, 4)}；變異數 ＝ (1 − π)μ ＋ π(1 − π)μ² ＝ ${f2(V, 4)}。` : `平均 ＝ kμ ＝ ${f2(kk, 4)} × ${f2(mu, 1)} ＝ ${f2(Em, 4)}；變異數 ＝ kμ ＋ k(1 − k)μ² ＝ ${f2(V, 4)}。`,
+         `變異數 ÷ 平均 ＝ ${f2(V, 4)} ÷ ${f2(Em, 4)} ＝ ${f2(V / Em, 4)}。`]);
     };
     choice(ctl, '模型：', [['zip', '零膨脹'], ['hurdle', '門檻']], mode, v => { mode = v; draw(); });
     slider(ctl, { label: 'Poisson 平均 μ ', min: 0.2, max: 6, step: 0.1, value: mu, fmt: v => v.toFixed(1) }, v => { mu = v; draw(); });
@@ -312,6 +357,11 @@
       const trErr = mean(tr.map(q => pred(q[0], q[1]) !== q[2] ? 1 : 0)), teErr = mean(te.map(q => pred(q[0], q[1]) !== q[2] ? 1 : 0));
       out.innerHTML = `K ＝ <b>${K}</b>：訓練錯誤率 <b>${f2(trErr, 3)}</b>，測試錯誤率（800 筆新資料）<b>${f2(teErr, 3)}</b>。`
         + `<br>${K === 1 ? 'K＝1 每個訓練點都猜對（訓練錯誤率 0），但邊界彎來彎去：彈性最高、變異數大。' : K > 60 ? 'K 很大時邊界幾乎是一條直線，甚至全部猜成同一類：偏差大。' : '把 K 從 1 慢慢拉大：訓練錯誤率一路上升，測試錯誤率先降後升。'}`;
+      out.innerHTML += how('兩類各一半：藍類的中心 (−0.6, −0.4)、紅類 (0.7, 0.5)，標準差都是 1，再隨機把 15% 的標籤換成另一類（無法避免的錯誤）。訓練資料 100 點、測試資料 800 點，都固定不變。',
+        `鄰居數 K（${K}）。`,
+        [`對平面上每一個位置，算它到 100 個訓練點的距離 √((x₁ − a)² ＋ (x₂ − b)²)，取最近的 ${K} 個。`,
+         `這 ${K} 個裡紅類的比例超過一半就判成紅，否則判成藍；整張底色就是這樣一格一格算出來的。`,
+         `訓練錯誤率 ＝ 100 個訓練點被判錯的比例 ＝ ${f2(trErr, 3)}；測試錯誤率 ＝ 800 個測試點被判錯的比例 ＝ ${f2(teErr, 3)}。`]);
     };
     slider(ctl, { label: '鄰居數 K ', min: 1, max: 99, step: 2, value: 1 }, v => { K = v; draw(); }); draw();
   };
@@ -332,6 +382,11 @@
       const best = S.reduce((a, b) => b.test < a.test ? b : a);
       out.innerHTML = `α ＝ <b>${f2(s.alpha, 2)}</b>（α 落在這一段時都選這棵子樹）：葉子 <b>${s.leaves}</b> 片，訓練 RSS ${f2(s.rss, 1)}，RSS ＋ α|T| ＝ ${f2(s.rss + s.alpha * s.leaves, 1)}，測試 MSE <b>${f2(s.test, 3)}</b>。`
         + `<br>α 越大，每片葉子的「成本」越高，樹被剪得越小。測試 MSE 在 ${best.leaves} 片葉子時最低（${f2(best.test, 3)}）；不剪的大樹在追雜訊，剪太多又抓不到階梯。`;
+      out.innerHTML += how('真實函數是一個階梯加上 0.4x（綠虛線）；80 個訓練點、雜訊標準差 1.2；先長一棵每片葉子至少 2 點的大樹，再用成本複雜度修剪（預先算好）；測試 MSE 用 4,000 個新點。',
+        `α（${f2(s.alpha, 2)}）。`,
+        [`對每一棵子樹 T 算 RSS ＋ α|T|：RSS 是訓練殘差平方和，|T| 是葉子數。這棵：${f2(s.rss, 1)} ＋ ${f2(s.alpha, 2)} × ${s.leaves} ＝ ${f2(s.rss + s.alpha * s.leaves, 1)}。`,
+         `在這個 α 下，這棵子樹的 RSS ＋ α|T| 最小，所以被選中；α 變大，多一片葉子的代價變高，就會換成更小的樹。`,
+         `訓練 MSE ＝ RSS ÷ 80 ＝ ${f2(s.rss / 80, 3)}；測試 MSE ＝ ${f2(s.test, 3)}。`]);
     };
     slider(ctl, { label: 'α（往右越大） ', min: 0, max: S.length - 1, step: 1, value: 0, fmt: v => f2(S[v].alpha, 2) }, draw); draw(0);
   };
@@ -350,6 +405,11 @@
       const best = R.reduce((a, b) => b.test < a.test ? b : a);
       out.innerHTML = `λ ＝ ${lam}，B ＝ <b>${s.B}</b> 棵樹樁：訓練 MSE ${f2(s.train, 3)}，測試 MSE <b>${f2(s.test, 3)}</b>（綠虛線是不可降低的 ${D.noise}）。`
         + `<br>這個 λ 下測試 MSE 在 B ≈ ${best.B} 最低（${f2(best.test, 3)}）。λ 越小學得越慢，需要的 B 越大；B 太大時開始配到雜訊，測試 MSE 回升：boosting 會過度配適，bagging 與隨機森林不會。`;
+      out.innerHTML += how('真實函數 h(x) ＝ sin x ＋ 0.3x（綠虛線）；120 個訓練點、雜訊標準差 0.6（所以不可降低的 MSE ＝ 0.36）；每棵樹都是只切一刀的樹樁；測試 MSE 用 3,000 個新點（預先算好）。',
+        `學習率 λ（${lam}）、樹的棵數 B（${s.B}）。`,
+        [`一開始預測 f̂ ＝ 0，殘差 r ＝ y。`,
+         `每一輪：用樹樁去配適目前的殘差 r，得到 f̂ᵇ；更新 f̂ ← f̂ ＋ ${lam} × f̂ᵇ、r ← r − ${lam} × f̂ᵇ。重複 ${s.B} 次，紅線就是最後的 f̂。`,
+         `訓練 MSE ＝ 120 個訓練點的 (y − f̂)² 平均 ＝ ${f2(s.train, 3)}；測試 MSE ＝ ${f2(s.test, 3)}。`]);
     };
     choice(ctl, '學習率 λ：', [['0.5', '0.5'], ['0.1', '0.1'], ['0.01', '0.01']], lam, v => { lam = v; draw(); });
     const R0 = D.runs['0.1'];
@@ -376,6 +436,12 @@
       out.innerHTML = `方向 ${ang}°，載荷 (φ₁, φ₂) ＝ (${f2(c, 3)}, ${f2(s, 3)})，平方和 1。`
         + `<br>分數（金點）的變異數 <b>${f2(v, 3)}</b> ＋ 平均垂直距離平方（紅線）<b>${f2(perp / P.length, 3)}</b> ＝ 總變異 ${f2(tot, 3)}（固定）。`
         + `<br>所以「讓投影的變異數最大」和「讓垂直距離最小」是同一件事。轉到 ${bestD}° 附近就是第一主成分，PVE ＝ ${f2(bv / tot, 3)}。`;
+      out.innerHTML += how('24 個點，兩個變數都已經減掉平均（置中）；總變異 ＝ 每點到原點距離平方的平均 ＝ ' + f2(tot, 3) + '，不管怎麼轉都不變。',
+        `投影方向的角度（${ang}°）。`,
+        [`載荷 φ ＝ (cos ${ang}°, sin ${ang}°) ＝ (${f2(c, 3)}, ${f2(s, 3)})，φ₁² ＋ φ₂² ＝ 1。`,
+         `每個點的分數 z ＝ φ₁x₁ ＋ φ₂x₂（投影到藍線上的位置，金點）；分數的變異數 ＝ Σz² ÷ 24 ＝ ${f2(v, 3)}。`,
+         `每個點到藍線的垂直距離平方取平均 ＝ ${f2(perp / P.length, 3)}；畢氏定理：${f2(v, 3)} ＋ ${f2(perp / P.length, 3)} ＝ ${f2(tot, 3)}。`,
+         `PVE（這個方向解釋的比例）＝ ${f2(v, 3)} ÷ ${f2(tot, 3)} ＝ ${f2(v / tot, 3)}。`]);
     };
     slider(ctl, { label: '投影方向（度） ', min: 0, max: 179, step: 1, value: ang }, v => { ang = v; draw(); }); draw();
   };
@@ -400,6 +466,11 @@
       cen.forEach((c, k) => { const x = p.sx(c[0]), y = p.sy(c[1]); E('path', { d: `M${x - 8},${y - 8}L${x + 8},${y + 8}M${x - 8},${y + 8}L${x + 8},${y - 8}`, stroke: '#fff', 'stroke-width': 6 }, p.g);
         E('path', { d: `M${x - 8},${y - 8}L${x + 8},${y + 8}M${x - 8},${y + 8}L${x + 8},${y - 8}`, stroke: PAL[k], 'stroke-width': 3 }, p.g); });
       out.innerHTML = log.slice(-6).join('<br>') + (phase === 'done' ? `<br><b>沒有點換群，演算法停止。</b>按「換一個隨機起點」再跑一次，看看會不會停在別的（局部最小）分群。` : '<br>目標函數每一步都只會下降或不變。');
+      out.innerHTML += how('50 個點，其實是從 4 個中心附近產生的（標準差 0.9）；一開始每個點隨機分到一群。',
+        `群數 K（${K}）、按「下一步」、換一個隨機起點。`,
+        [`目標函數 ＝ Σ<sub>群</sub> 2 × Σ<sub>點</sub>（點到該群重心距離的平方）（等於群內兩兩距離平方和 ÷ 群內點數）。現在 ＝ ${f2(obj(), 1)}。`,
+         `「重新分派」：每個點改分到距離最近的重心（×）。`,
+         `「重算重心」：每一群的重心 ＝ 群內點的 X₁ 平均、X₂ 平均。${cen.map((q, k) => `第 ${k + 1} 群 (${f2(q[0], 2)}, ${f2(q[1], 2)})`).join('、')}。`]);
       nb.disabled = phase === 'done'; nb.textContent = phase === 'update' ? '下一步：重算重心' : '下一步：重新分派';
     };
     const nb = button(ctl, '下一步', step); button(ctl, '換一個隨機起點', reset);
@@ -424,6 +495,11 @@
       const v = Math.abs(b) < 1 ? 1 / (1 - b * b) : Infinity;
       out.innerHTML = `β₁ ＝ <b>${f2(b)}</b>：${b === 1 ? '<b>隨機漫步，不平穩</b>，變異數隨時間無限增加。' : `平穩，Var(y) ＝ σ²/(1−β₁²) ＝ <b>${f2(v, 2)}</b>σ²，自相關 ρ_k ＝ β₁ᵏ。`}`
         + `<br>${b < 0 ? 'β₁ 為負：數列上下鋸齒狀跳動，自相關正負交錯。' : b === 0 ? 'β₁＝0：白噪音，自相關都在虛線（±2/√T）內。' : 'β₁ 越接近 1，數列越「黏」、振幅越大，自相關衰減越慢。'}（同一組白噪音，只改 β₁。）`;
+      out.innerHTML += how('白噪音 ε 是同一組 400 個標準常態（σ² ＝ 1），只改 β₁；為了避開起始值的影響，丟掉前 250 期，畫後面 150 期。',
+        `β₁（${f2(b)}）。`,
+        [`y<sub>t</sub> ＝ β₁y<sub>t−1</sub> ＋ ε<sub>t</sub>，從 y₀ ＝ 0 一路算下去。`,
+         Math.abs(b) < 1 ? `理論變異數 ＝ σ²/(1 − β₁²) ＝ 1 ÷ (1 − ${f2(b)}²) ＝ ${f2(v, 3)}；理論自相關 ρ<sub>k</sub> ＝ β₁ᵏ，例如 ρ₁ ＝ ${f2(b, 3)}、ρ₂ ＝ ${f2(b * b, 3)}。` : `β₁ ＝ 1 是隨機漫步，變異數隨時間增加，沒有固定的變異數。`,
+         `樣本自相關 r<sub>k</sub> ＝ Σ(y<sub>t</sub> − ȳ)(y<sub>t−k</sub> − ȳ) ÷ Σ(y<sub>t</sub> − ȳ)²（柱狀）；虛線是 ±2/√150 ＝ ±${f2(2 / Math.sqrt(150), 3)}。`]);
     };
     slider(ctl, { label: 'β₁ ', min: -0.95, max: 1, step: 0.05, value: b, fmt: v => v.toFixed(2) }, v => { b = +v.toFixed(2); draw(); }); draw();
   };
@@ -444,7 +520,12 @@
       p2.clear(); p2.vline(w); p2.dot(w, rel(ss), 5, { fill: C.red });
       out.innerHTML = `ŝ_t ＝ (1−w)y_t ＋ w·ŝ_{t−1}，w ＝ <b>${f2(w)}</b>：新觀察的權重 ${f2(1 - w)}，往前第 k 期的權重是 (1−w)wᵏ。`
         + `<br>一步預測誤差平方和 SS(w) ＝ Σ(y_t − ŝ_{t−1})² ＝ <b>${f2(ss, 1)}</b>，在 w ≈ ${f2(wb)} 最小。`
-        + `<br>${w > 0.85 ? 'w 大：很平滑，但水準在第 36 期跳上去後要很久才追上。' : w < 0.4 ? 'w 小：反應快，但跟著雜訊上下抖。' : '中間的 w 在「平滑」與「反應速度」之間取捨。'}`; };
+        + `<br>${w > 0.85 ? 'w 大：很平滑，但水準在第 36 期跳上去後要很久才追上。' : w < 0.4 ? 'w 小：反應快，但跟著雜訊上下抖。' : '中間的 w 在「平滑」與「反應速度」之間取捨。'}`;
+      out.innerHTML += how('70 期資料：前 35 期水準約 20、第 36 期跳到約 30，再加一點趨勢（每期 0.05）和雜訊（標準差 2.6）。平滑從 ŝ₁ ＝ y₁ 開始。',
+        `平滑參數 w（${f2(w)}）。`,
+        [`每一期 ŝ<sub>t</sub> ＝ (1 − w)y<sub>t</sub> ＋ w·ŝ<sub>t−1</sub> ＝ ${f2(1 - w)} × 新觀察 ＋ ${f2(w)} × 上一期的平滑值。`,
+         `一步預測：用 ŝ<sub>t−1</sub> 預測 y<sub>t</sub>，誤差平方加總 SS(w) ＝ Σ(y<sub>t</sub> − ŝ<sub>t−1</sub>)² ＝ ${f2(ss, 1)}。`,
+         `把 w 從 0.02 到 0.96 每個都算一次 SS(w)（右圖），最小的在 w ≈ ${f2(wb)}。`]); };
     slider(ctl, { label: '平滑參數 w ', min: 0.02, max: 0.96, step: 0.01, value: w, fmt: v => v.toFixed(2) }, v => { w = v; draw(); }); draw();
   };
 

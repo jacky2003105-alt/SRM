@@ -144,3 +144,9 @@ main.course{overflow-x:clip}
 .w-plots:not(.two) .w-svg{max-width:660px;margin:0 auto}
 .box.calc{background:#f2f0fa;border-left:4px solid #6b5ca8}.box.calc .box-t{color:#4b3f86}
 .box.calc .box-t::before{content:"▦ ";font-weight:400}
+/* 互動圖下方「這張圖的假設與算法」（12/11，規則第 26 條） */
+.w-how{font-size:14px;line-height:1.7;border:1px solid var(--line,#dce1e8);border-radius:8px;padding:8px 12px;margin-top:8px}
+.w-how p{margin:4px 0}
+.w-how ol{margin:4px 0 4px 1.2em;padding:0}
+.w-how li{margin:2px 0;overflow-wrap:anywhere}
+@media print{.w-how{display:none}}
